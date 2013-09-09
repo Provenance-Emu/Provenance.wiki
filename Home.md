@@ -1,1 +1,1 @@
-Welcome to the Provenance wiki!
+[Building Provenance](https://github.com/jasarien/Provenance/wiki/Building-Provenance)
