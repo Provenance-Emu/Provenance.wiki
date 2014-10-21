@@ -14,9 +14,9 @@ Requirements
 
 The first thing that is required is a Sega MegaCD BIOS file. I won't distribute these files because, just like game ROMs as it is illegal to own them without dumping the BIOS from your own original hardware (but you're already doing that, right?). You will need the BIOS files for each region that you wish to play games from: Japan, USA and Europe. The files should be named like so:
 
-- bios_CD_J
-- bios_CD_U
-- bios_CD_E
+- bios_CD_J.bin
+- bios_CD_U.bin
+- bios_CD_E.bin
 
 Game ROMs must be in ISO format and have separate music files in WAV format. I believe Genesis Plus GX supports more formats (like compbined music/ROM ISOs and BINs with .cue sheet files), but I have not yet implemented the support for them. 
 
