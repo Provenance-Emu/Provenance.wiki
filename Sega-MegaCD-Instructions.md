@@ -18,7 +18,7 @@ The first thing that is required is a Sega MegaCD BIOS file. I won't distribute 
 - bios_CD_U.bin
 - bios_CD_E.bin
 
-Game ROMs must be in ISO format and have separate music files in WAV format. I believe Genesis Plus GX supports more formats (like compbined music/ROM ISOs and BINs with .cue sheet files), but I have not yet implemented the support for them. 
+Game ROMs must be in ISO format and have separate music files in WAV format. I believe Genesis Plus GX supports more formats (like combined music/ROM ISOs and BINs with .cue sheet files), but I have not yet implemented the support for them. 
 
 You will need an application that allows you to access the file system for Provenance. I have used DiskAid for this purpose and it has worked well for me, you don't need to be jailbroken for this.
 
