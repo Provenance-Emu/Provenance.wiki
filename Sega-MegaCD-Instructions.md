@@ -29,6 +29,7 @@ Instructions
 - Navigate to Provenance and find it's Documents folder.
 - Create a new directory and call it `BIOS`
 - Open the `BIOS` directory and transfer the Sega MegaCD BIOS files here.
+![How the BIOS files should be placed](http://jamesaddyman.com/provenance/screenshots/segacd_instruction1.png)
 - Go back to the Documents directory
 - Transfer your ISO file and the WAV music files here.
 - Disconnect your device
