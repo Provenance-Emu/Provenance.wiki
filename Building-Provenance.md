@@ -1,6 +1,6 @@
 Building Provenance is easy. Everything is included, no need to download external dependencies or submodules, etc.
 
-- Open the Xcode project (Provenance.xcodeproj)
+- Open the Provenance Xcode workspace
 - Select 'Provenance-Release' from the Scheme menu
 - Select your connected iOS device from the device menu
 - Hit the Run button.
