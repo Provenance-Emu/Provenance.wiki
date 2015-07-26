@@ -1,5 +1,14 @@
 Provenance requires ROMs to be zipped in order to be imported automatically. This is usually fine when downloading form a site on your device, as they are almost always zipped. But when transferring from your computer, make sure the ROM is inside a zip file.
 
+Using Built-in Web Server
+-----------------------
+- Now you can easily upload ROMs to your device.
+- Connect to a wireless network that your computer is also on.
+- Go to Settings in the app and select the Import/Export Game Saves & ROMs option.
+- Visit the local website the pop-up dialog tells you to visit
+- Go into the roms/ directory and upload all your desired ROMs in *.zip format.
+- Enjoy!
+
 Downloading from Safari
 -----------------------
 
