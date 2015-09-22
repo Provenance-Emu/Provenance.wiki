@@ -9,7 +9,7 @@ Requirements
 Building for iOS
 ----------------
 
--Download and install Xcode 7 from the Mac App Store (or from the Apple Developer portal).
+- Download and install Xcode 7 from the Mac App Store (or from the Apple Developer portal).
 - Open the Provenance Xcode workspace
 - From the project settings, select your Development Team (you may need to create one or have Xcode create it for you).
 - Select 'Provenance-Release' from the Scheme menu
