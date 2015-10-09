@@ -1,12 +1,10 @@
-Provenance requires ROMs to be zipped in order to be imported automatically. This is usually fine when downloading form a site on your device, as they are almost always zipped. But when transferring from your computer, make sure the ROM is inside a zip file.
-
 Using Built-in Web Server
 -----------------------
 - Now you can easily upload ROMs to your device.
 - Connect to a wireless network that your computer is also on.
 - Go to Settings in the app and select the Import/Export Game Saves & ROMs option.
-- Visit the local website the pop-up dialog tells you to visit
-- Go into the roms/ directory and upload all your desired ROMs in *.zip format.
+- Visit the local website the pop-up dialog tells you to visit.
+- Go into the roms/ directory and upload your ROMs.
 - Enjoy!
 
 Downloading from Safari
@@ -24,10 +22,15 @@ Using a Tool Like DiskAid or iExplore (Instructions for DiskAid, but should be e
 - Connect your device to your computer and open DiskAid.
 - Navigate to the apps sections and find and select Provenance.
 - Navigate to `Documents/roms` (if the `roms` folder doesn't exist inside `Documents`, create it).
-- Drag your zipped ROMs into the `roms` folder.
-- Once a ROM is finished copying it will be extracted and imported automatically.
+- Drag your ROMs into the `roms` folder.
+- Once a ROM is finished copying it will be extracted (if zipped) and imported automatically.
 
 Using iTunes
 ------------
 
 iTunes File Sharing support is currently broken, it'll be fixed shortly. When it's working again it'll be very similar to the instructions above for using a tool like DiskAid.
+
+Multi-File ROMS
+---------------
+
+Some ROMs consist of multiple files, such as CD-based ROMs for Sega MegaCD. When importing these ROMs into Provenance make sure they are always contained together in a ZIP archive, or else they will not be imported correctly.
