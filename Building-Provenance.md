@@ -13,9 +13,25 @@ Building Provenance
 Getting the Source
 ------------------
 
-You should always checkout the latest source code from git so that you benefit from the latest bug fixes and features. You can download from the releases page if you don't want to or can't use Git for whatever reason, but just know that those releases will likely be out of date.
+You should always checkout the latest source code from git so that you benefit from the latest bug fixes and features. You can download from the releases page if you don't want to or can't use Git for whatever reason, but just know that those releases will likely be out of date. Open Terminal and type:
 
-- Open Terminal and type `git clone https://github.com/jasarien/Provenance.git`
+`git clone https://github.com/jasarien/Provenance.git`
+
+Updating Previous Checkouts
+---------------------------
+
+If you've already cloned the repo and just want to update, run the following command from within the Provenance source folder:
+
+`git pull origin master`
+
+If you've made changes, git will tell you that you your changes would be overwritten by the merge. The easiest way around this is to reset the repo and pull, and then make your changes again, (since the only change you should be making is to the Bundle ID, this shouldn't be an issue).
+
+```
+git reset --hard HEAD
+git pull origin master
+```
+
+If all else fails, delete the Provenance folder and start over. Git is hard if you don't know what you're doing, and I could fill an entire page with git commands, but cloning from scratch is by far the easiest and fastest option when things go wrong.
 
 Compiling for iOS
 -----------------
