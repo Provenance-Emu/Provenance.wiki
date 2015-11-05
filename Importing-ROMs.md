@@ -30,6 +30,14 @@ Using iTunes
 
 iTunes File Sharing support is currently broken, it'll be fixed shortly. When it's working again it'll be very similar to the instructions above for using a tool like DiskAid.
 
+Using iCloud Drive
+------------
+
+- Upload your ROMs to iCloud Drive through icloud.com or through iCloud Drive within OS X.
+- Open iCloud Drive on your iOS device and browse to your ROM directory.
+- Tap the Info icon ("i") to the right of the ROM and tap the Share icon.
+- Locate the Copy to Provenance option and tap on it. This will automatically download the ROM to the directory used by Provenance. The ROM will be automatically categorized by system and the cover art will automatically download as well.
+
 Multi-File ROMS
 ---------------
 
