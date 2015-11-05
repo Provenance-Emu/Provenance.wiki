@@ -51,6 +51,8 @@ Compiling for iOS
 Building for tvOS
 -----------------
 
+You will need a `USB-C -> USB-A` cable to connect the Apple TV to your Mac, unless you have a new Macbook, with a USB-C port, in which case you'll need a `USB-C -> USB-C` cable.
+
 - Follow the steps above, except choose the "ProvenanceTV-Release" target and select your Apple TV from the devices list.
 
 Optimisations
