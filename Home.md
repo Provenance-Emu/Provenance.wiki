@@ -6,3 +6,6 @@
 
 [Sega MegaCD Instructions](https://github.com/jasarien/Provenance/wiki/Sega-MegaCD-Instructions)
 -----------------------
+
+[Famicom Disk System Instructions](https://github.com/jasarien/Provenance/wiki/Famicom-Disk-System-Instructions)
+-----------------------
