@@ -35,7 +35,7 @@ If all else fails, delete the Provenance folder and start over. Git is hard if y
 
 Alternatively, you could use a GUI Git client, like [Github Dektop](https://desktop.github.com/) - but I've never used it so I can't provide instructions.
 
-Compiling for iOS
+Building for iOS
 -----------------
 
 - Open the Provenance Xcode workspace (the white icon, not the blue icon). ![workspace](http://d.pr/i/1a1kH+)
