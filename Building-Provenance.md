@@ -10,8 +10,6 @@ Contents
     - [Optimisations](#optimisations)
     - [Updating](#updating)
 
-#####Building Provenance is easy. Everything is included, no need to download external dependencies or submodules, etc.
-
 Requirements
 ============
 
