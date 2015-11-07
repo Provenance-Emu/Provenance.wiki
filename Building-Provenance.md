@@ -59,3 +59,10 @@ Optimisations
 -------------
 
 Selecting the `-Release` schemes ensures that Provenance is built with the required optimisations to make it nice and snappy when playing your favourite games. If you build with the non `-Release` scheme then Provenance will be laggy, stuttery and have bad audio.
+
+Updating
+--------
+
+If you already have Provenance installed and you want to get the new features or bug fixes, follow the steps above for updating your source, and then build to your device as normal. The only caveat is that you need to use the same Bundle ID when updating as you set when you first installed. If you don't you'll end up installing two versions of Provenance side-by-side.
+
+If you installed Provenance from somewhere else, eg. iEmulators or BuildStore, you'll need to get an update from them, since they will have used a particular Bundle ID.
