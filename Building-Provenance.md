@@ -52,7 +52,7 @@ Building for iOS
 - Open the Provenance Xcode workspace (the white icon, not the blue icon). ![workspace](http://d.pr/i/1a1kH+)
 - Open Xcode preferences, and from the Accounts tab, sign in with your developer account.
 - From the project settings, select your Development Team and update the bundle ID to something unique. ![team](http://d.pr/i/1bhdg+)
-- Select *'Provenance-Release'* from the Scheme menu
+- Select **'Provenance-Release'** from the Scheme menu
 - Select your connected iOS device from the device menu
 - Hit the Run button.
 - You might see a message saying there are no signing identities found. Just press "Fix it" and rebuild.
