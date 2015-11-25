@@ -42,3 +42,9 @@ Multi-File ROMS
 ---------------
 
 Some ROMs consist of multiple files, such as CD-based ROMs for Sega MegaCD. When importing these ROMs into Provenance make sure they are always contained together in a ZIP archive, or else they will not be imported correctly.
+
+tvOS Simulator
+---------------
+
+While Provenance is running in the tvOS simulator, place zipped roms in the following folder:
+`~/Library/Developer/CoreSimulator/Devices/[tvOS simulator hash dir]/data/Containers/Data/Application/[provenance tvOS hash]/Library/Caches/roms`
