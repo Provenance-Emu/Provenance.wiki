@@ -39,8 +39,10 @@ If you've already cloned the repo and just want to update, run the following com
 If you've made changes, git will tell you that you your changes would be overwritten by the merge. The easiest way around this is to reset the repo and pull, and then make your changes again, (since the only change you should be making is to the Bundle ID, this shouldn't be an issue).
 
 ```
+git stash
 git reset --hard HEAD
 git pull origin master
+git stash pop
 ```
 
 If all else fails, delete the Provenance folder and start over. Git is hard if you don't know what you're doing, and I could fill an entire page with git commands, but cloning from scratch is by far the easiest and fastest option when things go wrong.
