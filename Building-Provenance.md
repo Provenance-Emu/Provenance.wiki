@@ -17,7 +17,7 @@ Requirements
 - Xcode 7+
 - iOS 9 SDK / tvOS SDK
 - [Free Apple Developer Account](http://developer.apple.com)
-- USB-C cable if building for Apple TV ([Something like this](http://www.amazon.co.uk/Standard-Charging-Reversible-Supported-BTV08BK/dp/B011TH8BB2/ref=sr_1_3?ie=UTF8&qid=1446893482&sr=8-3&keywords=usb-c+to+usb-a))
+- USB-C cable if building for Apple TV ([Something like this](http://www.amazon.com/Rankie-Hi-speed-Standard-Supported-3-3-Feet/dp/B010SFDKC6/ref=sr_1_3?ie=UTF8&qid=1453127701&sr=8-3&keywords=usb+c+cable))
 
 Building Provenance
 ===================
