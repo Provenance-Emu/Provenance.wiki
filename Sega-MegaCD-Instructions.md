@@ -7,9 +7,9 @@ You will need the correct BIOS files in `BIOS/com.provenance.segacd/`. You can f
 
 The requires BIOS for Mega CD are:
 
-- bios_CD_U.bin (US)
-- bios_CD_E.bin (Europe)
-- bios_CD_J.bin (Japan)
+- `bios_CD_U.bin` (US)
+- `bios_CD_E.bin` (Europe)
+- `bios_CD_J.bin` (Japan)
 
 If the files you have aren't named exactly as above, rename them to match.
 
