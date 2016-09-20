@@ -5,7 +5,7 @@ Famicom Disk System requires a BIOS in order to run ROMs.
 
 - Acquire a Famicom Disk System BIOS
 - Name it `disksys.rom`
-- Start the WebServer in Provenance (press the + button in the Game Library)
+- Start the WebServer in ProvenanceX (press the + button in the Game Library)
 - Create a folder named `BIOS` if it doesn't already exist
 - Inside `BIOS` create another folder named `com.provenance.fds`
 - Upload the Famicom BIOS into this folder.
