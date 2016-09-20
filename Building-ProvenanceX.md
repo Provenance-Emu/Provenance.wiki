@@ -2,7 +2,7 @@ Contents
 ========
 
 - [Requirements](#requirements)
-- [Building Provenance](#building-provenance)
+- [Building ProvenanceX](#building-provenance)
     - [Getting the Source](#getting-the-source)
     - [Updating Previous Checkouts](#updating-previous-checkouts)
     - [Building for iOS](#building-for-ios)
@@ -19,7 +19,7 @@ Requirements
 - [Free Apple Developer Account](http://developer.apple.com)
 - USB-C cable if building for Apple TV ([Something like this](http://www.apple.com/shop/product/HHSM2ZM/B/belkin-usb-a-to-usb-c-cable-usb-31?fnode=b131d7d391ef2bfb1c55e8199dbf47bc678be4d825289b11903ff9134da875e23eb6cd660968f47fe25d3078cf339ba1d1f6568e8e636539bff2ee886636186102813d6398a3ae78c0f90b9601943a34d31779086fdfbd44819a418603ec27b8))
 
-Building Provenance
+Building ProvenanceX
 ===================
 
 Getting the Source
@@ -27,12 +27,12 @@ Getting the Source
 
 You should always checkout the latest source code from git so that you benefit from the latest bug fixes and features. You can download from the releases page if you don't want to or can't use Git for whatever reason, but just know that those releases will likely be out of date. Open Terminal and type:
 
-`git clone https://github.com/jasarien/Provenance.git`
+`git clone https://github.com/Armored-Dragon/ProvenanceX.git`
 
 Updating Previous Checkouts
 ---------------------------
 
-If you've already cloned the repo and just want to update, run the following command from within the Provenance source folder:
+If you've already cloned the repo and just want to update, run the following command from within the ProvenanceX source folder:
 
 `git pull origin master`
 
@@ -45,22 +45,22 @@ git pull origin master
 git stash pop
 ```
 
-If all else fails, delete the Provenance folder and start over. Git is hard if you don't know what you're doing, and I could fill an entire page with git commands, but cloning from scratch is by far the easiest and fastest option when things go wrong.
+If all else fails, delete the ProvenanceX folder and start over. Git is hard if you don't know what you're doing, and I could fill an entire page with git commands, but cloning from scratch is by far the easiest and fastest option when things go wrong.
 
 Alternatively, you could use a GUI Git client, like [Github Desktop](https://desktop.github.com/) - but I've never used it so I can't provide instructions.
 
 Building for iOS
 -----------------
 
-- Open the Provenance Xcode workspace (the white icon, not the blue icon). ![workspace](http://d.pr/i/1a1kH+)
+- Open the ProvenanceX Xcode workspace (the white icon, not the blue icon). ![workspace](http://d.pr/i/1a1kH+)
 - Open Xcode preferences, and from the Accounts tab, sign in with your developer account.
 - From the project settings, select your Development Team and update the bundle ID to something unique. ![team](http://d.pr/i/1bhdg+)
-- Select **'Provenance-Release'** from the Scheme menu
+- Select **'ProvenanceX-Release'** from the Scheme menu
 - Select your connected iOS device from the device menu
 - Hit the Run button.
 - You might see a message saying there are no signing identities found. Just press "Fix it" and rebuild.
 - Provenance will compile and run on your iOS device.
-- Close Provenance and unplug your device, you're done. Enjoy!
+- Close ProvenanceX and unplug your device, you're done. Enjoy!
 
 Building for tvOS
 -----------------
@@ -73,11 +73,11 @@ You will need a `USB-C -> USB-A` cable to connect the Apple TV to your Mac, unle
 Optimisations
 -------------
 
-Selecting the `-Release` schemes ensures that Provenance is built with the required optimisations to make it nice and snappy when playing your favourite games. If you build with the non `-Release` scheme then Provenance will be laggy, stuttery and have bad audio.
+Selecting the `-Release` schemes ensures that ProvenanceX is built with the required optimizations to make it nice and snappy when playing your favorite games. If you build with the non `-Release` scheme then ProvenanceX will be laggy, stuttery and have bad audio.
 
 Updating
 --------
 
-If you already have Provenance installed and you want to get the new features or bug fixes, follow the steps above for updating your source, and then build to your device as normal. The only caveat is that you need to use the same Bundle ID when updating as you set when you first installed. If you don't you'll end up installing two versions of Provenance side-by-side.
+If you already have ProvenanceX installed and you want to get the new features or bug fixes, follow the steps above for updating your source, and then build to your device as normal. The only caveat is that you need to use the same Bundle ID when updating as you set when you first installed. If you don't you'll end up installing two versions of ProvenanceX side-by-side.
 
-If you installed Provenance from somewhere else, eg. iEmulators or BuildStore, you'll need to get an update from them, since they will have used a particular Bundle ID.
+If you installed ProvenanceX from somewhere else, eg. iEmulators or BuildStore, you'll need to get an update from them, since they will have used a particular Bundle ID.
