@@ -1,11 +1,11 @@
-[Building ProvenanceX](https://github.com/Armored-Dragon/ProvenanceX/wiki/Building-Provenance)
+[Building Provenance](https://github.com/jasarien/Provenance/wiki/Building-Provenance)
 -----------------------
 
-[Importing ROMs](https://github.com/Armored-Dragon/ProvenanceX/wiki/Importing-ROMs)
+[Importing ROMs](https://github.com/jasarien/Provenance/wiki/Importing-ROMs)
 -----------------------
 
-[Sega MegaCD Instructions](https://github.com/Armored-Dragon/ProvenanceX/wiki/Sega-MegaCD-Instructions)
+[Sega MegaCD Instructions](https://github.com/jasarien/Provenance/wiki/Sega-MegaCD-Instructions)
 -----------------------
 
-[Famicom Disk System Instructions](https://github.com/Armored-Dragon/ProvenanceX/wiki/Famicom-Disk-System-Instructions)
+[Famicom Disk System Instructions](https://github.com/jasarien/Provenance/wiki/Famicom-Disk-System-Instructions)
 -----------------------
