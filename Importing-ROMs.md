@@ -12,15 +12,15 @@ Downloading from Safari
 
 - Navigate to your favourite ROM site and find your ROM and download it.
 - When the download is complete, Safari will show a screen with the ROM file in the centre and two buttons at the top "Open in..." and "Open in <appname>".
-- Select "Open in..." and choose Provenance from the list of apps that appear.
+- Select "Open in..." and choose ProvenanceX from the list of apps that appear.
 - The ROM will be imported automatically.
 
-Using a Tool Like DiskAid or iExplore (Instructions for DiskAid, but should be easy to apply to other tools)
+Using a Tool Like DiskAid or iExplorer (Instructions for DiskAid, but should be easy to apply to other tools)
 ------------------------------------------------------------------------------------------------------------
 
-- Open Provenance on your device.
+- Open ProvenanceX on your device.
 - Connect your device to your computer and open DiskAid.
-- Navigate to the apps sections and find and select Provenance.
+- Navigate to the apps sections and find and select ProvenanceX.
 - Navigate to `Documents/roms` (if the `roms` folder doesn't exist inside `Documents`, create it).
 - Drag your ROMs into the `roms` folder.
 - Once a ROM is finished copying it will be extracted (if zipped) and imported automatically.
@@ -36,9 +36,9 @@ Using iCloud Drive
 - Upload your ROMs to iCloud Drive through icloud.com or through iCloud Drive within OS X.
 - Open iCloud Drive on your iOS device and browse to your ROM directory.
 - Tap the Info icon ("i") to the right of the ROM and tap the Share icon.
-- Locate the Copy to Provenance option and tap on it. This will automatically download the ROM to the directory used by Provenance. The ROM will be automatically categorized by system and the cover art will automatically download as well.
+- Locate the Copy to ProvenanceX option and tap on it. This will automatically download the ROM to the directory used by ProvenanceX. The ROM will be automatically categorized by system and the cover art will automatically download as well.
 
 Multi-File ROMS
 ---------------
 
-Some ROMs consist of multiple files, such as CD-based ROMs for Sega MegaCD. When importing these ROMs into Provenance make sure they are always contained together in a ZIP archive, or else they will not be imported correctly.
+Some ROMs consist of multiple files, such as CD-based ROMs for Sega MegaCD. When importing these ROMs into ProvenanceX make sure they are always contained together in a ZIP archive, or else they will not be imported correctly.
