@@ -84,3 +84,11 @@ Updating
 If you already have Provenance installed and you want to get the new features or bug fixes, follow the steps above for updating your source, and then build to your device as normal. The only caveat is that you need to use the same Bundle ID when updating as you set when you first installed. If you don't you'll end up installing two versions of Provenance side-by-side.
 
 If you installed Provenance from somewhere else, eg. iEmulators or BuildStore, you'll need to get an update from them, since they will have used a particular Bundle ID.
+
+### Provisioning profile expiration
+
+If you're on a free Apple Developer account, your provisioning profile will only be valid for a short period of time. At this time of writing (Nov 2016), it's set to 7 days. When your profile expires, [Provenance will not boot ](https://github.com/jasarien/Provenance/issues/460) anymore until you rebuild or resign the application.
+
+This can't be circumvented except by getting a paid account, which lets you sign an app for a whole year. (Or if Provenance is ever allowed on the App Store.)
+
+Rebuilding the app on top of your old build (without removing it first) will allow you to keep all your settings and ROMs intact.
