@@ -62,7 +62,7 @@ Building for iOS
 - Provenance will compile and run on your iOS device.
 - Close Provenance and unplug your device, you're done. Enjoy!
 
-If you receive errors such as missing files, or unable to find built products, please ensure your build location is set to Xcode's default.
+If you receive errors such as missing files, or unable to find built products, please ensure your build location is set to Xcode's default in Xcode > Preferences > Locations.
 
 Building for tvOS
 -----------------
