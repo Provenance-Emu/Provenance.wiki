@@ -1,3 +1,6 @@
+[Installing The Prebuilt IPAs](https://github.com/jasarien/Provenance/wiki/Installing-using-the-prebuilt-IPAs)
+-----------------------
+
 [Building Provenance](https://github.com/jasarien/Provenance/wiki/Building-Provenance)
 -----------------------
 
