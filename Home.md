@@ -12,3 +12,6 @@
 
 [Famicom Disk System Instructions](https://github.com/jasarien/Provenance/wiki/Famicom-Disk-System-Instructions)
 -----------------------
+
+[PlayStation Instructions](https://github.com/jasarien/Provenance/wiki/Playstation-Instructions)
+-----------------------
