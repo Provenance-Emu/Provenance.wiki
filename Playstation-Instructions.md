@@ -21,6 +21,8 @@ if you're sure they're the correct files but they still do not auto import, you 
 # Importing ROMs
 Any Playstation ROMs must be a cue sheet + binary images (eg. one `.cue` and one or more `.bin`/`.img` files, etc). ISO's with separate music files are not supported.
 
+**They must be imported as a zip archive so that all files are imported together.**
+
 Eg. Oddworld - Abe's Oddysee comprises `Oddworld - Abe's Oddysee (USA) (v1.1).bin` & `Oddworld - Abe's Oddysee (USA) (v1.1).cue`.
 
 The .cue file is a cuesheet. It contains information about the audio tracks on the CDROM and a reference to the binary CDROM image (the .bin file).
