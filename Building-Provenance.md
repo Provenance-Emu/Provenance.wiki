@@ -64,6 +64,17 @@ Building for iOS
 
 If you receive errors such as missing files, or unable to find built products, please ensure your build location is set to Xcode's default in Xcode > Preferences > Locations.
 
+#### Spotlight Search: ####
+
+_Requires Apple Developer account_
+Similar to TopShelf configuration for tvOS
+
+* Add a new App Group to your Apple developer portal at https://developer.apple.com
+* Enable App Groups on the Spotlight target, and specify an App Group ID
+* Provenance Project -> Spotlight Target -> Capabilities Section -> App Groups
+* Enable App Groups on the Provenance iOS target, using the same App Group ID
+* Define the value for PVAppGroupId in PVAppConstants.swift to that App Group ID
+
 Building for tvOS
 -----------------
 
@@ -74,6 +85,17 @@ You will need a `USB-C -> USB-A` cable to connect the Apple TV to your Mac, unle
 
 A note for Xcode 8:
 - You will need to update the bundle identifier for ProvenanceTV and TopShelf. If a build fails due to not updating both properly, you will need to select Product -> Clean and rebuild after updating.
+
+#### TopShelf: ####
+
+_Requires Apple Developer account_
+Similar to Spotlight configuration for iOS
+
+* Add a new App Group to your Apple developer portal at https://developer.apple.com
+* Enable App Groups on the TopShelf target, and specify an App Group ID
+* Provenance Project -> TopShelf Target -> Capabilities Section -> App Groups
+* Enable App Groups on the Provenance TV target, using the same App Group ID
+* Define the value for PVAppGroupId in PVAppConstants.swift to that App Group ID
 
 Optimisations
 -------------
