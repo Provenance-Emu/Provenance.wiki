@@ -7,6 +7,15 @@ Using Built-in Web Server
 - Go into the roms/ directory and upload your ROMs.
 - Enjoy!
 
+### WebDav ###
+When starting the built in web server from the instructions above, a WebDav server is also start.
+Point any WebDav client to the ip address at port 81.
+Apple TV has an option in settings to have the WebDav server always running in the background to avoid having to always manually start it.
+
+OS X Finder has WebDav capabilities built-in. Go to Finder from the OS X menu bar, 'Go' -> 'Connect to server...'.
+Enter `http://deviceip:81`, connect as guest, and Finder will mount Provenance as a new drive.
+You can then Drag and Drop files back and forth, including folders which you can't do with the Web server.
+
 Downloading from Safari
 -----------------------
 
