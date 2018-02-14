@@ -15,3 +15,6 @@
 
 [PlayStation Instructions](https://github.com/jasarien/Provenance/wiki/Playstation-Instructions)
 -----------------------
+
+[N64 HiRes textures Instructions](https://github.com/jasarien/Provenance/wiki/N64-High-Resolution-texture-instructions)
+-----------------------
