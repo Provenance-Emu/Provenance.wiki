@@ -56,16 +56,17 @@ Multi-Disc CD Games
 ---------------
 
 Games that have multiple CDs must be accompanied by a m3u file that matches the name of the first disc.
+
 `Final Fantasy VII (USA) (Disc 1).cue` would require a m3u named `Final Fantasy VII (USA).m3u`.
 
 The .m3u is a basic plain text file with the following format,
-    ```
+  
     Final Fantasy VII (USA) (Disc 1).cue
     Final Fantasy VII (USA) (Disc 2).cue
     Final Fantasy VII (USA) (Disc 3).cue
-    ```
+
 If you have already imported a multi-cd game, you can copy your newly created .m3u file into the same directory as the CD bin/cues.
 
-Use either the Web WWW or WebDav server to upload the file. (Instrunctions)[https://github.com/jasarien/Provenance/wiki/Importing-ROMs#using-built-in-web-server]
+Use either the Web WWW or WebDav server to upload the file. [Instructions](https://github.com/jasarien/Provenance/wiki/Importing-ROMs#using-built-in-web-server)
 
 In the example given about, that would be `com.provenance.psx/Final Fantasy VII (USA).m3u`
