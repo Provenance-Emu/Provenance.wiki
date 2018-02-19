@@ -64,6 +64,20 @@ Unfortunately, due to a bug in the importer, there is currently no notification 
 
 # Multi-Disc Games
 
-Multi-Disc Games such as Final Fantasy 7, Resident Evil 2, etc. are not currently fully supported. They will import as separate games in the library and will not share save files. This means that progression through these games is not currently possible -- even if each disc is playable individually, since the saves will not be read. (It may be possible if save files are modified by hand, if you know exactly what you're doing, but this is by no means a solution).
+Multi-disc games make use of M3U playlist files. If your PSX game doesn't already have an M3U file, you'll need to create it. It's a simple task. All you need to do is create a new text file with the file name of each CUE sheet file your game needs per line. 
 
-Multi-Disc support should be prioritised for a future version.
+Example:
+
+Final Fantasy VII has 3 discs, so you should have 3 CUE files and 3 BIN files. Your M3U file will need to look like:
+
+> Final Fantasy VII (USA) (Disc 1).m3u
+```
+Final Fantasy VII (USA) (Disc 1).cue
+Final Fantasy VII (USA) (Disc 2).cue
+Final Fantasy VII (USA) (Disc 3).cue
+```
+Include the playlist file with your ROMs inside a zip and import them all together.
+
+# Swapping Discs
+
+When you start a multi-disc game, Provenance will load the first disc by default. You can swap discs by opening the menu and choosing 'Swap Disc'. You'll see another menu allowing you to choose which number disc to load. If the game is prompting you to insert a specific disc, it should automatically continue after you swap the disc. In other cases, where you might want to start with a disc other than the first, you will need to swap to that disc and then reset the game to restart the emulator with that disc loaded.
