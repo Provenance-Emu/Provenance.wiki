@@ -1,9 +1,3 @@
-# Known Issues
-
-- PlayStation games may start in slow speed rather than normal. This issue is being investigated. For now, the work around is to choose normal speed from the menu after starting the game. 
-- Using the CRT filter with PlayStation emulation will cause performance reductions on certain hardware. It is not recommended to use the CRT filter with PlayStation emulation.
-- The L2 and R2 buttons do not appear on the on-screen touch controls, but are mapped to the shoulder buttons on an MFi controller. It is recommended that an MFi controller is used when playing PSX ROMs.
-
 # BIOS
 Playstation support in Provenance requires that 3 BIOS ROMs are installed. The 3 files required are:
 
