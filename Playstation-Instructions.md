@@ -70,7 +70,7 @@ Example:
 
 Final Fantasy VII has 3 discs, so you should have 3 CUE files and 3 BIN files. Your M3U file will need to look like:
 
-> Final Fantasy VII (USA) (Disc 1).m3u
+> Final Fantasy VII (USA).m3u
 ```
 Final Fantasy VII (USA) (Disc 1).cue
 Final Fantasy VII (USA) (Disc 2).cue
