@@ -59,8 +59,8 @@ They should auto import, but if they don't just move them into the `/com.provena
 
 # Conflicts
 
-Since Provenance now supports multiple systems that use CD-Based ROMs, it's likely that you'll get a conflict on import. This means that Provenance was unable to determine which system the CD-Based ROM should be imported to.
-Unfortunately, due to a bug in the importer, there is currently no notification that a conflict has occurred. If you don't see your newly imported ROM appear in the library after the import, go to Provenance's settings within the app, and go to the Manage Conflicts section. You should see your game listed here (it might be listed multiple times if it's made of multiple files). Tap each name and choose which system to manually import it to.
+Since Provenance now supports multiple systems that use CD-Based ROMs, it's possible that you'll get a conflict on import if the MD5 matching fails. This means that Provenance was unable to determine which system the CD-Based ROM should be imported to.
+If you don't see your newly imported ROM appear in the library after the import, or if you get an alert notifying of a conflict, go to Provenance's settings within the app, and go to the Manage Conflicts section. You should see your game listed here (it might be listed multiple times if it's made of multiple files). Tap each name and choose which system to manually import it to.
 
 # Multi-Disc Games
 
