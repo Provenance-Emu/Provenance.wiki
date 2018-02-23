@@ -113,6 +113,6 @@ If you installed Provenance from somewhere else, eg. iEmulators or BuildStore, y
 
 If you're on a free Apple Developer account, your provisioning profile will only be valid for a short period of time. At this time of writing (Nov 2016), it's set to 7 days. When your profile expires, [Provenance will not boot ](https://github.com/jasarien/Provenance/issues/460) anymore until you rebuild or resign the application.
 
-This can't be circumvented except by getting a paid account, which lets you sign an app for a whole year. (Or if Provenance is ever allowed on the App Store.)
+This can't be circumvented except by getting a paid account, which lets you sign an app for a whole year.
 
-Rebuilding the app on top of your old build (without removing it first) will allow you to keep all your settings and ROMs intact.
+Rebuilding the app on top of your old build (without removing it first and by using the same BundleID as you did originally) will allow you to keep all your settings and ROMs intact.
