@@ -3,4 +3,4 @@ The prebuilt IPAs available from the [releases page](https://github.com/jasarien
 To do this, you can use a tool such as Cydia Impactor. [Instructions for this can be found here
 ](http://www.redmondpie.com/sideload-ios-apps-on-windows-mac-with-cydia-impactor-without-jailbreak-heres-how/).
 
-You will still need to have an [Apple iOS developer](https://developer.apple.com/programs/enroll/) account to use this method.
+You will still need to have an [Apple iOS developer](https://developer.apple.com/) account to use this method.
