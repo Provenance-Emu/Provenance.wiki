@@ -1,9 +1,9 @@
 Installing Prebuilt .ipa (Side-Loading)
 =======================================
 
-Prebuilt .ipa releases are available via [Releases](https://github.com/jasarien/Provenance/releases) and need to be re-signed using your own developer profile(s) when installing, using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/).* ([Instructions](http://www.redmondpie.com/sideload-ios-apps-on-windows-mac-with-cydia-impactor-without-jailbreak-heres-how/))
+Prebuilt .ipa releases are available via [Releases](https://github.com/jasarien/Provenance/releases) and need to be re-signed using your own developer profile(s) when installing, using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/).° ([Instructions](http://www.redmondpie.com/sideload-ios-apps-on-windows-mac-with-cydia-impactor-without-jailbreak-heres-how/))
 
-<Sup>*You will still need to have an [Apple iOS Developer](https://developer.apple.com/) account to use this method.</sup>
+<sup>° You will still need to have an [Apple iOS Developer](https://developer.apple.com/) account to use this method.</sup>
 
 
 Building from Source (via Xcode)
