@@ -53,7 +53,7 @@ Copying
 -------
 
 - Open app where ROMs are stored or accessible…
-  - _Apple Files ([iCloud Drive](https://www.apple.com/icloud/icloud-drive/)), [Dropbox](https://itunes.apple.com/us/app/dropbox/id327630330), [Box](https://itunes.apple.com/us/app/box-for-iphone-and-ipad/id290853822), [Google Drive](https://itunes.apple.com/us/app/google-drive/id507874739), [Nextcloud](https://itunes.apple.com/us/app/nextcloud/id1125420102), [FileBrowser](https://itunes.apple.com/us/app/filebrowser-computers-cloud/id364738545), etc…_
+  - _Apple Files ([iCloud Drive](https://www.apple.com/icloud/icloud-drive/)), [Dropbox](https://itunes.apple.com/us/app/dropbox/id327630330), [Google Drive](https://itunes.apple.com/us/app/google-drive/id507874739), [Nextcloud](https://itunes.apple.com/us/app/nextcloud/id1125420102), [FileBrowser](https://itunes.apple.com/us/app/filebrowser-computers-cloud/id364738545), etc…_
 - Navigate to your ROMs directory and tap the ROM you wish to copy to Provenance _or_ it's button that gets you to a `Share` or `Export` option, depending on the app).
 - Locate the `Copy to Provenance` option and tap it. Done.
 
@@ -61,11 +61,11 @@ Copying
 Injecting
 ---------
 
-#### iTunes
+### iTunes
 
 **NOTICE:** iTunes File Sharing support is currently broken, it'll be fixed shortly. (When fixed refer to the instructions in [Other Tools](#other-tools), below until this is updated.)
 
-#### Other Tools
+### Other Tools
 
 - Connect your device to your computer and open [DiskAid](https://fiplab.com/apps/disk-aid-for-mac), [iExplorer](https://macroplant.com/iexplorer), [iPhone Explorer](https://www.macblurayplayer.com/iphone-explorer-mac.htm), or similar app…¹
 - Locate Provenance App.
