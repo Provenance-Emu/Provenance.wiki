@@ -23,17 +23,16 @@ Uploading
     - In Settings, select the `Import/Export` option.²
 
 ### Web Server UI
-2. On computer, go to the URL `http://[deviceip]` in the pop-up dialog.
-3. Open the `roms` directory and upload your ROMs.
+3. On computer, go to the URL `http://[deviceip]` in the pop-up dialog.
+4. Open the `roms` directory and upload your ROMs.
     - _`Upload Files…` button allows multiple file selections._
     - _Drag & Drop is also supported._
 
 ### WebDav Clients
-
-2. On computer, open a WebDav Client…
+3. On computer, open a WebDav Client…
     - macOS Finder: `Menu Bar` -> `Go` -> `Connect to server...`
-3. Enter `http://[deviceip]:81`, connect as guest, and Finder will mount Provenance as a new drive.
-4. Open `roms` folder and Drag & Drop your files.
+4. Enter `http://[deviceip]:81`, connect as guest, and Finder will mount Provenance as a new drive.
+5. Open `roms` folder and Drag & Drop your files.
 
 <sup>¹ When starting Web Server, a WebDav server is also started. On Apple TV, Provenance has an option in Settings to have the WebDav Server always running in the background to avoid having to always manually start it.</sup>
 
@@ -43,19 +42,19 @@ Uploading
 Downloading
 -----------
 
-- Open a Mobile Browser (Safari, Chrome, etc)…
-- Navigate to your preferred ROM host site and find your ROM and download it.
-- Once downloaded, it will show the ROM file and options: `Open in...` and `Open in [appname]`
-- Select `Open in...` and choose `Provenance` from the list of apps that appear. Done.
+1. Open a Mobile Browser (Safari, Chrome, etc)…
+2. Navigate to your preferred ROM host site and find your ROM and download it.
+3. Once downloaded, it will show the ROM file and options: `Open in...` and `Open in [appname]`
+4. Select `Open in...` and choose `Provenance` from the list of apps that appear. Done.
 
 
 Copying
 -------
 
-- Open app where ROMs are stored or accessible…
-  - _Apple Files ([iCloud Drive](https://www.apple.com/icloud/icloud-drive/)), [Dropbox](https://itunes.apple.com/us/app/dropbox/id327630330), [Google Drive](https://itunes.apple.com/us/app/google-drive/id507874739), [Nextcloud](https://itunes.apple.com/us/app/nextcloud/id1125420102), [FileBrowser](https://itunes.apple.com/us/app/filebrowser-computers-cloud/id364738545), etc…_
-- Navigate to your ROMs directory and tap the ROM you wish to copy to Provenance _or_ it's button that gets you to a `Share` or `Export` option, depending on the app.
-- Locate and tap `Copy to Provenance` option. Done.
+1. Open app where ROMs are stored or accessible…
+    - _Apple Files ([iCloud Drive](https://www.apple.com/icloud/icloud-drive/)), [Dropbox](https://itunes.apple.com/us/app/dropbox/id327630330), [Google Drive](https://itunes.apple.com/us/app/google-drive/id507874739), [Nextcloud](https://itunes.apple.com/us/app/nextcloud/id1125420102), [FileBrowser](https://itunes.apple.com/us/app/filebrowser-computers-cloud/id364738545), etc…_
+2. Navigate to your ROMs directory and tap the ROM you wish to copy to Provenance _or_ it's button that gets you to a `Share` or `Export` option, depending on the app.
+3. Locate and tap `Copy to Provenance` option. Done.
 
 
 Injecting
@@ -67,10 +66,10 @@ Injecting
 
 ### Other Tools
 
-- Connect device to computer and open [DiskAid](https://fiplab.com/apps/disk-aid-for-mac), [iExplorer](https://macroplant.com/iexplorer), [iPhone Explorer](https://www.macblurayplayer.com/iphone-explorer-mac.htm), or similar app…¹
-- Locate Provenance App.
-- Navigate to `Documents/roms` (if the `roms` folder doesn't exist inside `Documents`, create it).
-- Drag your ROMs into the `roms` folder. Done.
+1. Connect device to computer and open [DiskAid](https://fiplab.com/apps/disk-aid-for-mac), [iExplorer](https://macroplant.com/iexplorer), [iPhone Explorer](https://www.macblurayplayer.com/iphone-explorer-mac.htm), or similar app…¹
+2. Locate Provenance App.
+3. Navigate to `Documents/roms` (if the `roms` folder doesn't exist inside `Documents`, create it).
+4. Drag your ROMs into the `roms` folder. Done.
 
 <sup>¹ [Exporting files](https://github.com/jasarien/Provenance/wiki/Exporting-Files) (ROMs, saves, cover art) is usually supported in these apps…</sup>
 
