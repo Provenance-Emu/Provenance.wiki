@@ -23,7 +23,7 @@ Uploading
     - In Settings, select the `Import/Export` option.²
 
 ### Web Server UI
-2. On computer, go to the URL (http://[deviceip]) in the pop-up dialog.
+2. On computer, go to the URL `http://[deviceip]` in the pop-up dialog.
 3. Open the `roms` directory and upload your ROMs.
     - _`Upload Files…` button allows multiple file selections._
     - _Drag & Drop is also supported._
