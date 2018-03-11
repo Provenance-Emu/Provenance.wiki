@@ -11,5 +11,5 @@
 - [N64: High-Res Textures](https://github.com/jasarien/Provenance/wiki/Instructions:-N64:-High-Resolution-Textures)
 
 #### [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)
-#### [Release Schedule](https://github.com/jasarien/Provenance/milestones)
+#### [Release Roadmap](https://github.com/jasarien/Provenance/milestones)
 
