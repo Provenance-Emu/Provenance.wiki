@@ -1,7 +1,7 @@
 ### Welcome.
 The Provenance Wiki hosts key setup and usage instructions, known issues and code of conduct for our GitHub itself. 
 
-> **Attention**: 🗳 [Voting/Suggestions](https://github.com/jasarien/Provenance/issues/733) for an open-discussion community platform 💬 is currently open—all are welcome.
+> **Attention**: 🗳 [Voting/Suggestions](https://github.com/jasarien/Provenance/issues/733) for an open-discussion community platform 💬 is currently open and all are welcome.
 
 Before posting new issues, we ask you to please read up on [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage). _Thank you._
 
