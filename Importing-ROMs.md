@@ -9,10 +9,10 @@ There are multiple ways supported for importing ROMs into Provenance:
   - [Other Tools](#other-tools)
 
 #### Requirements:
- - All multi-file ROMs ***must*** to be uploaded as single `.zip` or `.7z` archives.* ([Instructions](#multi-file-roms))
+ - All multi-file ROMs ***must*** to be uploaded as single `.zip` or `.7z` archives.° ([Instructions](#multi-file-roms))
  - All multi-disc ROMs ***must*** include a `.m3u` file in their archive. ([Instructions](#multi-disc-games))
 
-*Though not required, it's recommended to upload _all_ ROMs as archives.
+<sup>° Though not required, it's recommended to upload _all_ ROMs as archives.</sup>
 
 Uploading
 ---------
@@ -35,9 +35,9 @@ Uploading
 3. Enter `http://[deviceip]:81`, connect as guest, and Finder will mount Provenance as a new drive.
 4. Open `roms` folder and Drag & Drop your files.
 
-¹When starting Web Server, a WebDav server is also started. On Apple TV, Provenance has an option in Settings to have the WebDav Server always running in the background to avoid having to always manually start it.
+<sup>¹ When starting Web Server, a WebDav server is also started. On Apple TV, Provenance has an option in Settings to have the WebDav Server always running in the background to avoid having to always manually start it.</sup>
 
-²[Exporting files](https://github.com/jasarien/Provenance/wiki/Exporting-Files) (ROMs, saves, cover art) is also supported in both methods.
+<sup>² [Exporting files](https://github.com/jasarien/Provenance/wiki/Exporting-Files) (ROMs, saves, cover art) is also supported in both methods.</sup>
 
 
 Downloading
@@ -72,7 +72,7 @@ Injecting
 - Navigate to `Documents/roms` (if the `roms` folder doesn't exist inside `Documents`, create it).
 - Drag your ROMs into the `roms` folder. Done.
 
-¹[Exporting files](https://github.com/jasarien/Provenance/wiki/Exporting-Files) (ROMs, saves, cover art) is usually supported in these apps…
+<sup>¹ [Exporting files](https://github.com/jasarien/Provenance/wiki/Exporting-Files) (ROMs, saves, cover art) is usually supported in these apps…</sup>
 
 
 ---------------
@@ -101,9 +101,9 @@ FILE "[game].bin" BINARY
 ```
 
 
-¹If you have lost or damaged a `.cue` file or otherwise need to locate the original track settings outlined in it you may want to check out [redump.org](http://redump.org/discs/) which archives and hosts `.cue` sheets for many if not all cd-based games.
+<sup>¹ If you have lost or damaged a `.cue` file or otherwise need to locate the original track settings outlined in it you may want to check out [redump.org](http://redump.org/discs/) which archives and hosts `.cue` sheets for many if not all cd-based games.</sup>
 
-²If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, but do so at your own risk. The archive filename is irrelevant as it is discarded after unarchiving.
+<sup>² If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, but do so at your own risk. The archive filename is irrelevant as it is discarded after unarchiving.</sup>
 
 
 ### Multi-Disc Games
@@ -130,4 +130,4 @@ All multi-disc ROMs ***must*** include a `.m3u` file _in_ their archive `.zip` o
     Final Fantasy VII (USA) (Disc 3).cue
 ```
 
-³`.m3u` filename is independent of the `.bin/cue` files, but it is recommended to use the truncated name: excluding " (Disc #)"
+<sup>³ `.m3u` filename is independent of the `.bin/cue` files, but it is recommended to use the truncated name: excluding " (Disc #)"</sup>
