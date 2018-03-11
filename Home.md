@@ -1,5 +1,4 @@
-Welcome.
-========
+### Welcome.
 
 The Provenance Wiki hosts key setup and usage instructions, known issues, and code of conduct for the our GitHub itself.
 
