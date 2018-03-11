@@ -12,9 +12,6 @@ Before posting new issues, we ask you to please read up on [Issues Usage](https:
 [Exporting Files](https://github.com/jasarien/Provenance/wiki/Exporting-Files)
 -----------------------
 
-[Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)
------------------------
-
 Core-Specific Instructions
 --------------------------
 
@@ -23,3 +20,13 @@ Core-Specific Instructions
 - **[Sony PlayStation (PS1)](https://github.com/jasarien/Provenance/wiki/Instructions:-PlayStation)**
 - **[Nintendo 64 (N64): High Resolution Textures](https://github.com/jasarien/Provenance/wiki/Instructions:-N64:-High-Resolution-Textures)**
 
+
+[Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)
+-----------------------
+
+[Release Roadmap](https://github.com/jasarien/Provenance/milestones)
+-----------------------
+
+An [vote/suggest](https://github.com/jasarien/Provenance/issues/733) panel for an open-discussion community platform is currently open, and you are welcome to participate. 
+
+**Thank you for supporting the Provenance project.** We hope you enjoy the app.
