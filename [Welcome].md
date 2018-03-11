@@ -4,26 +4,19 @@ The Provenance Wiki hosts key setup and usage instructions, known issues, and co
 
 Before posting new issues, we ask you to please read up on [Issues Usage](https://github.com/jasarien/Provenance/wiki/1.-Issues-Usage), which will help us save a lot of time in managing this project. Thank you.
 
-[Installing The Prebuilt IPAs](https://github.com/jasarien/Provenance/wiki/Installing-using-the-prebuilt-IPAs)
------------------------
-
-[Building Provenance](https://github.com/jasarien/Provenance/wiki/Building-Provenance)
+[Installing Provenance](https://github.com/jasarien/Provenance/wiki/Installing-Provenance)
 -----------------------
 
 [Importing ROMs](https://github.com/jasarien/Provenance/wiki/Importing-ROMs)
 -----------------------
 
-[Issues Usage](https://github.com/jasarien/Provenance/wiki/1.-Issues-Usage)
+[Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)
 -----------------------
 
-[Sega MegaCD Instructions](https://github.com/jasarien/Provenance/wiki/Sega-MegaCD-Instructions)
------------------------
+Core-Specific Instructions
+--------------------------
+* [Sega MegaCD](https://github.com/jasarien/Provenance/wiki/Instructions-Sega-MegaCD)
+* [Famicom Disk System](https://github.com/jasarien/Provenance/wiki/Instructions-Famicom-Disk-System)
+* [PlayStation Instructions](https://github.com/jasarien/Provenance/wiki/Instructions-PlayStation)
+* [N64 High Resolution Instructions](https://github.com/jasarien/Provenance/wiki/Instructions-N64-High-Resolution-Textures)
 
-[Famicom Disk System Instructions](https://github.com/jasarien/Provenance/wiki/Famicom-Disk-System-Instructions)
------------------------
-
-[PlayStation Instructions](https://github.com/jasarien/Provenance/wiki/Playstation-Instructions)
------------------------
-
-[N64 HiRes textures Instructions](https://github.com/jasarien/Provenance/wiki/N64-High-Resolution-texture-instructions)
------------------------
