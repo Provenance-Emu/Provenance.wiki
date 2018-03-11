@@ -17,7 +17,7 @@ There are multiple ways supported for importing ROMs into Provenance:
 Uploading
 ---------
 
-1. Make sure your WiFi is turned on and your device is connected the same network as your computer.
+1. Make sure your WiFi is turned on and your device is connected the _same network as your computer._
 2. In Provenance: Turn on the Web Server:¹
     - Select the `+` button in the Game Library, or…
     - In Settings, select the `Import/Export` option.²
