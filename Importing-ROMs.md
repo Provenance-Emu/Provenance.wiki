@@ -108,7 +108,7 @@ FILE "[game].bin" BINARY
 
 ### Multi-Disc Games
 
-All multi-disc ROMs ***must*** include a `.m3u` file _in_ their archive `.zip` or `.7z` archive.
+All multi-disc ROMs ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` archive.
 
 **Contents of Final Fantasy VII (USA).7z**:
 ``` 
