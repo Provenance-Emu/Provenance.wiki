@@ -130,4 +130,4 @@ All multi-disc ROMs ***must*** include a `.m3u` file _in_ their archive `.zip` o
     Final Fantasy VII (USA) (Disc 3).cue
 ```
 
-<sup>³ `.m3u` filename is independent of the `.bin/cue` files, but it is recommended to use the truncated name: excluding " (Disc #)"</sup>
+<sup>³ `.m3u` filenames are independent of the `.bin/cue` files, but a truncated name is recommended: ~(Disc #)~ </sup>
