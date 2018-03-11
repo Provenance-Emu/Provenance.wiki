@@ -103,7 +103,7 @@ FILE "[game].bin" BINARY
 
 <sup>¹ If you have lost, damaged or need to restore a `.cue` file, you may want to check out [redump.org](http://redump.org/discs/) which archives and hosts `.cue` sheets for many if not all cd-based games.</sup>
 
-<sup>² If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, but do so at your own risk. The archive filename is irrelevant as it is discarded after unarchiving.</sup>
+<sup>² If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, but do so at your own risk. The archive filename, however, is irrelevant as it is discarded after unarchiving.</sup>
 
 
 ### Multi-Disc Games
