@@ -102,7 +102,7 @@ FILE "[game].bin" BINARY
 ```
 
 
-¹ If you have lost or damaged a `.cue` file or otherwise need to locate the original track settings outlined in it you may want to check out [redump.org](http://redump.org/discs/) which archives and hosts `.cue` sheets for many if not all cd-based games.
+¹If you have lost or damaged a `.cue` file or otherwise need to locate the original track settings outlined in it you may want to check out [redump.org](http://redump.org/discs/) which archives and hosts `.cue` sheets for many if not all cd-based games.
 
 ²If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, but do so at your own risk. The archive filename is irrelevant as it is discarded after unarchiving.
 
@@ -131,4 +131,4 @@ All multi-disc ROMs ***must*** include a `.m3u` file _in_ their archive `.zip` o
     Final Fantasy VII (USA) (Disc 3).cue
 ```
 
-³ `.m3u` filename is independent of the `.bin/cue` files, but it is recommended to use the truncated name: excluding " (Disc #)"
+³`.m3u` filename is independent of the `.bin/cue` files, but it is recommended to use the truncated name: excluding " (Disc #)"
