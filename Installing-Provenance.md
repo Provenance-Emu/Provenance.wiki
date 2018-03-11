@@ -26,7 +26,7 @@ Building from Source (via Xcode)
 - Xcode 8+
 - iOS 10 SDK / tvOS 10 SDK
 - [Free Apple Developer Account](http://developer.apple.com)
-- USB-C cable if building for Apple TV ([Something like this](http://www.apple.com/shop/product/HHSM2ZM/B/belkin-usb-a-to-usb-c-cable-usb-31?fnode=b131d7d391ef2bfb1c55e8199dbf47bc678be4d825289b11903ff9134da875e23eb6cd660968f47fe25d3078cf339ba1d1f6568e8e636539bff2ee886636186102813d6398a3ae78c0f90b9601943a34d31779086fdfbd44819a418603ec27b8))
+- USB-C cable if building for Apple TV 4 ([Something like this](http://www.apple.com/shop/product/HHSM2ZM/B/belkin-usb-a-to-usb-c-cable-usb-31?fnode=b131d7d391ef2bfb1c55e8199dbf47bc678be4d825289b11903ff9134da875e23eb6cd660968f47fe25d3078cf339ba1d1f6568e8e636539bff2ee886636186102813d6398a3ae78c0f90b9601943a34d31779086fdfbd44819a418603ec27b8)) or WiFi for Apple TV 4K and up.
 
 Building Provenance
 -------------------
