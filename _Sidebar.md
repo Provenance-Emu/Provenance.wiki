@@ -1,5 +1,6 @@
 ### [Installation](https://github.com/jasarien/Provenance/wiki/Installing-Provenance)
 ### [Importing ROMs](https://github.com/jasarien/Provenance/wiki/Importing-ROMs)
+### [Exporting Files](https://github.com/jasarien/Provenance/wiki/Exporting-Files)
 ### [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)
 
 ### Core-Specific Instructions
