@@ -83,7 +83,7 @@ Multi-Files/Discs
 
 ### Multi-File ROMs
 
-Some ROMs consist of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…). These files ***must*** be contained together in a .zip or .7z archive before importing and _both files are required_.¹ 
+Some ROMs consist of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…). These files ***must*** be contained together in a _single_ `.zip` or `.7z` archive before importing and _both files are required_.¹ 
 
 **Contents of [game].7z**:
 ``` 
