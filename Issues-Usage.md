@@ -27,4 +27,3 @@ Good Practice:
 - **Don't derail the issue.** 
   - Keep your comments on the issue topic.
   - If needed, open new ticket for unrelated issues found in the issue troubleshoot.
-----
