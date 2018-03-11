@@ -98,7 +98,6 @@ Some ROMs consist of multiple files: `.bin` + `.cue` for CD-based games (Sega CD
 FILE "[game].bin" BINARY
   TRACK 01 MODE2/2352
     INDEX 01 00:00:00
-
 ```
 
 
