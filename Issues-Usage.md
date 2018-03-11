@@ -1,3 +1,7 @@
+Thank you for coming here to read this. Please understand the collaborators here are a very small group people…with the support of only a handful of active contributors at various times… So, we need your help to keep the issue board _efficient_ and _uncluttered_ which will save a lot of time.
+
+**NOTE:** We get notifications for _every_ issue and _every_ comment, and have to review and close _every_ new issue that is created whether it's development related not _(of course this is open source and no one here is getting paid to work on this)._
+
 Issues Usage:
 ----
 
