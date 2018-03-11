@@ -122,7 +122,7 @@ All multi-disc ROMs ***must*** include a `.m3u` file _in_ their archive `.zip` o
     Final Fantasy VII (USA).m3u
 ```
 
-`.m3u` files can be created as plain text and ***must*** _contain_ and _match_ the verbatim names of _all_ and _only_`.cue` files for the game.³
+`.m3u` files can be created as plain text and ***must*** _contain_ and _match_ the verbatim names of _all_ and _only_ the `.cue` files for the game.³
 
 **Contents of Final Fantasy VII (USA).m3u**:
 ``` 
