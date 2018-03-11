@@ -2,6 +2,7 @@
 ### [Importing ROMs](https://github.com/jasarien/Provenance/wiki/Importing-ROMs)
 ### [Exporting Files](https://github.com/jasarien/Provenance/wiki/Exporting-Files)
 ### [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)
+### [Release Schedule](https://github.com/jasarien/Provenance/milestones)
 
 ### Core-Specific Instructions
 
