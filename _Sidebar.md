@@ -4,8 +4,8 @@
 
 ### Core-Specific Instructions
 
-- [Sega CD/MegaCD (SCD/SMCD)](https://github.com/jasarien/Provenance/wiki/Instructions:-Sega-CD-MegaCD)
-- [Nintendo Famicom Disk System (FDS)](https://github.com/jasarien/Provenance/wiki/Instructions:-Famicom-Disk-System)
-- [Sony PlayStation (PS1)](https://github.com/jasarien/Provenance/wiki/Instructions:-PlayStation)
-- [Nintendo 64 (N64): High Resolution Textures](https://github.com/jasarien/Provenance/wiki/Instructions:-N64:-High-Resolution-Textures)
+- [Sega CD/MegaCD](https://github.com/jasarien/Provenance/wiki/Instructions:-Sega-CD-MegaCD)
+- [Famicom Disk System](https://github.com/jasarien/Provenance/wiki/Instructions:-Famicom-Disk-System)
+- [PlayStation](https://github.com/jasarien/Provenance/wiki/Instructions:-PlayStation)
+- [Nintendo 64: High Resolution Textures](https://github.com/jasarien/Provenance/wiki/Instructions:-N64:-High-Resolution-Textures)
 
