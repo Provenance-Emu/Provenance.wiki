@@ -54,7 +54,7 @@ Copying
 
 - Open app where ROMs are stored or accessible…
   - _Apple Files ([iCloud Drive](https://www.apple.com/icloud/icloud-drive/)), [Dropbox](https://itunes.apple.com/us/app/dropbox/id327630330), [Google Drive](https://itunes.apple.com/us/app/google-drive/id507874739), [Nextcloud](https://itunes.apple.com/us/app/nextcloud/id1125420102), [FileBrowser](https://itunes.apple.com/us/app/filebrowser-computers-cloud/id364738545), etc…_
-- Navigate to your ROMs directory and tap the ROM you wish to copy to Provenance _or_ it's button that gets you to a `Share` or `Export` option, depending on the app).
+- Navigate to your ROMs directory and tap the ROM you wish to copy to Provenance _or_ it's button that gets you to a `Share` or `Export` option, depending on the app.
 - Locate and tap `Copy to Provenance` option. Done.
 
 
