@@ -75,11 +75,7 @@ Injecting
 <sup>¹ [Exporting files](https://github.com/jasarien/Provenance/wiki/Exporting-Files) (ROMs, saves, cover art) is usually supported in these apps…</sup>
 
 
----------------
-
-
-Multi-Files/Discs
------------------
+------------
 
 ### Multi-File ROMs
 
