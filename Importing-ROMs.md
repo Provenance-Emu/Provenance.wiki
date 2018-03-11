@@ -1,72 +1,134 @@
-Using Built-in Web Server
------------------------
-- Now you can easily upload ROMs to your device.
-- Connect to a wireless network that your computer is also on.
-- Go to Settings in the app and select the Import/Export Game Saves & ROMs option.
-- Visit the local website the pop-up dialog tells you to visit.
-- Go into the roms/ directory and upload your ROMs.
-- Enjoy!
+There are multiple ways supported for importing ROMs into Provenance:
+- **[Uploading](#uploading)** (via Built-in Web Server) - for iOS & tvOS
+  - [Web Server UI](#web-server-ui)
+  - [WebDav Clients](#webdav-clients)
+- **[Downloading](#downloading)** (from Mobile Browsers) - for iOS _only_
+- **[Copying](#copying)** (from Other Mobile Apps) - for iOS _only_
+- **[Injecting](#injecting)** (with Desktop Apps) - for iOS and aTV4 _only_
+  - ~[iTunes](#itunes)~
+  - [Other Tools](#other-tools)
 
-### WebDav ###
-When starting the built in web server from the instructions above, a WebDav server is also start.
-Point any WebDav client to the ip address at port 81.
-Apple TV has an option in settings to have the WebDav server always running in the background to avoid having to always manually start it.
+#### Requirements:
+ - All multi-file ROMs ***must*** to be uploaded as single `.zip` or `.7z` archives, each.* ([Instructions](#multi-file-roms))
+ - All multi-disc ROMs ***must*** include a `.m3u` file in their archive. ([Instructions](#multi-disc-games))
 
-OS X Finder has WebDav capabilities built-in. Go to Finder from the OS X menu bar, 'Go' -> 'Connect to server...'.
-Enter `http://deviceip:81`, connect as guest, and Finder will mount Provenance as a new drive.
-You can then Drag and Drop files back and forth, including folders which you can't do with the Web server.
+*Though not required, it's recommended to upload _all_ ROMs as archives.
 
-Downloading from Safari
------------------------
+Uploading
+---------
 
-- Navigate to your favourite ROM site and find your ROM and download it.
-- When the download is complete, Safari will show a screen with the ROM file in the centre and two buttons at the top "Open in..." and "Open in <appname>".
-- Select "Open in..." and choose Provenance from the list of apps that appear.
-- The ROM will be imported automatically.
+1. Make sure your WiFi is turned on and your device is connected the same network as your computer.
+2. In Provenance: Turn on the Web Server:¹
+    - Select the `+` button in the Game Library, or…
+    - In Settings, select the `Import/Export` option.²
 
-Using a Tool Like DiskAid or iExplore (Instructions for DiskAid, but should be easy to apply to other tools)
-------------------------------------------------------------------------------------------------------------
+### Web Server UI
+2. On computer, go to the URL (http://[deviceip]) in the pop-up dialog.
+3. Open the `roms` directory and upload your ROMs.
+    - _`Upload Files…` button allows multiple file selections._
+    - _Drag & Drop is also supported._
 
-- Open Provenance on your device.
-- Connect your device to your computer and open DiskAid.
-- Navigate to the apps sections and find and select Provenance.
+### WebDav Clients
+
+2. On computer, open a WebDav Client…
+    - macOS Finder: `Menu Bar` -> `Go` -> `Connect to server...`
+3. Enter `http://[deviceip]:81`, connect as guest, and Finder will mount Provenance as a new drive.
+4. Open `roms` folder and Drag & Drop your files.
+
+¹When starting Web Server, a WebDav server is also started. On Apple TV, Provenance has an option in Settings to have the WebDav Server always running in the background to avoid having to always manually start it.
+
+²[Exporting files]() (ROMs, saves, cover art) is also supported in both methods.
+
+
+Downloading
+-----------
+
+- Open a Mobile Browser (Safari, Chrome, etc)…
+- Navigate to your preferred ROM host site and find your ROM and download it.
+- Once downloaded, it will show the ROM file and options: `Open in...` and `Open in [appname]`
+- Select `Open in...` and choose `Provenance` from the list of apps that appear. Done.
+
+
+Copying
+-------
+
+- Open app where ROMs are stored or accessible…
+  - _Apple Files ([iCloud Drive](https://www.apple.com/icloud/icloud-drive/)), [Dropbox](https://itunes.apple.com/us/app/dropbox/id327630330), [Box](https://itunes.apple.com/us/app/box-for-iphone-and-ipad/id290853822), [Google Drive](https://itunes.apple.com/us/app/google-drive/id507874739), [Nextcloud](https://itunes.apple.com/us/app/nextcloud/id1125420102), [FileBrowser](https://itunes.apple.com/us/app/filebrowser-computers-cloud/id364738545), etc…_
+- Navigate to your ROMs directory and tap the ROM you wish to copy to Provenance _or_ it's button that gets you to a `Share` or `Export` option, depending on the app).
+- Locate the `Copy to Provenance` option and tap it. Done.
+
+
+Injecting
+---------
+
+#### iTunes
+
+**NOTICE:** iTunes File Sharing support is currently broken, it'll be fixed shortly. (When fixed refer to the instructions in [Other Tools](#other-tools), below until this is updated.)
+
+#### Other Tools
+
+- Connect your device to your computer and open [DiskAid](https://fiplab.com/apps/disk-aid-for-mac), [iExplorer](https://macroplant.com/iexplorer), [iPhone Explorer](https://www.macblurayplayer.com/iphone-explorer-mac.htm), or similar app…¹
+- Locate Provenance App.
 - Navigate to `Documents/roms` (if the `roms` folder doesn't exist inside `Documents`, create it).
-- Drag your ROMs into the `roms` folder.
-- Once a ROM is finished copying it will be extracted (if zipped) and imported automatically.
+- Drag your ROMs into the `roms` folder. Done.
 
-Using iTunes
-------------
+¹[Exporting files]() (ROMs, saves, cover art) is usually supported in these apps…
 
-iTunes File Sharing support is currently broken, it'll be fixed shortly. When it's working again it'll be very similar to the instructions above for using a tool like DiskAid.
 
-Using iCloud Drive
-------------
-
-- Upload your ROMs to iCloud Drive through icloud.com or through iCloud Drive within OS X.
-- Open iCloud Drive on your iOS device and browse to your ROM directory.
-- Tap the Info icon ("i") to the right of the ROM and tap the Share icon.
-- Locate the Copy to Provenance option and tap on it. This will automatically download the ROM to the directory used by Provenance. The ROM will be automatically categorized by system and the cover art will automatically download as well.
-
-Multi-File ROMS
 ---------------
 
-Some ROMs consist of multiple files, such as CD-based ROMs for Sega MegaCD. When importing these ROMs into Provenance make sure they are always contained together in a ZIP or 7zip archive, or else they will not be imported correctly.
 
-Multi-Disc CD Games
----------------
+Multi-Files/Discs
+-----------------
 
-Games that have multiple CDs must be accompanied by a m3u file that matches the name of the first disc.
+### Multi-File ROMs
 
-`Final Fantasy VII (USA) (Disc 1).cue` would require a m3u named `Final Fantasy VII (USA).m3u`.
+Some ROMs consist of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation). These files ***must*** be contained together in a .zip or .7z archive before importing and _both files are required_.¹ 
 
-The .m3u is a basic plain text file with the following format,
-  
+**Contents of [game].7z**:
+``` 
+    [game].bin
+    [game].cue
+```
+
+`.cue` files are plain text and will generally look something like this (unless it specifies additional audio track details). The name of the `.bin` specified file ***must*** match verbatim the name of the actual `.bin` file.¹
+
+**Contents of [game].cue**:
+``` 
+FILE "[game].bin" BINARY
+  TRACK 01 MODE2/2352
+    INDEX 01 00:00:00
+
+```
+
+
+¹ If you have lost or damaged a `.cue` file or otherwise need to locate the original track settings outlined in it you may want to check out [redump.org](http://redump.org/discs/) which archives and hosts `.cue` sheets for many if not all cd-based games.
+
+²If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, but do so at your own risk. The archive filename is irrelevant as it is discarded after unarchiving.
+
+
+### Multi-Disc Games
+
+All multi-disc ROMs ***must*** include a `.m3u` file _in_ their archive `.zip` or `.7z` archive.
+
+**Contents of Final Fantasy VII (USA).7z**:
+``` 
+    Final Fantasy VII (USA) (Disc 1).bin
+    Final Fantasy VII (USA) (Disc 1).cue
+    Final Fantasy VII (USA) (Disc 2).bin
+    Final Fantasy VII (USA) (Disc 2).cue
+    Final Fantasy VII (USA) (Disc 3).bin
+    Final Fantasy VII (USA) (Disc 3).cue
+    Final Fantasy VII (USA).m3u
+```
+
+`.m3u` files can be created as plain text and ***must*** _contain_ and _match_ the verbatim names of _all_ and _only_`.cue` files for the game.³
+
+**Contents of Final Fantasy VII (USA).m3u**:
+``` 
     Final Fantasy VII (USA) (Disc 1).cue
     Final Fantasy VII (USA) (Disc 2).cue
     Final Fantasy VII (USA) (Disc 3).cue
+```
 
-If you have already imported a multi-cd game, you can copy your newly created .m3u file into the same directory as the CD bin/cues.
-
-Use either the Web WWW or WebDav server to upload the file. [Instructions](https://github.com/jasarien/Provenance/wiki/Importing-ROMs#using-built-in-web-server)
-
-In the example given about, that would be `com.provenance.psx/Final Fantasy VII (USA).m3u`
+³ `.m3u` filename is independent of the `.bin/cue` files, but it is recommended to use the truncated name without ' (Disc #)'
