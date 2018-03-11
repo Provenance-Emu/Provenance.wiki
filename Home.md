@@ -3,7 +3,7 @@ The Provenance Wiki hosts key setup and usage instructions, known issues and cod
 
 > **Attention**: 🗳 [Voting/Suggestions](https://github.com/jasarien/Provenance/issues/733) for an open-discussion community platform 💬 is currently open and all are welcome.
 
-Before posting new issues, we ask you to please read up on [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage). _Thank you._
+Before posting new issues, we ask you to please read up on [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage). You can give props with a shout out on our twitter: [@provenanceapp](https://twitter.com/provenanceapp), and of course, new GitHub contributors are always welcome. _Thank you._
 
 
 
