@@ -9,7 +9,7 @@ There are multiple ways supported for importing ROMs into Provenance:
   - [Other Tools](#other-tools)
 
 #### Requirements:
- - All multi-file ROMs ***must*** to be uploaded as single `.zip` or `.7z` archives, each.* ([Instructions](#multi-file-roms))
+ - All multi-file ROMs ***must*** to be uploaded as single `.zip` or `.7z` archives.* ([Instructions](#multi-file-roms))
  - All multi-disc ROMs ***must*** include a `.m3u` file in their archive. ([Instructions](#multi-disc-games))
 
 *Though not required, it's recommended to upload _all_ ROMs as archives.
