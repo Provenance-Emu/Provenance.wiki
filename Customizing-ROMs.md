@@ -115,14 +115,14 @@ or…
     - tvOS: Select ROM and Click/Press & Hold Remote or Controller Action Button…
 2. Select `Rename` 
 3. Type new name. `Done`
-<br><br>
+<br><br><br>
 
 ----
 
-#### Known Issues:
+#### ⚠️&nbsp; Known Issues:
 - Custom Cover Art [is not retained](https://github.com/jasarien/Provenance/issues/730) on Refresh Library option in Settings, _use at own risk._ (you can always Mass Upload all of your custom artwork in one drop if you are using the [Upload](#uploading) method (instead of [Pasting](#pasting)), which is recommended, especially for large Custom Art libraries.
 - Uploading ROMs + Custom Cover Art in one _archive_ may not yield a replacement until next Provenance quit/launch is cycled.
 - Uploading Cover Art _before_ ROMs may not yield a replacement until next Provenance quit/launch is cycled.
-- [Mass uploading](#mass-replacing) Cover Art in a _single archive_ may or may not work (needs testing)…
 - Custom Game Names are not currently considered when doing Refresh Library.
-- Exhaustive web scraping fallbacks to additional sources are _not_ currently implemented.
+- Exhaustive meta data web-scraping fallbacks to additional sources are _not_ currently implemented.
+- [Mass uploading](#mass-replacing) Cover Art in a _single archive_ may or may not work _(needs testing)…_
