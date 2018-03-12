@@ -4,7 +4,10 @@ ROMs in Provenance can be modified with the following customizations:
 - **[Custom Titles](#custom-titles)**
 - ~Custom Descriptions~ _(coming soon…)_
 
-<sub>⚠️ Please make note of the [known issues](#known-issues) for customizing ROMs before posting a new one.</sub><br>
+----
+
+<sub>⚠️&nbsp; Please refer to the [Known Issues](#known-issues) regarding customizing ROMs before posting a new one.</sub><br>
+<br>
 
 # Custom Cover Art
 
@@ -12,12 +15,12 @@ There are a couple methods of getting custom or replacement artwork into the app
 
 
 - **[Pasting](#pasting)** (from Mobile Browsers) - for iOS _only_
-- **<a id="mass-replacing-note"></a>[Uploading](#uploading)** (via Built-in Web Server)[°](#mass-replacing-note) - for iOS & tvOS
+- **<a id="mass-replacing-footnote"></a>[Uploading](#uploading)** (via Built-in Web Server)[°](#mass-replacing-footnote) - for iOS & tvOS
   - [Web Server UI](#web-server-ui) 
   - [WebDav Clients](#webdav-clients)
 
 
-<sub>° Mass-Replacing to restore Custom Art libraries or multiples all at once is supported via [Uploading](#uploading) _only_. ([Instructions](#mass-replacing))</sub><br>
+<sub>° Mass-Replacing to restore Custom Art libraries all at once is supported via [Uploading](#uploading) _only_. ([Instructions](#mass-replacing))</sub><br>
 
 
 #### <a id="images-left-behind"></a>Requirements:  
@@ -53,7 +56,7 @@ There are a couple methods of getting custom or replacement artwork into the app
 4. Open the directory corresponding to your build…
     - `Cover Art` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
-5. Upload your ROMs…
+5. Upload your images…
     - _`Upload Files…` button allows multiple file selections._
     - _Drag & Drop is also supported._
 
@@ -61,16 +64,16 @@ There are a couple methods of getting custom or replacement artwork into the app
 3. On computer, open a WebDav Client…
     - macOS Finder: `Menu Bar` -> `Go` -> `Connect to Server...`
 4. Enter `http://[deviceip]:81`, connect as guest, and Finder will mount Provenance as a new drive.
-5. Drag & Drop or Copy/Paste your files into:
+5. Drag & Drop or Copy/Paste your images into:
     - `Cover Art` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
 6. _(Optional)_ tvOS: Enable Background Web Server option in Settings, if preferred.
 
 <sup>¹ [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup><br>
 
-#### <a id="mass-replacing-formatting-note"></a>Mass Replacing
+#### <a id="mass-replacing-formatting-footnote"></a>Mass Replacing
 
-1. On Computer, store all your Custom Art files in _one folder._[²](#mass-replacing-formatting-note)
+1. On Computer, store all your Custom Art files in _one folder._[²](#mass-replacing-formatting-footnote)
 2. Update all ROMs with Custom Art all in one single drop into…
     - `Cover Art` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
@@ -81,7 +84,7 @@ There are a couple methods of getting custom or replacement artwork into the app
 ----
 
 ### <a id="images-left-behind2"></a>Formatting
- - When [uploading](#uploading), _all_ of your image filenames ***must*** match[°](#images-left-behind2) your ROM filenames. ([Formatting](#formatting))
+ - When [uploading](#uploading), _all_ of your image filenames ***must*** match[°](#images-left-behind2) your ROM filenames.
  - _All_ image uploads ***must*** be either `.png` or `.jpg` formats
 
 **ROM(s):**
