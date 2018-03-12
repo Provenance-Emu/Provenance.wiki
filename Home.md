@@ -20,9 +20,6 @@ Before posting new issues, we ask you to please read up on [Issues Usage](https:
 [Exporting Files](https://github.com/jasarien/Provenance/wiki/Exporting-Files)
 -----------------------
 
-[Enable TopShelf / Spotlight](https://github.com/jasarien/Provenance/wiki/Setting-Up-TopShelf-Spotlight)
------------------------
-
 Core-Specific Instructions
 --------------------------
 
@@ -32,10 +29,9 @@ Core-Specific Instructions
 - **[Nintendo 64 (N64): High Resolution Textures](https://github.com/jasarien/Provenance/wiki/Instructions:-N64:-High-Resolution-Textures)**
 
 
-[Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)
------------------------
+### [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)
 
-[Release Roadmap](https://github.com/jasarien/Provenance/milestones)
+### [Release Roadmap](https://github.com/jasarien/Provenance/milestones)
 -----------------------
 
 
