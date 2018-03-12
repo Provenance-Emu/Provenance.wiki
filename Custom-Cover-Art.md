@@ -1,0 +1,84 @@
+There are a couple methods of getting custom or replacement artwork into the app for iOS, and one for tvOS users, with a couple options:
+
+- **[Pasting](#downloading)** (from Mobile Browsers) - for iOS _only_
+- **[Uploading](#uploading)** (via Built-in Web Server) - for iOS & tvOS, mass upload/restore°
+  - [Web Server UI](#web-server-ui)
+  - [WebDav Clients](#webdav-clients)
+
+
+<br><sup>° Restoring Custom Art libraries or replacing multiples or all of is supported via [Uploading](#uploading) _only_. ([Instructions](#formatting))</sup>
+
+
+#### Requirements:
+ - When [uploading](#uploading), _all_ of your Cover Art filenames ***must*** match your ROM filenames. ([Instructions]())
+ - _All_ Cover Art uploads ***must*** be either `.png` or `.jpg` formats
+
+<br>Uploading
+---------
+
+1. Make sure your device's WiFi is turned on and connected to the _same network as your computer._
+2. In Provenance: Turn on the Web Server:¹
+    - Select the `+` button in the Game Library, or…
+    - In Settings, select the `Import/Export` option.²
+
+### Web Server UI
+3. On computer, go to the URL `http://[deviceip]` in the pop-up dialog.
+4. Open the `Cover Art` directory and upload your ROMs.
+    - _`Upload Files…` button allows multiple file selections._
+    - _Drag & Drop is also supported._
+
+### WebDav Clients
+3. On computer, open a WebDav Client…
+    - macOS Finder: `Menu Bar` -> `Go` -> `Connect to server...`
+4. Enter `http://[deviceip]:81`, connect as guest, and Finder will mount Provenance as a new drive.
+5. Open `Cover Art` folder and Drag & Drop or Copy/Paste your files.
+
+<br><sup>¹ When starting Web Server, a WebDav server is also started. On Apple TV, Provenance has an option in Settings to have the WebDav Server always running in the background to avoid having to always manually start it.</sup>
+
+<sup>² This is essentially the same for [Importing ROMs](https://ithub.com/jasarien/Provenance/wiki/Importing-ROMs), with the difference of the `Cover Art` directory (which will later be combined with `roms` as a universal `Imports` directory following the [Web Server Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2))
+
+#### Mass Uploading
+
+1. Store all your Custom Art files in one place with all the correct filename and format requirements completed for uploading.
+2. Update all ROMs with custom art all in one drop single Drag & Drop into…
+    - `Cover Art` directory (v1.4 + previous)
+    - `Imports` folder (1.5+ release).
+
+
+<br>Pasting
+-------
+
+1. In iOS, locate an image 
+    - _Mobile Browser, Apple Photos, Files (iCloud Drive, Other Clouds, Remote Files apps, etc…_
+    - Tap and hold or use whatever button gets you to… `Copy to Clipboard`
+2. In Provenance (iOS _only_), lightly tap and hold for long press on the ROM you want to apply the replacement.
+3. Select `Paste Custom Artwork`. Done.
+
+&nbsp;
+----
+
+### Formatting
+
+**ROM(s):**
+```
+[game].[romext]
+```
+
+**Image(s):**
+<br>v1.4 + previous:
+```
+[game].[romext].[imgext]
+```
+
+v1.5+ (current dev builds):
+```
+[game].[romext].[imgext]
+or…
+[game].[imgext]
+```
+
+&nbsp;
+----
+
+#### Known Issues:
+- Custom Artwork is not retained on Refresh Library option in Settings, _use at own risk._ (you can always Mass Upload all of your custom artwork in one drop if you are using the [Upload](#uploading) method (instead of [Pasting](#pasting)), which is recommended, especially for large Custom Art libraries.
