@@ -32,7 +32,7 @@ Uploading
 3. On computer, open a WebDav Client…
     - macOS Finder: `Menu Bar` -> `Go` -> `Connect to server...`
 4. Enter `http://[deviceip]:81`, connect as guest, and Finder will mount Provenance as a new drive.
-5. Open `roms` folder and Drag & Drop your files.
+5. Open `roms` folder and Drag & Drop or Copy/Paste your files.
 
 <sup>¹ When starting Web Server, a WebDav server is also started. On Apple TV, Provenance has an option in Settings to have the WebDav Server always running in the background to avoid having to always manually start it.</sup>
 
