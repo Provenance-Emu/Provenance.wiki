@@ -1,5 +1,5 @@
 There are multiple ways supported for importing ROMs into Provenance, including including single-drop [mass-uploading](#mass-uploading):
-- **<a id="mass-uploading-footnote"></a>[Uploading](#uploading)** (via Built-in Web Server) - for iOS & tvOS
+- **<a id="uploading-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[¹](#uploading-footnote) - for iOS & tvOS
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
 - **[Downloading](#downloading)** (from Mobile Browsers) - for iOS _only_
@@ -8,13 +8,13 @@ There are multiple ways supported for importing ROMs into Provenance, including 
   - ~[iTunes](#itunes)~
   - [Other Tools](#other-tools)
 
-<sub>° Mass Uploading ROM libraries all at once or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_. ([Instructions](#mass-uploading))</sub><br>
+<sub>¹ Mass Uploading ROM libraries all at once or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_. ([Instructions](#mass-uploading))</sub><br>
 
 #### Requirements:
- - All multi-file ROMs ***must*** to be uploaded as single `.zip` or `.7z` archives.° ([Instructions](#multi-file-roms))
+ - All multi-file ROMs ***must*** to be uploaded as single `.zip` or `.7z` archives.² ([Instructions](#multi-file-roms))
  - All multi-disc ROMs ***must*** include a `.m3u` file in their archive. ([Instructions](#multi-disc-games))
 
-<sub>° Though not required, it's recommended to upload _all_ ROMs as archives.</sub><br>
+<sub>² Though not required, it's recommended to upload _all_ ROMs as archives.</sub><br>
 
 ------
 
@@ -29,8 +29,8 @@ There are multiple ways supported for importing ROMs into Provenance, including 
     - Select the `+` button in the Game Library, or…
     - In Settings, select the `Import/Export` option.[¹](#exporting-footnote)
 
-<sup>&nbsp;&nbsp; This is essentially the same for [Uploading Custom Cover Art](https://ithub.com/jasarien/Provenance/wiki/Customizing-ROMs#uploading), with the difference of the `Cover Art` directory.</sup><br>
-<sup><sup>&nbsp;&nbsp; …which will later be combined with `roms` as a universal `Imports` directory following the [Web Server Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
+<sup>&nbsp;&nbsp; This is essentially the same for [Uploading Custom Cover Art](https://ithub.com/jasarien/Provenance/wiki/Customizing-ROMs#uploading), with the difference of the `roms` directory.</sup><br>
+<sup><sup>&nbsp;&nbsp; …which will later be combined with `roms` as a universal `Imports` directory following the [Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
 
 
 ### <a id="exporting-footnote"></a>Web Server UI
@@ -53,9 +53,9 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 <sup>¹ [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup><br>
 
-#### <a id="mass-uploading-footnote"></a>Mass Uploading
+#### <a id="mass-uploading-requirements-footnote"></a>Mass Uploading
 
-1. On Computer, store all your Favorite ROms in _one folder._[²](#mass-uploading-footnote)
+1. On Computer, store all your Favorite ROms in _one folder._[²](#mass-uploading-requirements-footnote)
 2. Update all ROMs with Custom Art all in one single drop into…
     - `Cover Art` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
@@ -88,9 +88,9 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 <sub>⚠️&nbsp; iTunes File Sharing support is currently broken… (When fixed refer to the instructions in [Other Tools](#other-tools), below until this is updated.)</sub><br>
 
-### Other Tools
+### <a id="other-tools-footnote"></a>Other Tools
 
-1. Connect device to computer and open [DiskAid](https://fiplab.com/apps/disk-aid-for-mac), [iExplorer](https://macroplant.com/iexplorer), [iPhone Explorer](https://www.macblurayplayer.com/iphone-explorer-mac.htm), or similar app…¹
+1. Connect device to computer and open [DiskAid](https://fiplab.com/apps/disk-aid-for-mac), [iExplorer](https://macroplant.com/iexplorer), [iPhone Explorer](https://www.macblurayplayer.com/iphone-explorer-mac.htm), or similar app…[¹](#other-tools-footnote)
 2. Locate Provenance App.
 3. Navigate to `Documents/roms` (if the `roms` folder doesn't exist inside `Documents`, create it).
 4. Drag your ROMs into the `roms` folder. Done.
@@ -102,7 +102,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 ### Multi-File ROMs
 
-Some ROMs consist of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…). These files ***must*** be contained together in a _single_ `.zip` or `.7z` archive before importing and _both files are required_.¹ 
+Some ROMs consist of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…). These files ***must*** be contained together in a _single_ `.zip` or `.7z` archive before importing and _both files are required_.[¹](#multi-file-roms-footnote1) 
 
 **Contents of [game].7z**:
 ``` 
@@ -110,7 +110,7 @@ Some ROMs consist of multiple files: `.bin` + `.cue` for CD-based games (Sega CD
     [game].cue
 ```
 
-`.cue` files are plain text and will generally look something like this (unless it specifies additional audio track details). The name of the `.bin` specified file ***must*** match verbatim the name of the actual `.bin` file.¹
+<a id="multi-file-roms-footnote1"></a><a id="multi-file-roms-footnote2"></a>`.cue` files are plain text and will generally look something like this (unless it specifies additional audio track details). The name of the `.bin` specified file ***must*** match verbatim the name of the actual `.bin` file.[²](#multi-file-roms-footnote2)
 
 **Contents of [game].cue**:
 ``` 
@@ -119,10 +119,9 @@ FILE "[game].bin" BINARY
     INDEX 01 00:00:00
 ```
 
-
-<sub>¹ If you need to restore a missing/damaged `.cue` file, you may want to check out [redump.org](http://redump.org/discs/) which archives and hosts `.cue` sheets for many if not all cd-based games.</sub>
-
-<sup>² If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, but do so at your own risk. The archive filename, however, is irrelevant as it is discarded after unarchiving.</sup>
+<sub>¹ If you need to restore a missing/damaged `.cue` file, you may want to check out the archives at [redump.org](http://redump.org/discs/).</sub><br>
+<sup>² If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, _at your own risk._</sup><br>
+<sup><sup>&nbsp;&nbsp; …The archive filename, however, is irrelevant as it is discarded after unarchiving.</sup></sup><br>
 
 
 ### Multi-Disc Games
