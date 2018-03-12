@@ -1,8 +1,10 @@
 ROMs in Provenance can be modified with the following customizations:
 
-- **[Custom Cover Art](#custom-cover-art)**
-- **[Custom Titles](#custom-titles)**
-- ~Custom Descriptions~ _(coming soon…)_
+- **[Cover Art](#custom-cover-art)**
+- **[Titles](#custom-titles)**
+- ~Descriptions~ _(coming later…)_
+- ~Meta Tags~ _(coming later…)_
+- ~Rating~ _(coming later…)_
 
 ----
 
