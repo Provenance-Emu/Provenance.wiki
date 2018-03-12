@@ -85,12 +85,14 @@ or…
 [game].[imgext]
 ```
 <sup>&nbsp; ↑ v1.5+</sup>
+<br><br>
 
-&nbsp;
 ----
 
 #### Known Issues:
 - Custom Cover Art is not retained on Refresh Library option in Settings, _use at own risk._ (you can always Mass Upload all of your custom artwork in one drop if you are using the [Upload](#uploading) method (instead of [Pasting](#pasting)), which is recommended, especially for large Custom Art libraries.
-- Uploading ROMs + Custom Cover Art in the _same archive_ may not yield a replacement until next Provenance quit/launch is cycled.
+- Uploading ROMs + Custom Cover Art in one _archive_ may not yield a replacement until next Provenance quit/launch is cycled.
 - Uploading Cover Art _before_ ROMs may not yield a replacement until next Provenance quit/launch is cycled.
-- Mass Uploading Cover Art in an archive may or may not work (needs testing)…
+- [Mass uploading](#mass-replacing) Cover Art in a _single archive_ may or may not work (needs testing)…
+- Custom Game Names are not currently considered when doing Refresh Library.
+- Exhaustive web scraping fallbacks to additional sources is _not_ currently implemented.
