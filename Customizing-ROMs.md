@@ -4,25 +4,27 @@ ROMs in Provenance can be modified with the following customizations:
 - **[Custom Titles](#custom-titles)**
 - ~Custom Descriptions~ _(coming soon…)_
 
+<sub>⚠️ Please make note of the [known issues](#known-issues) for customizing ROMs before posting a new one.</sub><br>
+
 # Custom Cover Art
 
 There are a couple methods of getting custom or replacement artwork into the app for iOS, and one for tvOS users, with a couple options, including single-drop [mass-replacement](#mass-replacing):
 
 
 - **[Pasting](#pasting)** (from Mobile Browsers) - for iOS _only_
-- **[Uploading°](#uploading)** (via Built-in Web Server) - for iOS & tvOS
-  - [Web Server UI](#web-server-ui)
+- **<a id="mass-replacing-note"></a>[Uploading](#uploading)** (via Built-in Web Server)[°](#mass-replacing-note) - for iOS & tvOS
+  - [Web Server UI](#web-server-ui) 
   - [WebDav Clients](#webdav-clients)
 
 
-<sub>° Mass-Replacing to restore Custom Art libraries or multiples all at once is supported via [Uploading](#uploading) _only_. ([Instructions](#mass-replacing))</sub>
+<sub>° Mass-Replacing to restore Custom Art libraries or multiples all at once is supported via [Uploading](#uploading) _only_. ([Instructions](#mass-replacing))</sub><br>
 
 
-#### Requirements:
- - When [uploading](#uploading), _all_ of your image filenames ***must*** match your ROM filenames. ([Formatting](#formatting))*
+#### <a id="images-left-behind"></a>Requirements:  
+ - When [uploading](#uploading), _all_ of your image filenames ***must*** match[°](#images-left-behind) your ROM filenames. ([Formatting](#formatting))
  - _All_ image uploads ***must*** be either `.png` or `.jpg` formats
 
-<sub>* If your images do not have a matching ROM they will stay in the directory until it has a match or you delete them manually.</sub>
+<sub>° If images _do not_ have a matching ROM they will stay in the directory until it has a match or deleted manually.</sub><br>
 
 <br>Pasting
 -------
@@ -38,15 +40,15 @@ There are a couple methods of getting custom or replacement artwork into the app
 ---------
 
 1. Make sure your device's WiFi is turned on and connected to the _same network as your computer._
-2. In Provenance: Turn on the Web Server:¹
+2. In Provenance: Turn on the Web Server:
     - Select the `+` button in the Game Library, or…
-    - In Settings, select the `Import/Export` option.²
+    - In Settings, select the `Import/Export` option.[¹](#exporting-footnote)
 
-<sup>&nbsp;&nbsp; This is essentially the same for [Importing ROMs](https://ithub.com/jasarien/Provenance/wiki/Importing-ROMs), with the difference of the `Cover Art` directory
-<br><sup>&nbsp;&nbsp; …which will later be combined with `roms` as a universal `Imports` directory following the [Web Server Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup>
+<sup>&nbsp;&nbsp; This is essentially the same for [Importing ROMs](https://ithub.com/jasarien/Provenance/wiki/Importing-ROMs#uploading), with the difference of the `Cover Art` directory.</sup><br>
+<sup><sup>&nbsp;&nbsp; …which will later be combined with `roms` as a universal `Imports` directory following the [Web Server Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
 
 
-### Web Server UI
+### <a id="exporting-footnote"></a>Web Server UI
 3. On computer, go to the URL `http://[deviceip]` in the pop-up dialog.
 4. Open the directory corresponding to your build…
     - `Cover Art` <sub>v1.4, previous</sub>
@@ -57,29 +59,30 @@ There are a couple methods of getting custom or replacement artwork into the app
 
 ### WebDav Clients
 3. On computer, open a WebDav Client…
-    - macOS Finder: `Menu Bar` -> `Go` -> `Connect to server...`
+    - macOS Finder: `Menu Bar` -> `Go` -> `Connect to Server...`
 4. Enter `http://[deviceip]:81`, connect as guest, and Finder will mount Provenance as a new drive.
 5. Drag & Drop or Copy/Paste your files into:
     - `Cover Art` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
+6. _(Optional)_ tvOS: Enable Background Web Server option in Settings, if preferred.
 
-<sub>¹ Provenance:tvOS has Settings option for keeping the WebDav Server running in the background.</sup>
+<sup>¹ [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup><br>
 
-<sup>² [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup>
+#### <a id="mass-replacing-formatting-note"></a>Mass Replacing
 
-#### Mass Replacing
-
-1. Store all your Custom Art files in one place with all the correct filename and format requirements completed for uploading.
-2. Update all ROMs with custom art all in one drop single Drag & Drop into…
+1. On Computer, store all your Custom Art files in _one folder._[²](#mass-replacing-formatting-note)
+2. Update all ROMs with Custom Art all in one single drop into…
     - `Cover Art` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
 
-<sub>* If your images do not have a matching ROM they will linger in the directory</sub>
+<sub>² Requires all the correct [formatting](#formatting) requirements be met before [uploading](#uploading).</sub><br>
 
 &nbsp;
 ----
 
-### Formatting
+### <a id="images-left-behind2"></a>Formatting
+ - When [uploading](#uploading), _all_ of your image filenames ***must*** match[°](#images-left-behind2) your ROM filenames. ([Formatting](#formatting))
+ - _All_ image uploads ***must*** be either `.png` or `.jpg` formats
 
 **ROM(s):**
 ```
@@ -88,28 +91,35 @@ There are a couple methods of getting custom or replacement artwork into the app
 
 **Image(s):**
 
+
 ```
 [game].[romext].[imgext]
 ```
-<sup>&nbsp; ↑ v1.4, previous</sup>
+<sup>&nbsp; ↑ v1.4, previous</sup><br>
 ```
 [game].[romext].[imgext]
 or…
 [game].[imgext]
 ```
-<sup>&nbsp; ↑ v1.5+</sup>
+<sup>&nbsp; ↑ v1.5+</sup><br>
+<sub>° If images _do not_ have a matching ROM they will stay in the directory until it has a match or deleted manually.</sub><br>
+<br>
 
 # Custom Titles
 
-2. In Provenance (iOS _only_), lightly tap and hold for long press on the ROM you want to apply the replacement.
-3. Select `Paste Custom Artwork`. Done.
+1. In Provenance…
+    - iOS: Tap & Hold for Long Press on the ROM you want to apply the replacement…
+    - tvOS: Select ROM and Click/Press & Hold Remote or Controller Action Button…
+2. Select `Rename` 
+3. Type new name. `Done`
+<br><br>
 
 ----
 
 #### Known Issues:
-- Custom Cover Art is not retained on Refresh Library option in Settings, _use at own risk._ (you can always Mass Upload all of your custom artwork in one drop if you are using the [Upload](#uploading) method (instead of [Pasting](#pasting)), which is recommended, especially for large Custom Art libraries.
+- Custom Cover Art [is not retained](https://github.com/jasarien/Provenance/issues/730) on Refresh Library option in Settings, _use at own risk._ (you can always Mass Upload all of your custom artwork in one drop if you are using the [Upload](#uploading) method (instead of [Pasting](#pasting)), which is recommended, especially for large Custom Art libraries.
 - Uploading ROMs + Custom Cover Art in one _archive_ may not yield a replacement until next Provenance quit/launch is cycled.
 - Uploading Cover Art _before_ ROMs may not yield a replacement until next Provenance quit/launch is cycled.
 - [Mass uploading](#mass-replacing) Cover Art in a _single archive_ may or may not work (needs testing)…
 - Custom Game Names are not currently considered when doing Refresh Library.
-- Exhaustive web scraping fallbacks to additional sources is _not_ currently implemented.
+- Exhaustive web scraping fallbacks to additional sources are _not_ currently implemented.
