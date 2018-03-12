@@ -87,7 +87,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 ### ~iTunes~
 
-<sub>⚠️&nbsp; iTunes File Sharing support is currently broken… (When fixed refer to the instructions in [Other Tools](#other-tools), below until this is updated.)</sub><br>
+<sub>⚠️&nbsp; iTunes File Sharing support is currently broken… (When resolved refer to [Other Tools](#other-tools), until this is updated.)</sub><br>
 
 ### <a id="other-tools-footnote"></a>Other Tools
 
