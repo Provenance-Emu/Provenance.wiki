@@ -33,6 +33,10 @@ There are a couple methods of getting custom or replacement artwork into the app
     - Select the `+` button in the Game Library, or…
     - In Settings, select the `Import/Export` option.²
 
+<sup>&nbsp;&nbsp; This is essentially the same for [Importing ROMs](https://ithub.com/jasarien/Provenance/wiki/Importing-ROMs), with the difference of the `Cover Art` directory
+<br><sup>&nbsp;&nbsp; …which will later be combined with `roms` as a universal `Imports` directory following the [Web Server Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup>
+
+
 ### Web Server UI
 3. On computer, go to the URL `http://[deviceip]` in the pop-up dialog.
 4. Open the directory corresponding to your build…
@@ -50,9 +54,9 @@ There are a couple methods of getting custom or replacement artwork into the app
     - `Cover Art` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
 
-<sub>¹ When starting Web Server, a WebDav server is also started. On Apple TV, Provenance has an option in Settings to have the WebDav Server always running in the background to avoid having to always manually start it.</sup>
+<sub>¹ Provenance:tvOS has Settings option for keeping the WebDav Server running in the background.</sup>
 
-<sup>² This is essentially the same for [Importing ROMs](https://ithub.com/jasarien/Provenance/wiki/Importing-ROMs), with the difference of the `Cover Art` directory (which will later be combined with `roms` as a universal `Imports` directory following the [Web Server Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2))</sup>
+<sup>² [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup>
 
 #### Mass Replacing
 
