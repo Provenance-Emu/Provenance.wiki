@@ -10,10 +10,10 @@ There are a couple methods of getting custom or replacement artwork into the app
 
 
 #### Requirements:
- - When [uploading](#uploading), _all_ of your Cover Art filenames ***must*** match your ROM filenames. ([Formatting](#formatting))*
- - _All_ Cover Art uploads ***must*** be either `.png` or `.jpg` formats
+ - When [uploading](#uploading), _all_ of your image filenames ***must*** match your ROM filenames. ([Formatting](#formatting))*
+ - _All_ image uploads ***must*** be either `.png` or `.jpg` formats
 
-<sub>* If your images do not have a matching ROM they will linger in the directory until it has a match or you delete them manually.</sub>
+<sub>* If your images do not have a matching ROM they will stay in the directory until it has a match or you delete them manually.</sub>
 
 <br>Pasting
 -------
@@ -90,4 +90,7 @@ or…
 ----
 
 #### Known Issues:
-- Custom Artwork is not retained on Refresh Library option in Settings, _use at own risk._ (you can always Mass Upload all of your custom artwork in one drop if you are using the [Upload](#uploading) method (instead of [Pasting](#pasting)), which is recommended, especially for large Custom Art libraries.
+- Custom Cover Art is not retained on Refresh Library option in Settings, _use at own risk._ (you can always Mass Upload all of your custom artwork in one drop if you are using the [Upload](#uploading) method (instead of [Pasting](#pasting)), which is recommended, especially for large Custom Art libraries.
+- Uploading ROMs + Custom Cover Art in the _same archive_ may not yield a replacement until next Provenance quit/launch is cycled.
+- Uploading Cover Art _before_ ROMs may not yield a replacement until next Provenance quit/launch is cycled.
+- Mass Uploading Cover Art in an archive may or may not work (needs testing)…
