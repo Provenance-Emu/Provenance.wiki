@@ -44,7 +44,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 ### WebDav Clients
 3. On computer, open a WebDav Client…
-    - macOS Finder: `Menu Bar` -> `Go` -> `Connect to Server...`
+    - macOS Finder: `Menu Bar` → `Go` → `Connect to Server...`
 4. Enter `http://[deviceip]:81`, connect as guest, and Finder will mount Provenance as a new drive.
 5. Drag & Drop or Copy/Paste your ROMs into:
     - `roms` <sub>v1.4, previous</sub>
@@ -68,8 +68,9 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 1. Open a Mobile Browser (Safari, Chrome, etc)…
 2. Navigate to your preferred ROM host site and find your ROM and download it.
-3. Once downloaded, it will show the ROM file and options: `Open in...` and `Open in [appname]`
-4. Select `Open in...` and choose `Provenance` from the list of apps that appear. Done.
+3. Once downloaded, it will show the ROM file and tap either… 
+    - `Open in "Provenance"` → Done. or…
+    - `More…` and tap `Copy to Provenance` → Done.
 
 
 <br>Copying
