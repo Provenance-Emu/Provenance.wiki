@@ -2,7 +2,6 @@
 ### [Importing ROMs](https://github.com/jasarien/Provenance/wiki/Importing-ROMs)
 ### [Customizing ROMs](https://github.com/jasarien/Provenance/wiki/Customizing-ROMs)
 ### [Exporting Files](https://github.com/jasarien/Provenance/wiki/Exporting-Files)
-### [Enable TopShelf / Spotlight](https://github.com/jasarien/Provenance/wiki/Setting-Up-TopShelf-Spotlight)
 ### Core-Specific Instructions
 
 
