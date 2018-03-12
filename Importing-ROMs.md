@@ -1,5 +1,5 @@
 There are multiple ways supported for importing ROMs into Provenance, including including single-drop [mass-uploading](#mass-uploading):
-- **<a id="uploading-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[¹](#uploading-footnote) - for iOS & tvOS
+- **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[¹](#contents-footnote) - for iOS & tvOS
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
 - **[Downloading](#downloading)** (from Mobile Browsers) - for iOS _only_
@@ -10,9 +10,9 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 <sub>¹ [Mass Uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_.</sub><br>
 
-#### Requirements:
- - All multi-file ROMs ***must*** to be uploaded as single `.zip` or `.7z` archives.² ([Instructions](#multi-file-roms))
- - All multi-disc ROMs ***must*** include a `.m3u` file in their archive. ([Instructions](#multi-disc-games))
+#### <a id="requirements-footnote">Requirements:
+ - _All_ [multi-file ROMs](#multi-file-roms) ***must*** to be uploaded as single `.zip` or `.7z` archives.[²](#requirements-footnote) &nbsp;([Instructions](#multi-file-roms))
+ - _All_ [multi-disc games](#multi-disc-games) ***must*** include a `.m3u` file in their archive. &nbsp;([Instructions](#multi-disc-games))
 
 <sub>² Though not required, it's recommended to upload _all_ ROMs as archives.</sub><br>
 
@@ -102,7 +102,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 ### Multi-file ROMs
 
-Some ROMs consist of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…). These files ***must*** be contained together in a _single_ `.zip` or `.7z` archive before importing and _both files are required_.[¹](#multi-file-roms-footnote1) 
+ROMs consisting of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…) ***must*** be contained together in a _single_ `.zip` or `.7z` archive as a _ROMset_ before importing and _both files are required_.[¹](#multi-file-roms-footnote1) 
 
 **Contents of [game].7z**:
 ``` 
@@ -121,12 +121,12 @@ FILE "[game].bin" BINARY
 
 <sub>¹ If you need to restore a missing/damaged `.cue` file, you may want to check out the archives at [redump.org](http://redump.org/discs/).</sub><br>
 <sup>² If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, _at your own risk._</sup><br>
-<sup><sup>&nbsp;&nbsp; …The archive filename, however, is irrelevant as it is discarded after unarchiving.</sup></sup><br>
+<sup><sup>&nbsp;&nbsp; …archive filenames, however, are irrelevant as they are discarded after unarchiving.</sup></sup><br>
 
 
 ### Multi-disc Games
 
-All multi-disc ROMs ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` archive.
+All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` ROMset ([multi-file](#multi-files-roms)) archive.
 
 **Contents of Final Fantasy VII (USA).7z**:
 ``` 
@@ -139,7 +139,7 @@ All multi-disc ROMs ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` 
     Final Fantasy VII (USA).m3u
 ```
 
-<a id="multi-disc-games-footnote">`.m3u` files can be created as plain text and ***must*** _contain_ and _match_ the verbatim names of _all_ and _only_ the `.cue` files for the game.[³](#multi-disc-games-footnote)
+<a id="multi-disc-games-footnote">`.m3u` files can be created as plain text and ***must*** _contain_ and _match exactly_ the names of _all_ and _only_ the `.cue` files for the game.[³](#multi-disc-games-footnote)
 
 **Contents of Final Fantasy VII (USA).m3u**:
 ``` 
@@ -148,7 +148,7 @@ All multi-disc ROMs ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` 
     Final Fantasy VII (USA) (Disc 3).cue
 ```
 
-<sub>³ `.m3u` filenames are independent of the `.bin/cue` files, but a truncated name is recommended: ~(Disc #)~ </sub><br>
+<sub>³ `.m3u` filenames are independent of the `.bin/cue` files, but a truncated name is recommended: ~`—(Disc #)`~ </sub><br>
 <br><br>
 
 ----
@@ -159,4 +159,4 @@ All multi-disc ROMs ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` 
 - Hacked ROMs, Translations and altered ROMs will are not be matched automatically.
 - Exhaustive meta data web-scraping fallbacks to additional sources for meta data are _not_ currently implemented.
 - Uploading ROMs + [Custom Cover Art](https://github.com/jasarien/Provenance/wiki/Customizing-ROMs) in one _archive_ may not yield a replacement until next Provenance quit/launch is cycled.
-- [Mass uploading](#mass-uploading) ROMs in a _single archive_ may or may not work _(needs testing)…_
+- [Mass uploading](#mass-uploading) multiple ROMs in a _single archive_ may or may not work _(needs testing)…_
