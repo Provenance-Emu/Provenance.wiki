@@ -6,7 +6,7 @@ ROMs in Provenance can be modified with the following customizations:
 
 ----
 
-<sub>⚠️&nbsp; Please refer to the [Known Issues](#known-issues) regarding customizing ROMs before posting a new one.</sub><br>
+<sub>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding customizing ROMs before posting a new one.</sub><br>
 <br>
 
 # Custom Cover Art
@@ -119,10 +119,10 @@ or…
 
 ----
 
-#### ⚠️&nbsp; Known Issues:
+#### <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
 - Custom Cover Art [is not retained](https://github.com/jasarien/Provenance/issues/730) on Refresh Library option in Settings, _use at own risk._ (you can always Mass Upload all of your custom artwork in one drop if you are using the [Upload](#uploading) method (instead of [Pasting](#pasting)), which is recommended, especially for large Custom Art libraries.
 - Uploading ROMs + Custom Cover Art in one _archive_ may not yield a replacement until next Provenance quit/launch is cycled.
 - Uploading Cover Art _before_ ROMs may not yield a replacement until next Provenance quit/launch is cycled.
-- Custom Game Names are not currently considered when doing Refresh Library.
+- Custom Game Names are [not currently considered](https://github.com/jasarien/Provenance/issues/514) when doing Refresh Library.
 - Exhaustive meta data web-scraping fallbacks to additional sources are _not_ currently implemented.
 - [Mass uploading](#mass-replacing) Cover Art in a _single archive_ may or may not work _(needs testing)…_
