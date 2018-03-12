@@ -1,9 +1,9 @@
 There are a couple methods of getting custom or replacement artwork into the app for iOS, and one for tvOS users, with a couple options:
 
-- **[Pasting](#downloading)** (from Mobile Browsers) - for iOS _only_
 - **[Uploading](#uploading)** (via Built-in Web Server) - for iOS & tvOS, mass upload/restore°
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
+- **[Pasting](#downloading)** (from Mobile Browsers) - for iOS _only_
 
 
 <br><sup>° Restoring Custom Art libraries or replacing multiples or all of is supported via [Uploading](#uploading) _only_. ([Instructions](#formatting))</sup>
