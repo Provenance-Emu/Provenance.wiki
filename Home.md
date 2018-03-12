@@ -14,6 +14,9 @@ Before posting new issues, we ask you to please read up on [Issues Usage](https:
 [Importing ROMs](https://github.com/jasarien/Provenance/wiki/Importing-ROMs)
 -----------------------
 
+[Customizing ROMs](https://github.com/jasarien/Provenance/wiki/Customizing-ROMs)
+-----------------------
+
 [Exporting Files](https://github.com/jasarien/Provenance/wiki/Exporting-Files)
 -----------------------
 
