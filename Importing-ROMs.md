@@ -18,7 +18,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 ------
 
-<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues) regarding Importing ROMs, and read [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage) before posting a new one.</sup><br>
+<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Importing ROMs, and read [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage) before posting a new one.</sup><br>
 
 
 <br>Uploading
@@ -154,7 +154,7 @@ All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z`
 ----
 
 
-#### ⚠️&nbsp; Known Issues:
+#### <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
 - Sometimes _loose_ `.bin` for CD-based game files are picked up as Sega Genesis/MegaDrive ROMs. Please refer to [Multi-file ROMs](#multi-file-roms) and [Multi-disc Games](#multi-disc-game).
 - Failed checksum ROMs (translations, hacks, etc…) will not be matched automatically.
 - Exhaustive meta data web-scraping fallbacks to additional sources for meta data are _not_ currently implemented.
