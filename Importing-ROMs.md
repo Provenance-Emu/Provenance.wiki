@@ -8,7 +8,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
   - ~[iTunes](#itunes)~
   - [Other Tools](#other-tools)
 
-<sub>¹ Mass Uploading ROM libraries all at once or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_. ([Instructions](#mass-uploading))</sub><br>
+<sub>¹ [Mass Uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_.</sub><br>
 
 #### Requirements:
  - All multi-file ROMs ***must*** to be uploaded as single `.zip` or `.7z` archives.² ([Instructions](#multi-file-roms))
@@ -30,7 +30,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
     - In Settings, select the `Import/Export` option.[¹](#exporting-footnote)
 
 <sup>&nbsp;&nbsp; This is essentially the same for [Uploading Custom Cover Art](https://ithub.com/jasarien/Provenance/wiki/Customizing-ROMs#uploading), with the difference of the `roms` directory.</sup><br>
-<sup><sup>&nbsp;&nbsp; …which will later be combined with `roms` as a universal `Imports` directory following the [Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
+<sup><sup>&nbsp;&nbsp; …to be combined with `Cover Art` as a universal `Imports` directory following the [Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
 
 
 ### <a id="exporting-footnote"></a>Web Server UI
