@@ -36,7 +36,7 @@ Uploading
 
 <sup>¹ When starting Web Server, a WebDav server is also started. On Apple TV, Provenance has an option in Settings to have the WebDav Server always running in the background to avoid having to always manually start it.</sup>
 
-<sup>² [Exporting files](https://github.com/jasarien/Provenance/wiki/Exporting-Files) (ROMs, saves, cover art) is also supported in both methods.</sup>
+<sup>² [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, saves, cover art) is also supported in both methods.</sup>
 
 
 Downloading
@@ -71,7 +71,7 @@ Injecting
 3. Navigate to `Documents/roms` (if the `roms` folder doesn't exist inside `Documents`, create it).
 4. Drag your ROMs into the `roms` folder. Done.
 
-<sup>¹ [Exporting files](https://github.com/jasarien/Provenance/wiki/Exporting-Files) (ROMs, saves, cover art) is usually supported in these apps…</sup>
+<sup>¹ [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, saves, cover art) is usually supported in these apps…</sup>
 
 
 ------------
