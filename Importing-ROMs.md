@@ -37,7 +37,7 @@ There are multiple ways supported for importing ROMs into Provenance:
 
 <sub>¹ Provenance:tvOS has Settings option for keeping the WebDav Server running in the background.</sub>
 
-<sup>² [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, saves, cover art) is also supported in both methods.</sup>
+<sup>² [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup>
 
 
 <br>Downloading
