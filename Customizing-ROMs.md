@@ -20,7 +20,7 @@ There are a couple methods of getting custom or replacement artwork into the app
   - [WebDav Clients](#webdav-clients)
 
 
-<sub>° Mass-Replacing to restore Custom Art libraries all at once is supported via [Uploading](#uploading) _only_. ([Instructions](#mass-replacing))</sub><br>
+<sub>° [Mass Replacing](#mass-replacing) to restore Custom Art libraries or update multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_.</sub><br>
 
 
 #### <a id="images-left-behind"></a>Requirements:  
@@ -48,7 +48,7 @@ There are a couple methods of getting custom or replacement artwork into the app
     - In Settings, select the `Import/Export` option.[¹](#exporting-footnote)
 
 <sup>&nbsp;&nbsp; This is essentially the same for [Importing ROMs](https://ithub.com/jasarien/Provenance/wiki/Importing-ROMs#uploading), with the difference of the `Cover Art` directory.</sup><br>
-<sup><sup>&nbsp;&nbsp; …which will later be combined with `roms` as a universal `Imports` directory following the [Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
+<sup><sup>&nbsp;&nbsp; …to be combined with `roms` as a universal `Imports` directory following the [Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
 
 
 ### <a id="exporting-footnote"></a>Web Server UI
