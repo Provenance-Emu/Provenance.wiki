@@ -100,7 +100,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 &nbsp;
 ----
 
-### Multi-File ROMs
+### Multi-file ROMs
 
 Some ROMs consist of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…). These files ***must*** be contained together in a _single_ `.zip` or `.7z` archive before importing and _both files are required_.[¹](#multi-file-roms-footnote1) 
 
@@ -124,7 +124,7 @@ FILE "[game].bin" BINARY
 <sup><sup>&nbsp;&nbsp; …The archive filename, however, is irrelevant as it is discarded after unarchiving.</sup></sup><br>
 
 
-### Multi-Disc Games
+### Multi-disc Games
 
 All multi-disc ROMs ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` archive.
 
@@ -139,7 +139,7 @@ All multi-disc ROMs ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` 
     Final Fantasy VII (USA).m3u
 ```
 
-`.m3u` files can be created as plain text and ***must*** _contain_ and _match_ the verbatim names of _all_ and _only_ the `.cue` files for the game.³
+<a id="multi-disc-games-footnote">`.m3u` files can be created as plain text and ***must*** _contain_ and _match_ the verbatim names of _all_ and _only_ the `.cue` files for the game.[³](#multi-disc-games-footnote)
 
 **Contents of Final Fantasy VII (USA).m3u**:
 ``` 
@@ -148,4 +148,15 @@ All multi-disc ROMs ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` 
     Final Fantasy VII (USA) (Disc 3).cue
 ```
 
-<sub>³ `.m3u` filenames are independent of the `.bin/cue` files, but a truncated name is recommended: ~(Disc #)~ </sub>
+<sub>³ `.m3u` filenames are independent of the `.bin/cue` files, but a truncated name is recommended: ~(Disc #)~ </sub><br>
+<br><br>
+
+----
+
+
+#### ⚠️&nbsp; Known Issues:
+- Sometimes _loose_ `.bin` for CD-based game files are picked up as Sega Genesis/MegaDrive ROMs. Please refer to [Multi-file ROMs](#multi-file-roms) and [Multi-disc Games](#multi-disc-games).
+- Hacked ROMs, Translations and altered ROMs will are not be matched automatically.
+- Exhaustive meta data web-scraping fallbacks to additional sources for meta data are _not_ currently implemented.
+- Uploading ROMs + [Custom Cover Art](https://github.com/jasarien/Provenance/wiki/Customizing-ROMs) in one _archive_ may not yield a replacement until next Provenance quit/launch is cycled.
+- [Mass uploading](#mass-uploading) ROMs in a _single archive_ may or may not work _(needs testing)…_
