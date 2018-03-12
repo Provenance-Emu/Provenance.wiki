@@ -1,5 +1,5 @@
-There are multiple ways supported for importing ROMs into Provenance:
-- **[Uploading](#uploading)** (via Built-in Web Server) - for iOS & tvOS
+There are multiple ways supported for importing ROMs into Provenance, including including single-drop [mass-uploading](#mass-uploading):
+- **<a id="mass-uploading-footnote"></a>[Uploading](#uploading)** (via Built-in Web Server) - for iOS & tvOS
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
 - **[Downloading](#downloading)** (from Mobile Browsers) - for iOS _only_
@@ -8,36 +8,59 @@ There are multiple ways supported for importing ROMs into Provenance:
   - ~[iTunes](#itunes)~
   - [Other Tools](#other-tools)
 
+<sub>° Mass Uploading ROM libraries all at once or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_. ([Instructions](#mass-uploading))</sub><br>
+
 #### Requirements:
  - All multi-file ROMs ***must*** to be uploaded as single `.zip` or `.7z` archives.° ([Instructions](#multi-file-roms))
  - All multi-disc ROMs ***must*** include a `.m3u` file in their archive. ([Instructions](#multi-disc-games))
 
-<sub>° Though not required, it's recommended to upload _all_ ROMs as archives.</sub>
+<sub>° Though not required, it's recommended to upload _all_ ROMs as archives.</sub><br>
+
+------
+
+<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues) regarding Importing ROMs, and read [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage) before posting a new one.</sup><br>
 
 
 <br>Uploading
 ---------
 
 1. Make sure your device's WiFi is turned on and connected to the _same network as your computer._
-2. In Provenance: Turn on the Web Server:¹
+2. In Provenance: Turn on the Web Server:
     - Select the `+` button in the Game Library, or…
-    - In Settings, select the `Import/Export` option.²
+    - In Settings, select the `Import/Export` option.[¹](#exporting-footnote)
 
-### Web Server UI
+<sup>&nbsp;&nbsp; This is essentially the same for [Uploading Custom Cover Art](https://ithub.com/jasarien/Provenance/wiki/Customizing-ROMs#uploading), with the difference of the `Cover Art` directory.</sup><br>
+<sup><sup>&nbsp;&nbsp; …which will later be combined with `roms` as a universal `Imports` directory following the [Web Server Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
+
+
+### <a id="exporting-footnote"></a>Web Server UI
 3. On computer, go to the URL `http://[deviceip]` in the pop-up dialog.
-4. Open the `roms` directory and upload your ROMs.
+4. Open the directory corresponding to your build…
+    - `roms` <sub>v1.4, previous</sub>
+    - `Imports` <sub>1.5+</sub>
+5. Upload your ROMs…
     - _`Upload Files…` button allows multiple file selections._
     - _Drag & Drop is also supported._
 
 ### WebDav Clients
 3. On computer, open a WebDav Client…
-    - macOS Finder: `Menu Bar` -> `Go` -> `Connect to server...`
+    - macOS Finder: `Menu Bar` -> `Go` -> `Connect to Server...`
 4. Enter `http://[deviceip]:81`, connect as guest, and Finder will mount Provenance as a new drive.
-5. Open `roms` folder and Drag & Drop or Copy/Paste your files.
+5. Drag & Drop or Copy/Paste your ROMs into:
+    - `roms` <sub>v1.4, previous</sub>
+    - `Imports` <sub>1.5+</sub>
+6. _(Optional)_ tvOS: Enable Background Web Server option in Settings, if preferred.
 
-<sub>¹ Provenance:tvOS has Settings option for keeping the WebDav Server running in the background.</sub>
+<sup>¹ [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup><br>
 
-<sup>² [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup>
+#### <a id="mass-uploading-footnote"></a>Mass Uploading
+
+1. On Computer, store all your Favorite ROms in _one folder._[²](#mass-uploading-footnote)
+2. Update all ROMs with Custom Art all in one single drop into…
+    - `Cover Art` <sub>v1.4, previous</sub>
+    - `Imports` <sub>1.5+</sub>
+
+<sub>² Requires all the [requirements](#requirements) be met before [uploading](#uploading).</sub><br>
 
 
 <br>Downloading
@@ -61,9 +84,9 @@ There are multiple ways supported for importing ROMs into Provenance:
 <br>Injecting
 ---------
 
-### iTunes
+### ~iTunes~
 
-**NOTICE:** iTunes File Sharing support is currently broken, it'll be fixed shortly. (When fixed refer to the instructions in [Other Tools](#other-tools), below until this is updated.)
+<sub>⚠️&nbsp; iTunes File Sharing support is currently broken… (When fixed refer to the instructions in [Other Tools](#other-tools), below until this is updated.)</sub><br>
 
 ### Other Tools
 
