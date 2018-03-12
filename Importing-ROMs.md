@@ -14,7 +14,8 @@ There are multiple ways supported for importing ROMs into Provenance:
 
 <br><sup>° Though not required, it's recommended to upload _all_ ROMs as archives.</sup>
 
-Uploading
+
+<br>Uploading
 ---------
 
 1. Make sure your device's WiFi is turned on and connected to the _same network as your computer._
@@ -39,7 +40,7 @@ Uploading
 <sup>² [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, saves, cover art) is also supported in both methods.</sup>
 
 
-Downloading
+<br>Downloading
 -----------
 
 1. Open a Mobile Browser (Safari, Chrome, etc)…
@@ -48,7 +49,7 @@ Downloading
 4. Select `Open in...` and choose `Provenance` from the list of apps that appear. Done.
 
 
-Copying
+<br>Copying
 -------
 
 1. Open app where ROMs are stored or accessible…
@@ -57,7 +58,7 @@ Copying
 3. Locate and tap `Copy to Provenance` option. Done.
 
 
-Injecting
+<br>Injecting
 ---------
 
 ### iTunes
@@ -71,10 +72,13 @@ Injecting
 3. Navigate to `Documents/roms` (if the `roms` folder doesn't exist inside `Documents`, create it).
 4. Drag your ROMs into the `roms` folder. Done.
 
-<br><sup>¹ [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, saves, cover art) is usually supported in these apps…</sup>
+<br><sup>¹ [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, saves, cover art) is usually supported in these apps…</sup><br>
 
+<br>
 
 ------------
+
+<br>
 
 ### Multi-File ROMs
 
