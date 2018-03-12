@@ -15,7 +15,7 @@ There are a couple methods of getting custom or replacement artwork into the app
 
 
 - **[Pasting](#pasting)** (from Mobile Browsers) - for iOS _only_
-- **<a id="mass-replacing-footnote"></a>[Uploading](#uploading)** (via Built-in Web Server)[°](#mass-replacing-footnote) - for iOS & tvOS
+- **<a id="mass-replacing-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[°](#mass-replacing-footnote) - for iOS & tvOS
   - [Web Server UI](#web-server-ui) 
   - [WebDav Clients](#webdav-clients)
 
@@ -48,7 +48,7 @@ There are a couple methods of getting custom or replacement artwork into the app
     - In Settings, select the `Import/Export` option.[¹](#exporting-footnote)
 
 <sup>&nbsp;&nbsp; This is essentially the same for [Importing ROMs](https://ithub.com/jasarien/Provenance/wiki/Importing-ROMs#uploading), with the difference of the `Cover Art` directory.</sup><br>
-<sup><sup>&nbsp;&nbsp; …which will later be combined with `roms` as a universal `Imports` directory following the [Web Server Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
+<sup><sup>&nbsp;&nbsp; …which will later be combined with `roms` as a universal `Imports` directory following the [Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
 
 
 ### <a id="exporting-footnote"></a>Web Server UI
