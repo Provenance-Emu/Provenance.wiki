@@ -1,4 +1,5 @@
-ROMs in Provenance can be modified with the following customizations, Cover Art, Title, Descriptions, Genre, Publisher, Release Date, Region and Play History—all fully editable from the Game Info View ([v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5)) or with the following methods:
+ROMs in Provenance can be modified with the following customizations: 
+`Cover Art, Title, Descriptions, Genre, Publisher, Release Date, Region, Play History` — all fully editable from the Game Info View ([v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5)) or with the following methods:
 
 - **[Replacing Cover Art](##replacing-cover-art)**
 - **[Renaming Games](#renaming)**
@@ -116,18 +117,19 @@ or…
 2. Select `Rename` 
 3. Type new name. `Done`
 
-<sub>…or alternatively you can [edit](#editing-game-info) this in the Game Info View _(iOS only)_</sub><br>
+<sub>…or alternatively you can [edit](#editing-game-info) the game title the Game Info View _(iOS only)_</sub><br>
 <br>
 
 # Editing Game Info
 
 1. In Provenance… on the ROM you wish to edit: 
     - Tap & Hold (Long Press), or… 
-    - 3D Touch and Swipe Up to bring up Game Info*
+    - 3D Touch and Swipe Up to bring up Game Info¹
 2. Tap & Hold (Long Press) on a field.
-3. Type or Paste. `Done`
+3. Type, Paste, or Reset.² `Done`
 
-<sub>*&nbsp;Game Info requires [v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5)+, Editing is supported in iOS _only_</sub><br>
+<sub>¹ Game Info requires [v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5)+, Editing is supported in iOS _only_</sub><br>
+<sup>² Play History (Play Count, Time Spent Playing) can be reset, but not edited.</sup><br>
 <br>
 
 ----
