@@ -128,7 +128,7 @@ or…
 3. Type or Paste. `Done`
 
 <sup>*&nbsp;Game Info requires [v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5)+, Editing is supported in iOS _only_<br>
-<br><br>
+<br>
 
 ----
 
