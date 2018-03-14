@@ -1,17 +1,15 @@
-ROMs in Provenance can be modified with the following customizations:
+ROMs in Provenance can be modified with the following customizations, Cover Art, Title, Descriptions, Genre, Publisher, Release Date, Region and Play History—all fully editable from the Game Info View ([v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5)) or with the following methods:
 
-- **[Cover Art](#custom-cover-art)**
-- **[Titles](#custom-titles)**
-- ~Descriptions~ _(coming later…)_
-- ~Meta Tags~ _(coming later…)_
-- ~Rating~ _(coming later…)_
+- **[Replacing Cover Art](##replacing-cover-art)**
+- **[Renaming Games](#renaming)**
+- **[Editing Game Info](#editing-game-info)** · _[v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5), iOS only_ 
 
 ----
 
 <sub>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding customizing ROMs before posting a new one.</sub><br>
 <br>
 
-# Custom Cover Art
+# Replacing Cover Art
 
 There are a couple methods of getting custom or replacement artwork into the app for iOS, and one for tvOS users, with a couple options, including single-drop [mass-replacement](#mass-replacing):
 
@@ -73,7 +71,7 @@ There are a couple methods of getting custom or replacement artwork into the app
 
 <sup>¹ [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup><br>
 
-#### <a id="mass-replacing-formatting-footnote"></a>Mass Replacing
+#### <a id="mass-replacing-formatting-footnote"></a>Mass-Replacing
 
 1. On Computer, store all your Custom Art files in _one folder._[²](#mass-replacing-formatting-footnote)
 2. Update all ROMs with Custom Art all in one single drop into…
@@ -110,14 +108,27 @@ or…
 <sub>° If images _do not_ have a matching ROM they will stay in the directory until it has a match or deleted manually.</sub><br>
 <br>
 
-# Custom Titles
+# Renaming
 
 1. In Provenance…
-    - iOS: Tap & Hold for Long Press on the ROM you want to apply the replacement…
+    - iOS: Tap & Hold for Long Press on the ROM you want to apply rename…
     - tvOS: Select ROM and Click/Press & Hold Remote or Controller Action Button…
 2. Select `Rename` 
 3. Type new name. `Done`
-<br><br><br>
+
+<sup>…or alternatively you can [edit](#editing-game-info) this in the Game Info View _(iOS only)_</sup><br>
+<br>
+
+# Editing Game Info
+
+1. On the ROM you wish to edit: 
+    - Tap & Hold (Long Press), or… 
+    - 3D Touch and Swipe Up to bring up Game Info*
+2. Tap & Hold (Long Press) on a field.
+3. Type or Paste. `Done`
+
+<sup>*&nbsp;Game Info requires [v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5)+, Editing is supported in iOS _only_<br>
+<br><br>
 
 ----
 
@@ -127,3 +138,4 @@ or…
 - Uploading Cover Art _before_ ROMs may not yield a replacement until next Provenance quit/launch is cycled.
 - Custom Game Names are [not currently considered](https://github.com/jasarien/Provenance/issues/514) when doing Refresh Library.
 - Exhaustive meta data web-scraping fallbacks to additional sources are _not_ currently implemented.
+- Option to match ROMs manually is _not_ currently implemented.
