@@ -116,7 +116,7 @@ or…
 2. Select `Rename` 
 3. Type new name. `Done`
 
-<sup>…or alternatively you can [edit](#editing-game-info) this in the Game Info View _(iOS only)_</sup><br>
+<sub>…or alternatively you can [edit](#editing-game-info) this in the Game Info View _(iOS only)_</sub><br>
 <br>
 
 # Editing Game Info
@@ -127,7 +127,7 @@ or…
 2. Tap & Hold (Long Press) on a field.
 3. Type or Paste. `Done`
 
-<sup>*&nbsp;Game Info requires [v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5)+, Editing is supported in iOS _only_<br>
+<sub>*&nbsp;Game Info requires [v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5)+, Editing is supported in iOS _only_</sub><br>
 <br>
 
 ----
