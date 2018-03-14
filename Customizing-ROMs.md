@@ -138,4 +138,4 @@ or…
 - Uploading Cover Art _before_ ROMs may not yield a replacement until next Provenance quit/launch is cycled.
 - Custom Game Names are [not currently considered](https://github.com/jasarien/Provenance/issues/514) when doing Refresh Library.
 - Exhaustive meta data web-scraping fallbacks to additional sources are _not_ currently implemented.
-- Option to match ROMs manually is _not_ currently implemented.
+- Option to match ROMs manually or Search for Covers from within app is _not_ currently supported.
