@@ -121,7 +121,7 @@ or…
 
 # Editing Game Info
 
-1. On the ROM you wish to edit: 
+1. In Provenance… on the ROM you wish to edit: 
     - Tap & Hold (Long Press), or… 
     - 3D Touch and Swipe Up to bring up Game Info*
 2. Tap & Hold (Long Press) on a field.
