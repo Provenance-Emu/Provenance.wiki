@@ -1,4 +1,4 @@
-There are multiple ways supported for importing ROMs into Provenance, including including single-drop [mass-uploading](#mass-uploading):
+There are multiple ways supported for importing ROMs into Provenance, including including _single-drop_ [mass-uploading](#mass-uploading):
 - **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[¹](#contents-footnote) - for iOS & tvOS
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
@@ -10,7 +10,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 <sub>¹ [Mass Uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_.</sub><br>
 
-#### <a id="requirements-footnote">Requirements:
+#### <a id="requirements-footnote"></a>Requirements:
  - _All_ [multi-file ROMs](#multi-file-roms) ***must*** to be uploaded as single `.zip` or `.7z` archives.[²](#requirements-footnote) &nbsp;([Instructions](#multi-file-roms))
  - _All_ [multi-disc games](#multi-disc-games) ***must*** include a `.m3u` file in their archive. &nbsp;([Instructions](#multi-disc-games))
 
