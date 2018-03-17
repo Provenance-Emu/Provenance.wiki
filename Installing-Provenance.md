@@ -8,6 +8,7 @@ You have a couple of options to install Provenance on your device(s):
  - Free [Apple iOS Developer](https://developer.apple.com/) account
 
 
+
 #### Advanced Features:
 - **[Enable Spotlight Searching](#enable-spotlight)** (for iOS)
 - **[Enable TopShelf](#enable-topshelf)** (tvOS)
