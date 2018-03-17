@@ -13,6 +13,7 @@ Issues Usage:
  - ***Planned Features/Actionable Tasks****
   _…not "issues" persay, but features planned for future releases that we are using Issues to track and assign as we work toward milestones._
   *_This is more for the core collaborators really as consensus is drawn up for action plans_
+- **Emoji Reactions**, especially the 👍 + 👎 emojis, to cast your general opinion or favor of a topic or comment. These are _generally preferred over adding more comments_, unless you have a valid case or counter that will add value to the issue discussion.
 
 **NOT AN ISSUE**:
  - **General Questions**
