@@ -122,12 +122,42 @@ Open Terminal and type:
 #
 
 <br>Build Source
-------------
+----------------
+
+
+1. Open the Provenance Xcode workspace (the white icon, not the blue icon).
+
 ![finder-xcworkspace-file]
+
+2. Connect your device(s):
+    - iPhone / iPad: Lightning → USB-A / USB-C cable¹
+    - Apple TV 4: USB-C → USB-C / USB-C cable¹
+    - Apple TV 4K: WiFi² ([Instructions](…))
+3. Open Xcode preferences, and from the Accounts tab, sign in with your developer account.
+4. From the project settings, select your Development Team and update the bundle ID to something unique. ![team](http://d.pr/i/1bhdg+)
+6. Select `Provenance-Release` from the Scheme Menu
+7. Select your device from the Device Menu
+8. Hit the `▶︎` (Run) button.
+9. You might see a message saying there are no signing identities found. Just press "Fix it" and rebuild.
+10. Provenance will compile and run on your iOS device. Stop. _Done._
+
+<sub>If you receive errors such as missing files, or unable to find built products, please ensure your build location is set to Xcode's default in Xcode → Preferences → Locations.</sub><br>
 
 
 ## Advanced Features
 
+### Enable TopShelf/Spotlight
+
+1. Add a new App Group to your [Apple developer portal][apple-developer-account]
+2. Enable App Groups on the target(s), and specify an App Group ID…
+    - Spotlight (iOS)
+      - `Provenance Project → Provenance → Capabilities → App Groups`
+      - `Provenance Project → Spotlight → Capabilities → App Groups`
+    - TopShelf (tvOS)
+      - `Provenance Project → Provenance TV → Capabilities → App Groups`
+      - `Provenance Project → TopShelf → Capabilities → App Groups`
+3. Define the value for `PVAppGroupId` in `PVAppConstants.swift`
+4. Hit the `▶︎` (Run) button to [build][build-source] to your device.
 
 
 <br>Updating
