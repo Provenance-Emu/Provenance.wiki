@@ -124,29 +124,32 @@ Open Terminal and type:
 <br>Build Source
 ----------------
 
-
-1. Open the Provenance Xcode workspace (the white icon, not the blue icon).
-
 ![finder-xcworkspace-file]
-
-2. Connect your device(s):
+1. Open the Provenance Xcode workspace (the white icon, not the blue icon).
+2. Open Xcode preferences, and from the Accounts tab, sign in with your developer account.
+![xcode-project-settings]
+3. In Project Settings, choose a target to edit:
+    - Provenance (iOS)…
+    - ProvenanceTV (tvOS)…
+4. Change the Bundle ID(s) to something unique.
+5. Select your Development Team
+6. Select `Provenance-Release` from the Scheme Menu
+7. Connect your device(s):
     - iPhone / iPad: Lightning → USB-A / USB-C cable¹
     - Apple TV 4: USB-C → USB-C / USB-C cable¹
     - Apple TV 4K: WiFi² ([Instructions](…))
-3. Open Xcode preferences, and from the Accounts tab, sign in with your developer account.
-4. From the project settings, select your Development Team and update the bundle ID to something unique. ![team](http://d.pr/i/1bhdg+)
-6. Select `Provenance-Release` from the Scheme Menu
-7. Select your device from the Device Menu
-8. Hit the `▶︎` (Run) button.
-9. You might see a message saying there are no signing identities found. Just press "Fix it" and rebuild.
+8. Select your device from the Device Menu
+9. Hit the `▶︎` (Run) button.
+    - If no signing identities are found, just press `Fix it` and re-build.
 10. Provenance will compile and run on your iOS device. Stop. _Done._
 
 <sub>If you receive errors such as missing files, or unable to find built products, please ensure your build location is set to Xcode's default in Xcode → Preferences → Locations.</sub><br>
 
+#
 
-## Advanced Features
+### Advanced Features
 
-### Enable TopShelf/Spotlight
+#### Enable TopShelf/Spotlight
 
 1. Add a new App Group to your [Apple developer portal][apple-developer-account]
 2. Enable App Groups on the target(s), and specify an App Group ID…
@@ -156,8 +159,9 @@ Open Terminal and type:
     - TopShelf (tvOS)
       - `Provenance Project → Provenance TV → Capabilities → App Groups`
       - `Provenance Project → TopShelf → Capabilities → App Groups`
+![xcode-appconstants]
 3. Define the value for `PVAppGroupId` in `PVAppConstants.swift`
-4. Hit the `▶︎` (Run) button to [build][build-source] to your device.
+4. Hit the `▶︎` (Run) button to [build](#build-source) to your device.
 
 
 <br>Updating
@@ -235,3 +239,5 @@ git stash pop
 <!--- Tutorial Images ---------->
 [finder-xcworkspace-file]: https://user-images.githubusercontent.com/3118097/37563995-73fdd65e-2a4a-11e8-949f-5aa8351dcbb2.png
 [github-download]: https://user-images.githubusercontent.com/3118097/37564285-dae899e4-2a4f-11e8-8c15-04147d66fb2c.png
+[xcode-project-settings]: https://user-images.githubusercontent.com/3118097/37565099-de051fac-2a5f-11e8-8e41-f96dfacf1a9c.png
+[xcode-appconstants]: https://user-images.githubusercontent.com/3118097/37565204-feb06084-2a61-11e8-980e-39f10f0d3a05.png
