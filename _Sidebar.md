@@ -1,4 +1,4 @@
-### [Installation](https://github.com/jasarien/Provenance/wiki/Installing-Provenance)
+### [Installing](https://github.com/jasarien/Provenance/wiki/Installing-Provenance)
 ### [Importing ROMs](https://github.com/jasarien/Provenance/wiki/Importing-ROMs)
 ### [Customizing ROMs](https://github.com/jasarien/Provenance/wiki/Customizing-ROMs)
 ### [Exporting Files](https://github.com/jasarien/Provenance/wiki/Exporting-Files)
