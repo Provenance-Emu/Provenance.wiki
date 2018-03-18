@@ -124,9 +124,9 @@ Open Terminal and type:
 <br>Build Source
 ----------------
 
-![finder-xcworkspace-file]
-1. Open the Provenance Xcode workspace (the white icon, not the blue icon).
-2. Open Xcode preferences, and from the Accounts tab, sign in with your developer account.
+  ![finder-xcworkspace-file]
+1. Open the Provenance Xcode workspace: `Provenance.xcworkspace`
+2. Open Xcode Preferences → Accounts tab: Sign in to you developer account.
 ![xcode-project-settings]
 3. In Project Settings, choose a target to edit:
     - Provenance (iOS)…
