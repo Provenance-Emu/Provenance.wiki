@@ -31,6 +31,7 @@ Pre-built .ipa releases are available via [Releases](https://github.com/jasarien
 ============
 
 
+
 ### [Building Provenance](#building-provenance)
 1. [Download Source](#downloading-source)
 2. [Build to Device](#build-to-device) (Xcode)
@@ -56,7 +57,7 @@ Building Provenance
 - [Clone]
   - X
   - 
-- [Install] in Terminal using `git`
+- [Install] using Terminal using `git`
 
 
 You should always checkout the latest source code from git so that you benefit from the latest bug fixes and features. You can download from the releases page if you don't want to or can't use Git for whatever reason, but just know that those releases will likely be out of date. Open Terminal and type:
