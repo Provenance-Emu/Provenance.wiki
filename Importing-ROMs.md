@@ -1,3 +1,23 @@
+<!--- Reference Links --------->
+
+[installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
+[importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
+[exporting-files]: https://github.com/jasarien/Provenance/wiki/Exporting-Files
+[customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
+[issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
+[releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
+
+[icloud-drive]: https://www.apple.com/icloud/icloud-drive
+[dropbox]: https://itunes.apple.com/us/app/dropbox/id327630330
+[google-drive]: https://itunes.apple.com/us/app/google-drive/id507874739
+[nextcloud]: https://itunes.apple.com/us/app/nextcloud/id1125420102
+[filebrowser]: https://itunes.apple.com/us/app/filebrowser-computers-cloud/id364738545
+
+[redump]: http://redump.org/discs/
+
+<!------------------------------>
+
+
 There are multiple ways supported for importing ROMs into Provenance, including including _single-drop_ [mass-uploading](#mass-uploading):
 - **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[¹](#contents-footnote) · for iOS & tvOS
   - [Web Server UI](#web-server-ui)
@@ -18,7 +38,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 ------
 
-<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Importing ROMs, and read [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage) _before_ posting a new one.</sup><br>
+<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Importing ROMs, and read [Issues Usage][issues-usage] _before_ posting a new one.</sup><br>
 
 
 <br>Uploading
@@ -29,7 +49,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
     - Select the `+` button in the Game Library, or…
     - In Settings, select the `Import/Export` option.[¹](#exporting-footnote)
 
-<sup>&nbsp;&nbsp; This is essentially the same for [Uploading Custom Cover Art](https://ithub.com/jasarien/Provenance/wiki/Customizing-ROMs#uploading), with the difference of the `roms` directory.</sup><br>
+<sup>&nbsp;&nbsp; This is essentially the same for [Uploading Custom Cover Art][customizing-roms], with the difference of the `roms` directory.</sup><br>
 <sup><sup>&nbsp;&nbsp; …to be combined with `Cover Art` as a universal `Imports` directory following the [Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
 
 
@@ -51,7 +71,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
     - `Imports` <sub>1.5+</sub>
 6. _(Optional)_ tvOS: Enable Background Web Server option in Settings, if preferred.
 
-<sup>¹ [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup><br>
+<sup>¹ [Exporting][exporting-files] files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup><br>
 
 #### <a id="mass-uploading-requirements-footnote"></a>Mass Uploading
 
@@ -77,7 +97,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 -------
 
 1. Open app where ROMs are stored or accessible…
-    - _Apple Files ([iCloud Drive](https://www.apple.com/icloud/icloud-drive/)), [Dropbox](https://itunes.apple.com/us/app/dropbox/id327630330), [Google Drive](https://itunes.apple.com/us/app/google-drive/id507874739), [Nextcloud](https://itunes.apple.com/us/app/nextcloud/id1125420102), [FileBrowser](https://itunes.apple.com/us/app/filebrowser-computers-cloud/id364738545), etc…_
+    - _Apple Files ([iCloud Drive][icloud-drive], [Dropbox][dropbox], [Google Drive][google-drive], [Nextcloud][nextcloud], [FileBrowser][filebrowser], etc…_
 2. Navigate to your ROMs directory and tap the ROM you wish to copy to Provenance _or_ it's button that gets you to a `Share` or `Export` option, depending on the app.
 3. Locate and tap `Copy to Provenance` option. Done.
 
@@ -120,7 +140,7 @@ FILE "[game].bin" BINARY
     INDEX 01 00:00:00
 ```
 
-<sub>¹ If you need to restore a missing/damaged `.cue` file, you may want to check out the archives at [redump.org](http://redump.org/discs/).</sub><br>
+<sub>¹ If you need to restore a missing/damaged `.cue` file, you may want to check out the archives at [redump.org][redump].</sub><br>
 <sup>² If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, _at your own risk._</sup><br>
 <sup><sup>&nbsp;&nbsp; …archive filenames, however, are irrelevant as they are discarded after unarchiving.</sup></sup><br>
 
@@ -159,4 +179,4 @@ All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z`
 - Sometimes _loose_ `.bin` for CD-based game files are picked up as Sega Genesis/MegaDrive ROMs. Please refer to [Multi-file ROMs](#multi-file-roms) and [Multi-disc Games](#multi-disc-game).
 - Failed checksum ROMs (translations, hacks, etc…) will not be matched automatically.
 - Exhaustive meta data web-scraping fallbacks to additional sources for meta data are _not_ currently implemented.
-- Uploading ROMs + [Custom Cover Art](https://github.com/jasarien/Provenance/wiki/Customizing-ROMs) in one _archive_ may not yield a replacement until next Provenance quit/launch is cycled.
+- Uploading ROMs + [Custom Cover Art][customizing-roms] in _one archive_ may not yield a replacement until next Provenance quit/launch is cycled.
