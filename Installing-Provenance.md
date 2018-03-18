@@ -106,6 +106,12 @@ The simplest way to get the source is to download directly to your computer from
 2. [Continue…](#build-source)
 #
 
+#### Xcode
+1. _(Walkthrough coming soon…)_
+2. [Continue…](#build-source)
+
+#
+
 #### Tower
 1. _(Walkthrough coming soon…)_
 2. [Continue…](#build-source)
@@ -122,9 +128,12 @@ The simplest way to get the source is to download directly to your computer from
 ----------------
 
   ![finder-xcworkspace-file]
+
 1. Open the Provenance Xcode workspace: `Provenance.xcworkspace`
 2. Open Xcode Preferences → Accounts tab: Sign in to you developer account.
+
 ![xcode-project-settings]
+
 3. In Project Settings, choose a target to edit:
     - Provenance (iOS)…
     - ProvenanceTV (tvOS)…
@@ -158,7 +167,8 @@ The simplest way to get the source is to download directly to your computer from
       - `Provenance Project → TopShelf → Capabilities → App Groups`
 
 ![xcode-appconstants]
-3. Define the value for `PVAppGroupId` in `PVAppConstants.swift`<br>
+
+3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your app group.
 4. Hit the `▶︎` (Run) button to [build](#build-source) to your device.
 
 
@@ -188,7 +198,7 @@ Coming…
 
 #
 
-#### Update with Tower
+#### Update with Xcode
 Coming…
 
 #
