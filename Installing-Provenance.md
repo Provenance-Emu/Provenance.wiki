@@ -2,7 +2,7 @@ You have a couple of options to install Provenance on your device(s):
 
 #### Installation Options:
 - **[Side-Loading]()** (with pre-built .ipa)
-- **[Building](#Side-Loading)** (from source, via Xcode)
+- **[Building](#Side-Loading)** (from source, Xcode)
 
 ##### <a id="requirements-footnote"></a>Requirements:
  - Free [Apple iOS Developer](https://developer.apple.com/) account
