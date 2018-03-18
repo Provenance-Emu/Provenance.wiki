@@ -70,7 +70,7 @@ Pre-built .ipa releases are available via [Releases](https://github.com/jasarien
   - Apple TV 4K: WiFi² ([Instructions](…))
 
 <sub>¹ Depends on which [ports][apple-ports] you have.</sub><br>
-<sup>² USB ports have been discontinued on Apple TV 4K+, and will have to be paired to Xcode over WiFi.</sup><br>
+<sup>² USB ports have been discontinued on Apple TV 4K+, and will need to be paired to Xcode over WiFi.</sup><br>
 
 
 <br>Get Source
