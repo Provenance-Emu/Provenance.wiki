@@ -1,57 +1,63 @@
 You have a couple of options to install Provenance on your device(s):
 
 #### Installation Options:
-- **[Side-Loading]()** (with pre-built .ipa)
-- **[Building](#Side-Loading)** (from source, Xcode)
+- **[Side-Loading](#side-loading)** (with pre-built .ipa)
+- **[Building](#building)** (from source, Xcode)
 
-##### <a id="requirements-footnote"></a>Requirements:
- - Free [Apple iOS Developer](https://developer.apple.com/) account
+<sub><a id="requirements-footnote"></a>**Requires** _free_ [Apple iOS Developer](https://developer.apple.com/) account</sub><br>
 
-
+##
 
 #### Advanced Features:
 - **[Enable Spotlight Searching](#enable-spotlight)** (for iOS)
 - **[Enable TopShelf](#enable-topshelf)** (tvOS)
 
-##### <a id="requirements-footnote"></a>Advanced Requirements:
- - Paid [Apple iOS Developer](https://developer.apple.com/) account
+<sub><a id="advanced-requirements-footnote"></a> **Requires** _paid_ [Apple iOS Developer](https://developer.apple.com/) account</sub><br>
 
 ----
 
-Side-Loading
-=======================================
+<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Installation, and read [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage) before posting a new one.</sup><br>
+
+
+<br>Side-Loading
+================
 
 Pre-built .ipa releases are available via [Releases](https://github.com/jasarien/Provenance/releases) and need to be re-signed using your own developer profile(s) when installing, using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/).° ([Instructions](http://www.redmondpie.com/sideload-ios-apps-on-windows-mac-with-cydia-impactor-without-jailbreak-heres-how/))
 
 <sup>° [Apple iOS Developer](https://developer.apple.com/) account is still required.</sup>
 
 
-Building
-================================
+<br>Building
+============
 
-### Contents
 
-- [Requirements](#requirements)
-- [Building Provenance](#building-provenance)
-  1. [Getting the Source](#getting-the-source)
-  2. [Updating Previous Checkouts](#updating-previous-checkouts)
-    • [Building for iOS](#building-for-ios)
-    • [Building for tvOS](#building-for-tvos)
-  3. [Optimizations](#optimizations)
-  4. [Updating](#updating)
+### [Building Provenance](#building-provenance)
+1. [Download Source](#downloading-source)
+2. [Build to Device](#build-to-device) (Xcode)
+3. (Optional) [Enable Advanced Features](#advanced-features)
 
-### Requirements
+#### <a id="building-requirements-footnote"></a>Requirements:
 
-- A Mac, preferably running the latest version of OS X (currently 10.12.x Sierra)
-- Xcode 8+
-- iOS 10 SDK / tvOS 10 SDK
-- [Free Apple Developer Account](http://developer.apple.com)
-- USB-C cable if building for Apple TV 4 ([Something like this](http://www.apple.com/shop/product/HHSM2ZM/B/belkin-usb-a-to-usb-c-cable-usb-31?fnode=b131d7d391ef2bfb1c55e8199dbf47bc678be4d825289b11903ff9134da875e23eb6cd660968f47fe25d3078cf339ba1d1f6568e8e636539bff2ee886636186102813d6398a3ae78c0f90b9601943a34d31779086fdfbd44819a418603ec27b8)) or WiFi for Apple TV 4K and up.
+1. macOS 10.12+
+2. Xcode 8+
+3. iOS 10 / tvOS 10 SDKs
+4. Free [Apple Developer Account](http://developer.apple.com)
+5. Connections:
+    - iPhone / iPad: Lightning → USB-A / USB-C cable
+    - Apple TV 4: USB-C → USB-C / USB-C cable
+    - Apple TV 4K: WiFi ([Instructions](…))
+
 
 Building Provenance
 -------------------
 
-### Getting the Source
+### Download Options
+- [Download](#download zip) (GitHub)
+- [Clone]
+  - X
+  - 
+- [Install] in Terminal using `git`
+
 
 You should always checkout the latest source code from git so that you benefit from the latest bug fixes and features. You can download from the releases page if you don't want to or can't use Git for whatever reason, but just know that those releases will likely be out of date. Open Terminal and type:
 
