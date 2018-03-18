@@ -1,5 +1,4 @@
 ### [Installing](https://github.com/jasarien/Provenance/wiki/Installing-Provenance)
-#
 ### [Importing ROMs](https://github.com/jasarien/Provenance/wiki/Importing-ROMs)
 ### [Customizing ROMs](https://github.com/jasarien/Provenance/wiki/Customizing-ROMs)
 ### [Exporting Files](https://github.com/jasarien/Provenance/wiki/Exporting-Files)
@@ -10,7 +9,7 @@
 - [Sega CD](https://github.com/jasarien/Provenance/wiki/Instructions:-Sega-CD-MegaCD)
 - [PlayStation](https://github.com/jasarien/Provenance/wiki/Instructions:-PlayStation)
 - [N64: High-Res Textures](https://github.com/jasarien/Provenance/wiki/Instructions:-N64:-High-Resolution-Textures)
-
+#
 #### [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)
 #### [Release Roadmap](https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open)
 
