@@ -1,5 +1,6 @@
 <!--- Reference Links --------->
 
+[wiki]: https://github.com/jasarien/Provenance/wiki
 [installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
 [importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
 [exporting-files]: https://github.com/jasarien/Provenance/wiki/Exporting-Files
