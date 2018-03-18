@@ -19,7 +19,6 @@
 
 <!------------------------------>
 
-You have a couple of options to install Provenance on your device(s):
 
 #### Installation Options:
 - **[Side-Loading](#side-loading)** (with pre-built .ipa)
@@ -43,7 +42,7 @@ You have a couple of options to install Provenance on your device(s):
 <br>Side-Loading
 ================
 
-Pre-built .ipa releases are available via [Releases](https://github.com/jasarien/Provenance/releases) and need to be re-signed using your own developer profile(s) when installing, using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/).° ([Instructions][cydia-impactor-tutorial])
+Pre-built .ipa releases are available via [Releases](https://github.com/jasarien/Provenance/releases) and ***must*** be re-signed using your own developer profile(s) to using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/).° ([Instructions][cydia-impactor-tutorial])
 
 <sub>° Free [Apple iOS Developer][apple-developer-account] account is still required at a minimum.</sub><br>
 
@@ -70,7 +69,7 @@ Pre-built .ipa releases are available via [Releases](https://github.com/jasarien
   - Apple TV 4K: WiFi² ([Instructions](…))
 
 <sub>¹ Depends on which [ports][apple-ports] you have.</sub><br>
-<sup>² USB ports have been discontinued on Apple TV 4K+, and will need to be paired to Xcode over WiFi.</sup><br>
+<sup>² USB ports have been discontinued on Apple TV 4K+, and will have to be paired to Xcode over WiFi.</sup><br>
 
 
 <br>Get Source
@@ -121,7 +120,8 @@ The simplest way to get the source is to download directly to your computer from
 #
 
 #### Terminal
-1. In Terminal, type: `git clone https://github.com/jasarien/Provenance.git` and hit Enter…
+1. In Terminal, type:
+`git clone https://github.com/jasarien/Provenance.git` + Enter
 2. [Continue…](#build-source)
 
 
@@ -131,7 +131,9 @@ The simplest way to get the source is to download directly to your computer from
 
   ![finder-xcworkspace-file]
 
-1. Open the Provenance Xcode workspace: `Provenance.xcworkspace`
+1. Open the Provenance Xcode workspace: `Provenance.xcworkspace`<br>
+<sub>⚠️&nbsp; **Do not** use the .xcodeproj file or you will have build errors!</sub><br>
+
 2. Open Xcode Preferences → Accounts tab: Sign in to you developer account.
 
 ![xcode-project-settings]
@@ -140,8 +142,8 @@ The simplest way to get the source is to download directly to your computer from
     - Provenance (iOS)…
     - ProvenanceTV (tvOS)…
 4. Change the Bundle ID(s) to something unique.
-5. Select your Development Team
-6. Select `Provenance-Release` from the Scheme Menu
+5. Select your Development Team.
+6. Select `Provenance-Release` from the Scheme Menu.
 7. Connect your device(s) and select in the Device Menu.
 8. Hit the `▶︎` (Run) button.
     - If no signing identities are found, just press `Fix it` and re-build.
@@ -184,8 +186,8 @@ The simplest way to get the source is to download directly to your computer from
 #
 
 ### Re-download
-1. Delete Provenance folder
-2. Repeat the steps in [Download](#download)
+1. Delete Provenance folder.
+2. Repeat the steps in [Download](#download).
 
 #
 
