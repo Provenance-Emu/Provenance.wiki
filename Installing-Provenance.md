@@ -67,12 +67,12 @@ Building Provenance
 -------------------
 
 ### Download Options
-- [⬇️ · **Download**](#download-zip)
-- [![github-favicon-16] · **Clone**](…)
-  - [![github-desktop-16] · GitHub Desktop]()
-  - [![xcode-16] · Xcode]()
-  - [![tower-16] · Tower]()
-- [![terminal-20] · **Install**](…) with Terminal using `git` 
+- [⬇️](#download-zip) · [**Download**](#download-zip) as `.zip`
+- [![github-favicon-21x17]](#clone) · [**Clone**](#clone)
+  - [![github-destkop-21x17]](#github-desktop) · [GitHub Desktop](#github-desktop)
+  - [![xcode-21x14]](#xcode) · [Xcode](#xcode)
+  - [![tower-21x17]](#tower) · [Tower](#tower)
+  - [![terminal-21x17]](#terminal) · [Terminal](#terminal) using `git` 
 
 You should always checkout the latest source code from git so that you benefit from the latest bug fixes and features. You can download from the releases page if you don't want to or can't use Git for whatever reason, but just know that those releases will likely be out of date. Open Terminal and type:
 
@@ -171,7 +171,10 @@ Rebuilding the app on top of your old build (without removing it first and by us
 
 <!--- Reference Images --------->
 
-[terminal-20]: https://user-images.githubusercontent.com/3118097/37563444-e3d929ae-2a3d-11e8-8cc4-0c403c783d8d.png
-[tower-16]: https://user-images.githubusercontent.com/3118097/37563246-80a4eea8-2a39-11e8-89ad-adf03be7d395.png
+[github-destkop-21x17]: https://user-images.githubusercontent.com/3118097/37563567-dbbdcc18-2a40-11e8-9746-aebb621cc4c5.png
+[github-favicon-21x17]: https://user-images.githubusercontent.com/3118097/37563579-3d844ff8-2a41-11e8-8356-ec51965dee98.png
+[terminal-21x17]: https://user-images.githubusercontent.com/3118097/37563629-48ec3f26-2a42-11e8-9fd8-784e9e830ebe.png
+[tower-21x17]: https://user-images.githubusercontent.com/3118097/37563630-4903ebbc-2a42-11e8-888a-09a94fc0058d.png
+[xcode-21x14]: https://user-images.githubusercontent.com/3118097/37563631-491c9f5e-2a42-11e8-8bdd-b875f7718c18.png
 
 <!------------------------------>
