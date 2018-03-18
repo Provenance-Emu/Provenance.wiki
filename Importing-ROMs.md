@@ -18,7 +18,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 ------
 
-<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Importing ROMs, and read [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage) before posting a new one.</sup><br>
+<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Importing ROMs, and read [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage) _before_ posting a new one.</sup><br>
 
 
 <br>Uploading
@@ -60,7 +60,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
     - `Cover Art` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
 
-<sub>² Requires all the [requirements](#requirements) be met before [uploading](#uploading).</sub><br>
+<sub>² Requires all the [requirements](#requirements) be met _before_ [uploading](#uploading).</sub><br>
 
 
 <br>Downloading
@@ -103,9 +103,9 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 ### Multi-file ROMs
 
-ROMs consisting of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…) ***must*** be contained together in a _single_ `.zip` or `.7z` archive as a _ROMset_ before importing and _both files are required_.[¹](#multi-file-roms-footnote1) 
+ROMs consisting of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…) ***must*** be contained together in a _single_ `.zip` or `.7z` archive as a ROMset _before_ importing and _both files are required_.[¹](#multi-file-roms-footnote1) 
 
-**Contents of [game].7z**:
+**Contents of [game].7z (ROMset)**:
 ``` 
     [game].bin
     [game].cue
