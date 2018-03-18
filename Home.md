@@ -8,7 +8,7 @@ Before posting new issues, we ask you to please read up on [Issues Usage](https:
 
 
 
-[Installing Provenance](https://github.com/jasarien/Provenance/wiki/Installing-Provenance)
+[Installing](https://github.com/jasarien/Provenance/wiki/Installing-Provenance)
 -----------------------
 
 [Importing ROMs](https://github.com/jasarien/Provenance/wiki/Importing-ROMs)
