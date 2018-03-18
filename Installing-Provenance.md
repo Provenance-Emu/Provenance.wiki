@@ -140,16 +140,12 @@ The simplest way to get the source is to download directly to your computer from
 4. Change the Bundle ID(s) to something unique.
 5. Select your Development Team
 6. Select `Provenance-Release` from the Scheme Menu
-7. Connect your device(s):
-    - iPhone / iPad: Lightning → USB-A / USB-C cable¹
-    - Apple TV 4: USB-C → USB-C / USB-C cable¹
-    - Apple TV 4K: WiFi² ([Instructions](…))
-8. Select your device from the Device Menu
-9. Hit the `▶︎` (Run) button.
+7. Connect your device(s) and select in the Device Menu.
+8. Hit the `▶︎` (Run) button.
     - If no signing identities are found, just press `Fix it` and re-build.
-10. Provenance will compile and run on your iOS device. Stop. _Done._
+9. Provenance will compile and run on your iOS device. Stop. _Done._
 
-<sub>If you receive errors such as missing files, or unable to find built products, please ensure your build location is set to Xcode's default in Xcode → Preferences → Locations.</sub><br>
+<sub>If errors: missing files, or unable to find built products, please ensure your build location is set to Xcode's default in Xcode → Preferences → Locations.</sub><br>
 
 #
 
