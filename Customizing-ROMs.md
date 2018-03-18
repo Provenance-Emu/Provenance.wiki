@@ -15,8 +15,8 @@ ROMs in Provenance can be modified with the following customizations:
 There are a couple methods of getting custom or replacement artwork into the app for iOS, and one for tvOS users, with a couple options, including single-drop [mass-replacement](#mass-replacing):
 
 
-- **[Pasting](#pasting)** (from Mobile Browsers) - for iOS _only_
-- **<a id="mass-replacing-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[°](#mass-replacing-footnote) - for iOS & tvOS
+- **[Pasting](#pasting)** (from Mobile Browsers) · for iOS _only_
+- **<a id="mass-replacing-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[°](#mass-replacing-footnote) · for iOS & tvOS
   - [Web Server UI](#web-server-ui) 
   - [WebDav Clients](#webdav-clients)
 
