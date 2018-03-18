@@ -119,7 +119,6 @@ Open Terminal and type:
 2. [Continue…](#build-source)
 
 
-#
 
 <br>Build Source
 ----------------
@@ -159,8 +158,9 @@ Open Terminal and type:
     - TopShelf (tvOS)
       - `Provenance Project → Provenance TV → Capabilities → App Groups`
       - `Provenance Project → TopShelf → Capabilities → App Groups`
+
 ![xcode-appconstants]
-3. Define the value for `PVAppGroupId` in `PVAppConstants.swift`
+3. Define the value for `PVAppGroupId` in `PVAppConstants.swift`<br>
 4. Hit the `▶︎` (Run) button to [build](#build-source) to your device.
 
 
