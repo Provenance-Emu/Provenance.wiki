@@ -13,6 +13,10 @@
 [nextcloud]: https://itunes.apple.com/us/app/nextcloud/id1125420102
 [filebrowser]: https://itunes.apple.com/us/app/filebrowser-computers-cloud/id364738545
 
+[diskaid]: https://fiplab.com/apps/disk-aid-for-mac
+[iexplorer]: https://macroplant.com/iexplorer
+[iphone-explorer]: https://www.macblurayplayer.com/iphone-explorer-mac.htm
+
 [redump]: http://redump.org/discs/
 
 <!------------------------------>
@@ -111,12 +115,12 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 ### <a id="other-tools-footnote"></a>Other Tools
 
-1. Connect device to computer and open [DiskAid](https://fiplab.com/apps/disk-aid-for-mac), [iExplorer](https://macroplant.com/iexplorer), [iPhone Explorer](https://www.macblurayplayer.com/iphone-explorer-mac.htm), or similar app…[¹](#other-tools-footnote)
+1. Connect device to computer and open [DiskAid][diskaid], [iExplorer][iexplorer], [iPhone Explorer][iphone-explorer], or similar app…[¹](#other-tools-footnote)
 2. Locate Provenance App.
 3. Navigate to `Documents/roms` (if the `roms` folder doesn't exist inside `Documents`, create it).
 4. Drag your ROMs into the `roms` folder. Done.
 
-<sub>¹ [Exporting](https://github.com/jasarien/Provenance/wiki/Exporting-Files) files (ROMs, saves, cover art) is usually supported in these apps…</sub>
+<sub>¹ [Exporting][exporting-files] files (ROMs, saves, cover art) is usually supported in these apps…</sub>
 
 &nbsp;
 ----
