@@ -1,10 +1,10 @@
 There are multiple ways supported for importing ROMs into Provenance, including including _single-drop_ [mass-uploading](#mass-uploading):
-- **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[¹](#contents-footnote) - for iOS & tvOS
+- **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[¹](#contents-footnote) · for iOS & tvOS
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
-- **[Downloading](#downloading)** (from Mobile Browsers) - for iOS _only_
-- **[Copying](#copying)** (from Other Mobile Apps) - for iOS _only_
-- **[Injecting](#injecting)** (with Desktop Apps) - for iOS and aTV4 _only_
+- **[Downloading](#downloading)** (from Mobile Browsers) · for iOS _only_
+- **[Copying](#copying)** (from Other Mobile Apps) · for iOS _only_
+- **[Injecting](#injecting)** (with Desktop Apps) · for iOS and aTV4 _only_
   - ~[iTunes](#itunes)~
   - [Other Tools](#other-tools)
 
@@ -22,7 +22,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 
 
 <br>Uploading
----------
+-------------
 
 1. Make sure your device's WiFi is turned on and connected to the _same network as your computer._
 2. In Provenance: Turn on the Web Server:
