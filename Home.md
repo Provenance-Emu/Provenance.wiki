@@ -1,3 +1,14 @@
+<!--- Reference Links --------->
+
+[installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
+[importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
+[exporting-files]: https://github.com/jasarien/Provenance/wiki/Exporting-Files
+[customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
+[issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
+
+<!------------------------------>
+
+
 ### Welcome.
 The Provenance Wiki hosts key setup and usage instructions, known issues and code of conduct for our GitHub itself. 
 
@@ -6,18 +17,16 @@ The Provenance Wiki hosts key setup and usage instructions, known issues and cod
 Before posting new issues, we ask you to please read up on [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage). You can give props with a shout out on our twitter: [@provenanceapp](https://twitter.com/provenanceapp), and of course, new GitHub contributors are always welcome. _Thank you._
 
 
-
-
-[Installing](https://github.com/jasarien/Provenance/wiki/Installing-Provenance)
+<br>[Installing][installing]
 -----------------------
 
-[Importing ROMs](https://github.com/jasarien/Provenance/wiki/Importing-ROMs)
+[Importing ROMs][importing-roms]
 -----------------------
 
-[Customizing ROMs](https://github.com/jasarien/Provenance/wiki/Customizing-ROMs)
+[Customizing ROMs][customizing-roms]
 -----------------------
 
-[Exporting Files](https://github.com/jasarien/Provenance/wiki/Exporting-Files)
+[Exporting Files][exporting-files]
 -----------------------
 
 Core-Specific Instructions
@@ -32,6 +41,9 @@ Core-Specific Instructions
 ### [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)
 
 ### [Release Roadmap](https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open)
+
+<br>
+
 -----------------------
 
 
