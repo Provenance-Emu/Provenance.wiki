@@ -1,10 +1,24 @@
+<!--- Reference Links --------->
+
+[installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
+[importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
+[exporting-files]: https://github.com/jasarien/Provenance/wiki/Exporting-Files
+[customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
+[issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
+[releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
+
+[apple-developer-account]: https://developer.apple.com
+[cydia-impactor-tutorial]: https://goo.gl/XYmnuP
+
+
+
 You have a couple of options to install Provenance on your device(s):
 
 #### Installation Options:
 - **[Side-Loading](#side-loading)** (with pre-built .ipa)
 - **[Building](#building)** (from source, Xcode)
 
-<sub><a id="requirements-footnote"></a>**Requires** _free_ [Apple iOS Developer](https://developer.apple.com/) account</sub><br>
+<sub><a id="requirements-footnote"></a>**Requires** _free_ [Apple Developer][apple-developer-account] account</sub><br>
 
 ##
 
@@ -12,19 +26,19 @@ You have a couple of options to install Provenance on your device(s):
 - **[Enable Spotlight Searching](#enable-spotlight)** (for iOS)
 - **[Enable TopShelf](#enable-topshelf)** (tvOS)
 
-<sub><a id="advanced-requirements-footnote"></a> **Requires** _paid_ [Apple iOS Developer](https://developer.apple.com/) account</sub><br>
+<sub><a id="advanced-requirements-footnote"></a> **Requires** _paid_ [Apple Developer][apple-developer-account] account</sub><br>
 
 ----
 
-<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Installation, and read [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage) before posting a new one.</sup><br>
+<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Installation, and read [Issues Usage][issues-usage] before posting a new one.</sup><br>
 
 
 <br>Side-Loading
 ================
 
-Pre-built .ipa releases are available via [Releases](https://github.com/jasarien/Provenance/releases) and need to be re-signed using your own developer profile(s) when installing, using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/).° ([Instructions](http://www.redmondpie.com/sideload-ios-apps-on-windows-mac-with-cydia-impactor-without-jailbreak-heres-how/))
+Pre-built .ipa releases are available via [Releases](https://github.com/jasarien/Provenance/releases) and need to be re-signed using your own developer profile(s) when installing, using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/).° ([Instructions][cydia-impactor-tutorial])
 
-<sup>° [Apple iOS Developer](https://developer.apple.com/) account is still required.</sup>
+<sup>° Free [Apple iOS Developer][apple-developer-account] account is still required at a minimum.</sup>
 
 
 <br>Building
@@ -33,9 +47,9 @@ Pre-built .ipa releases are available via [Releases](https://github.com/jasarien
 
 
 ### [Building Provenance](#building-provenance)
-1. [Download Source](#downloading-source)
-2. [Build to Device](#build-to-device) (Xcode)
-3. (Optional) [Enable Advanced Features](#advanced-features)
+1. **[Download Source](#downloading-source)**
+2. **[Build to Device](#build-to-device)** (Xcode)
+3. (Optional) **[Enable Advanced Features](#advanced-features)**
 
 #### <a id="building-requirements-footnote"></a>Requirements:
 
@@ -53,12 +67,12 @@ Building Provenance
 -------------------
 
 ### Download Options
-- [Download](#download zip) (GitHub)
-- [Clone]
-  - X
-  - 
-- [Install] using Terminal using `git`
-
+- [⬇️ · **Download**](#download-zip)
+- [![github-favicon-16] · **Clone**](…)
+  - [![github-desktop-16] · GitHub Desktop]()
+  - [![xcode-16] · Xcode]()
+  - [![tower-16] · Tower]()
+- [![terminal-20] · **Install**](…) with Terminal using `git` 
 
 You should always checkout the latest source code from git so that you benefit from the latest bug fixes and features. You can download from the releases page if you don't want to or can't use Git for whatever reason, but just know that those releases will likely be out of date. Open Terminal and type:
 
@@ -153,3 +167,11 @@ If you're on a free Apple Developer account, your provisioning profile will only
 This can't be circumvented except by getting a paid account, which lets you sign an app for a whole year.
 
 Rebuilding the app on top of your old build (without removing it first and by using the same BundleID as you did originally) will allow you to keep all your settings and ROMs intact.
+
+
+<!--- Reference Images --------->
+
+[terminal-20]: https://user-images.githubusercontent.com/3118097/37563444-e3d929ae-2a3d-11e8-8cc4-0c403c783d8d.png
+[tower-16]: https://user-images.githubusercontent.com/3118097/37563246-80a4eea8-2a39-11e8-89ad-adf03be7d395.png
+
+<!------------------------------>
