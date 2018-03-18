@@ -87,10 +87,10 @@ Pre-built .ipa releases are available via [Releases](https://github.com/jasarien
 #
 
 ### Download
-The simplest way to get the source is to download directly to your computer from GitHub. However you will have to update and redownload manually…
-1. ⬇️ · Download .zip ([master.zip][master-zip])[¹](#download-footnote)
+The simplest way to get the source is to download directly to your computer from GitHub. However you will have to update and redownload manually.
 
 ![github-download]
+1. ⬇️ · Download .zip ([master.zip][master-zip])[¹](#download-footnote)
 <a id="download-footnote"></a>
 2. [Continue…](#build-source)
 
