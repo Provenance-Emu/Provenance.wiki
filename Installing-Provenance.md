@@ -1,7 +1,7 @@
 You have a couple of options to install Provenance on your device(s):
 
 #### Installation Options:
-- **[Side-Loading]()** (pre-built .ipa)
+- **[Side-Loading]()** (with pre-built .ipa)
 - **[Building](#Side-Loading)** (from source, via Xcode)
 
 ##### <a id="requirements-footnote"></a>Requirements:
