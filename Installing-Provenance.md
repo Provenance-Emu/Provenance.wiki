@@ -113,8 +113,6 @@ The simplest way to get the source is to download directly to your computer from
 #
 
 #### Terminal
-Open Terminal and type:
-
 1. In Terminal, type: `git clone https://github.com/jasarien/Provenance.git` and hit Enter…
 2. [Continue…](#build-source)
 
