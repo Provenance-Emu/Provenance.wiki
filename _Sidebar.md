@@ -4,7 +4,6 @@
 ### [Exporting Files](https://github.com/jasarien/Provenance/wiki/Exporting-Files)
 ### Core-Specific Instructions
 
-
 - [Famicom Disk System](https://github.com/jasarien/Provenance/wiki/Instructions:-Famicom-Disk-System)
 - [Sega CD](https://github.com/jasarien/Provenance/wiki/Instructions:-Sega-CD-MegaCD)
 - [PlayStation](https://github.com/jasarien/Provenance/wiki/Instructions:-PlayStation)
