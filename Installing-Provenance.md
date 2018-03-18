@@ -95,9 +95,9 @@ The simplest way to get the source is to download directly to your computer from
 2. [Continue…](#build-source)
 
 <sub>¹ **Contributors:** Alternatively, you could build the [develop][dev-branch] or feature [branches][branches], but is unsupported.</sub><br>
-<sup>***do not*** post new issues for these unless submitting PRs or beta-testing.</sup><br>
-<sub>&nbsp;&nbsp;If building from a dev or feature branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
-<sup>&nbsp;&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
+<sup>&nbsp ***Do not*** post new issues for these unless submitting PRs or beta-testing.</sup><br>
+<sub>&nbsp; If building from a dev or feature branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
+<sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
 
 #
 
