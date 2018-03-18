@@ -5,6 +5,7 @@
 [exporting-files]: https://github.com/jasarien/Provenance/wiki/Exporting-Files
 [customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
 [issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
+[releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
 
 <!------------------------------>
 
@@ -39,9 +40,9 @@ Core-Specific Instructions
 
 #
 
-### [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)
+### [Issues Usage][issues-usage]
 
-### [Release Roadmap](https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open)
+### [Release Roadmap][releases-roadmap]
 
 #
 
