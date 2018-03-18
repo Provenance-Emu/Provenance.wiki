@@ -33,12 +33,12 @@ Building
 
 - [Requirements](#requirements)
 - [Building Provenance](#building-provenance)
-    - [Getting the Source](#getting-the-source)
-    - [Updating Previous Checkouts](#updating-previous-checkouts)
-    - [Building for iOS](#building-for-ios)
-    - [Building for tvOS](#building-for-tvos)
-    - [Optimisations](#optimisations)
-    - [Updating](#updating)
+  1. [Getting the Source](#getting-the-source)
+  2. [Updating Previous Checkouts](#updating-previous-checkouts)
+    • [Building for iOS](#building-for-ios)
+    • [Building for tvOS](#building-for-tvos)
+  3. [Optimizations](#optimizations)
+  4. [Updating](#updating)
 
 ### Requirements
 
@@ -126,10 +126,10 @@ Similar to Spotlight configuration for iOS
 * Define the value for PVAppGroupId in PVAppConstants.swift to that App Group ID
 
 
-Optimisations
+Optimizations
 -------------
 
-Selecting the `-Release` schemes ensures that Provenance is built with the required optimisations to make it nice and snappy when playing your favourite games. If you build with the non `-Release` scheme then Provenance will be laggy, stuttery and have bad audio.
+Selecting the `-Release` schemes ensures that Provenance is built with the required optimizations to make it nice and snappy when playing your favourite games. If you build with the non `-Release` scheme then Provenance will be laggy, stuttery and have bad audio.
 
 
 Updating
