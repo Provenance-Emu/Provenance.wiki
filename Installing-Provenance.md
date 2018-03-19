@@ -47,7 +47,7 @@
 Pre-built .ipa releases are available via [Releases](https://github.com/jasarien/Provenance/releases) and ***must*** be re-signed using your own developer profile(s) to using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/).° ([Instructions][cydia-impactor-tutorial])
 
 <sub>° Free [Apple iOS Developer][apple-developer-account] account is still required at a minimum.</sub><br>
-
+<sup>Side-loading from 3rd party sources ***is not supported***</sup><br> 
 
 <br>Building
 ============
