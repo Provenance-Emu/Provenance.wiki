@@ -238,11 +238,7 @@ git stash pop
 
 #### <a id="troubleshooting-alt"></a>💢&nbsp; Troubleshooting:
 - Stuttering sound or app lag probably means you built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, Re-build using `Provenance-Release` option in Xcode.
-
-```
-This application's application-identifier entitlement does not match that of the installed application. These values must match for an upgrade to be allowed.
-``` 
-- This means need to match the Bundle ID on the existing installation from your previous side-load or build on your device. If you don't know it, or used a 3rd party web-sign (unsupported), we recommend you delete the app and try to [clean-install](#installation-options).
+- `—application-identifier entitlement does not match…` This means need to match the Bundle ID on the existing installation from your previous side-load or build on your device. If you don't know it, or used a 3rd party web-sign (unsupported), we recommend you delete the app and try to [clean-install](#installation-options).
 
 #
 
