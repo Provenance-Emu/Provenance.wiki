@@ -91,11 +91,10 @@ Pre-built .ipa releases are available via [Releases](https://github.com/jasarien
 The simplest way to get the source is to download the .zip directly to your computer from GitHub. However, you will have to update/re-download manually, and reapply bundle and entitlement changes.
 
 ![github-download]
-1. [⬇️][master-zip]&nbsp; Download .zip ([master.zip][master-zip])[°](#download-footnote)
-<a id="download-footnote"></a>
+1. [⬇️][master-zip]&nbsp; Download .zip ([master.zip][master-zip])
 2. [Continue…](#build-source)
 
-<sub>° **Contributors:** Alternatively, you could build the [develop][dev-branch] or feature [branches][branches], but is unsupported.</sub><br>
+<sub>&nbsp; **Contributors:** Alternatively, you could build the [develop][dev-branch] or feature [branches][branches], but is unsupported.</sub><br>
 <sup>&nbsp; ***Do not*** post new issues for these unless submitting PRs or beta-testing.</sup><br>
 <sub>&nbsp; ⚠️&nbsp; If building from a dev or feature branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
 <sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
