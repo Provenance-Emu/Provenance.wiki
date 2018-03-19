@@ -53,28 +53,31 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 2. In Provenance: Turn on the Web Server:
     - Select the `+` button in the Game Library, or…
     - In Settings, select the `Import/Export` option.[¹](#exporting-footnote)
+3. Web Server Active. Make not of the `[device-ip]` 
+    - Web UI: `http://[device-ip]`
+    - WebDav: `http://[device-ip]:81`
 
 <sup>&nbsp;&nbsp; This is essentially the same for [Uploading Custom Cover Art][customizing-roms], with the difference of the `roms` directory.</sup><br>
 <sup><sup>&nbsp;&nbsp; …to be combined with `Cover Art` as a universal `Imports` directory following the [Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
 
-
+![web-ui-imports]
 ### <a id="exporting-footnote"></a>Web Server UI
-3. On computer, go to the URL `http://[deviceip]` in the pop-up dialog.
-4. Open the directory corresponding to your build…
+4. On computer, go to the URL `http://[device-ip]` in the pop-up dialog.
+5. Open the directory corresponding to your build…
     - `roms` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
-5. Upload your ROMs…
-    - _`Upload Files…` button allows multiple file selections._
+6. Upload your ROMs…
+    - `Upload Files…` _button allows multiple file selections._
     - _Drag & Drop is also supported._
 
 ### WebDav Clients
-3. On computer, open a WebDav Client…
+4. On computer, open a WebDav Client…
     - macOS Finder: `Menu Bar` → `Go` → `Connect to Server...`
-4. Enter `http://[deviceip]:81` → `Connect as Guest` → Provenance mounts as a new drive.
-5. Drag & Drop or Copy/Paste your ROMs into:
+5. Enter `http://[deviceip]:81` → `Connect as Guest` → Provenance mounts as a new drive.
+6. Drag & Drop or Copy/Paste your ROMs into:
     - `roms` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
-6. _(Optional)_ tvOS: Enable Background Web Server option in Settings, if preferred.
+7. _(Optional)_ tvOS: Enable Background Web Server option in Settings, if preferred.
 
 <sup>¹ [Exporting][exporting-files] files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup><br>
 
@@ -185,3 +188,8 @@ All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z`
 - Failed checksum ROMs (translations, hacks, etc…) will not be matched automatically.
 - Exhaustive meta data web-scraping fallbacks to additional sources for meta data are _not_ currently implemented.
 - Uploading ROMs + [Custom Cover Art][customizing-roms] in _one archive_ may not yield a replacement until next Provenance quit/launch is cycled.
+
+
+
+<!--- Ref Images --------------->
+[web-ui-imports]: https://user-images.githubusercontent.com/3118097/37578507-9108d1b6-2af6-11e8-87b2-ab2384dafc6b.png
