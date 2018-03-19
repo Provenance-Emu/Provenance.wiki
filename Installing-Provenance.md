@@ -242,7 +242,7 @@ git stash pop
 ```
 This application's application-identifier entitlement does not match that of the installed application. These values must match for an upgrade to be allowed.
 ``` 
-- This means need to match the 
+- This means need to match the Bundle ID on the existing installation from your previous side-load or build on your device. If you don't know it, or used a 3rd party web-sign (unsupported), we recommend you delete the app and try to [clean-install](#installation-options).
 
 #
 
