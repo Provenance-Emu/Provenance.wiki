@@ -24,12 +24,12 @@
 
 
 There are multiple ways supported for importing ROMs into Provenance, including including _single-drop_ [mass-uploading](#mass-uploading):
-- **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[¹](#contents-footnote) · for iOS & tvOS
+- ⬆️&nbsp; **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[¹](#contents-footnote) · for iOS & tvOS
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
-- **[Downloading](#downloading)** (from Mobile Browsers) · for iOS _only_
-- **[Copying](#copying)** (from Other Mobile Apps) · for iOS _only_
-- **[Injecting](#injecting)** (with Desktop Apps) · for iOS and aTV4 _only_
+- ⬇️&nbsp; **[Downloading](#downloading)** (from Mobile Browsers) · for iOS _only_
+- ➡️&nbsp; **[Copying](#copying)** (from Other Mobile Apps) · for iOS _only_
+- ⤵️&nbsp; **[Injecting](#injecting)** (with Desktop Apps) · for iOS and aTV4 _only_
   - ~[iTunes](#itunes)~
   - [Other Tools](#other-tools)
 
