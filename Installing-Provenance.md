@@ -181,19 +181,19 @@ The simplest way to get the source is to download the .zip directly to your comp
 ------------
 
 #### Update Options
-- [⤵️](#re-sideload) · [**Sideload**](#side-load)
-- [⬇️](#re-download-zip) · [**Re-Download**](#re-download-zip) `.zip` and [re-build](#build-source)
-- [🔃](#pull) · [**Pull**](#pull) latest changes using…
+- [⤵️](#re-sideload)&nbsp; [**Sideload**](#side-load)
+- [⬇️](#re-download-zip)&nbsp; [**Re-Download**](#re-download-zip) `.zip` and [re-build](#build-source)
+- [🔃](#pull)&nbsp; [**Pull**](#pull) latest changes using…
   - [![github-destkop-21x17]](#github-desktop) · [GitHub Desktop](#update-with-github-desktop)
-  - [![xcode-21x14]](#xcode) · [Xcode](#update-with-xcode)
-  - [![tower-21x17]](#tower) · [Tower](#update-with-tower)
-  - [![terminal-21x17]](#terminal) · [Terminal](#terminal) using `git` 
+  - [![xcode-21x14]](#xcode)&nbsp; [Xcode](#update-with-xcode)
+  - [![tower-21x17]](#tower)&nbsp; [Tower](#update-with-tower)
+  - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git` 
 
 #
 
-### Re-download
+### Re-Download
 1. Delete Provenance folder.
-2. Repeat the steps in [Download](#download).
+2. Repeat the steps in [Download](#download), and [re-build](#build-source).
 
 #
 
