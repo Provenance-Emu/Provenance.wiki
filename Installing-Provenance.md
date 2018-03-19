@@ -21,16 +21,18 @@
 
 
 #### Installation Options:
-- **[Side-Loading](#side-loading)** (with pre-built .ipa)
-- **[Building](#building)** (from source, Xcode)
+- [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · with _our_ pre-built .ipa
+- [▶️](#building)&nbsp; **[Building](#building)** · from source, Xcode
 
-<sub><a id="requirements-footnote"></a>**Requires** _free_ [Apple Developer][apple-developer-account] account, but your code-signing provisioning will expire every 7 days requring re-signing/rebuilding.</sub><br>
+<sub>Side-loading from 3rd party sources ***is not supported***</sub><br> 
+<sub><a id="requirements-footnote"></a>**Requires** _free_ [Apple Developer][apple-developer-account] account, but code-signing provisioning expires every 7 days.</sub><br> 
+<sup>…You will have to re-sign/re-build.</sup><br>
 
-##
+#
 
 #### Advanced Features:
-- **[Enable Spotlight Searching](#enable-spotlight)** · for iOS
-- **[Enable TopShelf](#enable-topshelf)** · for tvOS
+- **[Enable Spotlight Searching](#advanced-features)** · for iOS
+- **[Enable TopShelf](#advanced-features)** · for tvOS
 
 <sub><a id="advanced-requirements-footnote"></a> **Requires** _paid_ [Apple Developer][apple-developer-account] account</sub><br>
 
@@ -76,20 +78,20 @@ Pre-built .ipa releases are available via [Releases](https://github.com/jasarien
 --------------
 
 #### Source Options
-- [⬇️](#download) · [**Download**](#download) as `.zip`
-- [🔃](#clone) · [**Clone**](#clone) using…
-  - [![github-destkop-21x17]](#github-desktop) · [GitHub Desktop](#github-desktop)
-  - [![xcode-21x14]](#xcode) · [Xcode](#xcode)
-  - [![tower-21x17]](#tower) · [Tower](#tower)
-  - [![terminal-21x17]](#terminal) · [Terminal](#terminal) using `git` 
+- [⬇️](#download)&nbsp; [**Download**](#download) as `.zip`
+- [🔃](#clone)&nbsp; [**Clone**](#clone) using…
+  - [![github-destkop-21x17]](#github-desktop)&nbsp; [GitHub Desktop](#github-desktop)
+  - [![xcode-21x14]](#xcode)&nbsp; [Xcode](#xcode)
+  - [![tower-21x17]](#tower)&nbsp; [Tower](#tower)
+  - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git` 
 
 #
 
 ### Download
-The simplest way to get the source is to download directly to your computer from GitHub. However you will have to update and redownload manually.
+The simplest way to get the source is to download the .zip directly to your computer from GitHub. However, you will have to update/re-download manually, and reapply bundle and entitlement changes.
 
 ![github-download]
-1. ⬇️ Download .zip ([master.zip][master-zip])[°](#download-footnote)
+1. [⬇️][master-zip]&nbsp; Download .zip ([master.zip][master-zip])[°](#download-footnote)
 <a id="download-footnote"></a>
 2. [Continue…](#build-source)
 
@@ -144,7 +146,7 @@ The simplest way to get the source is to download directly to your computer from
 4. Change the Bundle ID(s) to something unique.
 5. Select your Development Team.
 
-![provenance-release-yourdevice242x24]
+![xcode-snippet-release242x24]
 
 6. Select `Provenance-Release` from the Scheme Menu. 
 7. Connect your device(s) and select in the Device Menu.
@@ -179,7 +181,8 @@ The simplest way to get the source is to download directly to your computer from
 ------------
 
 #### Update Options
-- [⬇️](#re-download-zip) · [**Re-Download**](#re-download-zip) `.zip`
+- [⤵️](#re-sideload) · [**Sideload**](#side-load)
+- [⬇️](#re-download-zip) · [**Re-Download**](#re-download-zip) `.zip` and [re-build](#build-source)
 - [🔃](#pull) · [**Pull**](#pull) latest changes using…
   - [![github-destkop-21x17]](#github-desktop) · [GitHub Desktop](#update-with-github-desktop)
   - [![xcode-21x14]](#xcode) · [Xcode](#update-with-xcode)
@@ -263,4 +266,4 @@ This application's application-identifier entitlement does not match that of the
 [xcode-project-settings]: https://user-images.githubusercontent.com/3118097/37565099-de051fac-2a5f-11e8-8e41-f96dfacf1a9c.png
 [xcode-appconstants]: https://user-images.githubusercontent.com/3118097/37565204-feb06084-2a61-11e8-980e-39f10f0d3a05.png
 [xcode-snippet-release242x24]: https://user-images.githubusercontent.com/3118097/37574115-b9ebf934-2adb-11e8-8f29-28f6d46891db.png
-[provenance-release-yourdevice171x17]: https://user-images.githubusercontent.com/3118097/37574118-bdb06302-2adb-11e8-8b17-96887147744d.png
+[xcode-snippet-release171x17]: https://user-images.githubusercontent.com/3118097/37574118-bdb06302-2adb-11e8-8b17-96887147744d.png
