@@ -131,7 +131,7 @@ The simplest way to get the source is to download directly to your computer from
 
   ![finder-xcworkspace-file]
 
-1. Open the Provenance Xcode workspace: `Provenance.xcworkspace`<br>
+1. Open the Provenance Xcode workspace: ![xcode-workspace-21x17] `Provenance.xcworkspace`<br>
 <sub>⚠️&nbsp; **Do not** use the .xcodeproj file or you will have build errors!</sub><br>
 
 2. Open Xcode Preferences → Accounts tab: Sign in to you developer account.
@@ -143,7 +143,10 @@ The simplest way to get the source is to download directly to your computer from
     - **ProvenanceTV** (tvOS)…
 4. Change the Bundle ID(s) to something unique.
 5. Select your Development Team.
-6. Select `Provenance-Release` from the Scheme Menu.
+
+![provenance-release-yourdevice242x24]
+
+6. Select `Provenance-Release` from the Scheme Menu. 
 7. Connect your device(s) and select in the Device Menu.
 8. Hit the `▶︎` (Run) button.
     - If no signing identities are found, just press `Fix it` and re-build.
@@ -243,9 +246,13 @@ git stash pop
 [terminal-21x17]: https://user-images.githubusercontent.com/3118097/37563629-48ec3f26-2a42-11e8-9fd8-784e9e830ebe.png
 [tower-21x17]: https://user-images.githubusercontent.com/3118097/37563630-4903ebbc-2a42-11e8-888a-09a94fc0058d.png
 [xcode-21x14]: https://user-images.githubusercontent.com/3118097/37563631-491c9f5e-2a42-11e8-8bdd-b875f7718c18.png
+[xcode-project-21x17]: https://user-images.githubusercontent.com/3118097/37574055-3deebf60-2adb-11e8-9de1-9acdee9c5b03.png
+[xcode-workspace-21x17]: https://user-images.githubusercontent.com/3118097/37574056-3e07abe2-2adb-11e8-948c-acb4d539e658.png
 
 <!--- Tutorial Images ---------->
 [finder-xcworkspace-file]: https://user-images.githubusercontent.com/3118097/37563995-73fdd65e-2a4a-11e8-949f-5aa8351dcbb2.png
 [github-download]: https://user-images.githubusercontent.com/3118097/37564285-dae899e4-2a4f-11e8-8c15-04147d66fb2c.png
 [xcode-project-settings]: https://user-images.githubusercontent.com/3118097/37565099-de051fac-2a5f-11e8-8e41-f96dfacf1a9c.png
 [xcode-appconstants]: https://user-images.githubusercontent.com/3118097/37565204-feb06084-2a61-11e8-980e-39f10f0d3a05.png
+[provenance-release-yourdevice242x24]: https://user-images.githubusercontent.com/3118097/37574115-b9ebf934-2adb-11e8-8f29-28f6d46891db.png
+[provenance-release-yourdevice171x17]: https://user-images.githubusercontent.com/3118097/37574118-bdb06302-2adb-11e8-8b17-96887147744d.png
