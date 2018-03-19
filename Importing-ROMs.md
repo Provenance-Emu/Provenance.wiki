@@ -29,7 +29,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
   - [WebDav Clients](#webdav-clients)
 - ⬇️&nbsp; **[Downloading](#downloading)** (from Mobile Browsers) · for iOS _only_
 - ➡️&nbsp; **[Copying](#copying)** (from Other Mobile Apps) · for iOS _only_
-- ⤵️&nbsp; **[Injecting](#injecting)** (with Desktop Apps) · for iOS and aTV4 _only_
+- ⤵️&nbsp; **[Injecting](#injecting)** (with Desktop Apps) · for iOS and ATV4 _only_
   - ~[iTunes](#itunes)~
   - [Other Tools](#other-tools)
 
