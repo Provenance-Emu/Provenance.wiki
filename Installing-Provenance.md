@@ -52,7 +52,7 @@ Pre-built .ipa releases are available via [Releases](https://github.com/jasarien
 <br>Building
 ============
 
-
+_Problems building? See the [Troubleshooting Compilation Problems](https://github.com/jasarien/Provenance/wiki/Troubleshooting-Compilation-Problems) page._
 
 ### Build from Source:
 1. **[Get Source](#get-source)**
