@@ -13,7 +13,7 @@
 ### Welcome.
 The Provenance Wiki hosts key setup and usage instructions, known issues and code of conduct for our GitHub itself. 
 
-💬 Join us and the rest of our community on our Discord: https://discord.gg/2fcX34C
+💬 Join us and the rest of our community on our [Discord](https://discord.gg/2fcX34C)
 
 Before posting new issues, we ask you to please read up on [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage). You can give props with a shout out on our twitter: [@provenanceapp](https://twitter.com/provenanceapp), and of course, new GitHub contributors are always welcome. _Thank you._
 
