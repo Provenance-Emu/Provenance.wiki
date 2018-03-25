@@ -95,7 +95,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 -----------
 
 1. Open a Mobile Browser (Safari, Chrome, etc)…
-2. Navigate to your preferred ROM host site and find your ROM and download it.
+2. Navigate to your preferred ROM host site, find your ROM and download it.
 3. Once downloaded, it will show the ROM file and tap either… 
     - `Open in "Provenance"` → Done. or…
     - `More…` and tap `Copy to Provenance` → Done.
@@ -105,7 +105,7 @@ There are multiple ways supported for importing ROMs into Provenance, including 
 -------
 
 1. Open app where ROMs are stored or accessible…
-    - _Apple Files ([iCloud Drive][icloud-drive], [Dropbox][dropbox], [Google Drive][google-drive], [Nextcloud][nextcloud], [FileBrowser][filebrowser], etc…_
+    - _Apple Files ([iCloud Drive][icloud-drive], [Dropbox][dropbox], [Google Drive][google-drive], [Nextcloud][nextcloud], [FileBrowser][filebrowser], etc…)_
 2. Navigate to your ROMs directory and tap the ROM you wish to copy to Provenance _or_ it's button that gets you to a `Share` or `Export` option, depending on the app.
 3. Locate and tap `Copy to Provenance` option. Done.
 
