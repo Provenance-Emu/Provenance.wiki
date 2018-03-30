@@ -129,7 +129,8 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 #### Terminal
 1. In Terminal, type:
-`git clone https://github.com/jasarien/Provenance.git` + Enter
+`git clone https://github.com/Provenance-Emu/Provenance.git` + Enter
+2. (Provenance 1.5+) `git submodule init`
 2. [Continue…](#build-source)
 
 
@@ -221,7 +222,9 @@ Coming…
 #
 
 #### Update with Terminal
-1. Run the following command from within the Provenance source folder:
+1. Run the following command from within the Provenance source folder.<br>
+  <sub>replace 'master' with the branch you are building from: ie. 'develop'.</sub><br>
+
 ```
 git pull origin master
 ```
@@ -233,6 +236,12 @@ git stash
 git reset --hard HEAD
 git pull origin master
 git stash pop
+```
+
+3. (Provenance 1.5+) Update submodules: 
+
+```
+git submodule update --init --recursive`
 ```
 
 <sub>° If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
