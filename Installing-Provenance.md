@@ -242,6 +242,7 @@ git stash pop
 - Stuttering sound or app lag probably means you built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, Re-build using `Provenance-Release` option in Xcode.
 - `—application-identifier entitlement does not match…` This means need to match the Bundle ID on the existing installation from your previous side-load or build on your device. If you don't know it, or used a 3rd party web-sign (unsupported), we recommend you [backup your files][exporting-files], delete the app and try to [clean-install](#installation-options).
 - Seeing double? When updating, you to use the _same_ Bundle ID as your original build or you'll end up with a double installation..
+- If you used to have a free Safari Developer Account which is no longer supported by Apple, you have two options: 1) Upgrade to a paid Apple Developer account. 2) Use a different Apple ID that is not an expired and deprecated Safari Developer account.
 
 🗯 If you are still stuck ask for [help][discord-help] on our Discord.
 
