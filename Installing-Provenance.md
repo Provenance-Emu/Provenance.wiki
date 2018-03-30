@@ -81,7 +81,7 @@ _Problems building? See the [Troubleshooting Compilation Problems](https://githu
 --------------
 
 #### Source Options
-- [⬇️](#download)&nbsp; [**Download**](#download) as `.zip`
+- ~~[⬇️](#download)&nbsp; [**Download**](#download) as `.zip`~~
 - [🔃](#clone)&nbsp; [**Clone**](#clone) using…
   - [![github-destkop-21x17]](#github-desktop)&nbsp; [GitHub Desktop](#github-desktop)
   - [![xcode-21x14]](#xcode)&nbsp; [Xcode](#xcode)
@@ -91,11 +91,15 @@ _Problems building? See the [Troubleshooting Compilation Problems](https://githu
 #
 
 ### Download
+⚠️ Due to the inclusion of submodules this method is is no longer recommended at this time…
+<!---
 The simplest way to get the source is to download the .zip directly to your computer from GitHub. However, you will have to update/re-download manually, and reapply bundle and entitlement changes.
 
 ![github-download]
 1. [⬇️][master-zip]&nbsp; Download .zip ([master.zip][master-zip])
 2. [Continue…](#build-source)
+
+---->
 
 <sub>&nbsp; **Contributors:** Alternatively, you could build the [develop][dev-branch] or feature [branches][branches], but is unsupported.</sub><br>
 <sup>&nbsp; ***Do not*** post new issues for these unless submitting PRs or beta-testing.</sup><br>
