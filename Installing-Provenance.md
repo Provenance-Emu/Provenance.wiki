@@ -242,7 +242,7 @@ git stash pop
 3. (Provenance 1.5+) Update submodules: 
 
 ```
-git submodule update --init --recursive`
+git submodule update --init --recursive
 ```
 
 <sub>° If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
