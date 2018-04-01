@@ -74,7 +74,7 @@ _Problems building? See the [Troubleshooting Compilation Problems](https://githu
   - Apple TV 4K: WiFi² ([Instructions](http://www.redmondpie.com/how-to-wirelessly-connect-apple-tv-4k-to-xcode-on-mac/))
 
 <sub>¹ Depends on which [ports][apple-ports] you have.</sub><br>
-<sup>² USB ports have been discontinued on Apple TV 4K+, and will have to be paired to Xcode over WiFi.</sup><br>
+<sup>² USB ports have been discontinued on Apple TV 4K+, and will have to be [paired to Xcode over WiFi](http://www.redmondpie.com/how-to-wirelessly-connect-apple-tv-4k-to-xcode-on-mac/).</sup><br>
 
 
 <br>Get Source
