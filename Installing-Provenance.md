@@ -150,7 +150,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 3. In Project Settings, choose a target to edit:
     - **Provenance** (iOS)…
     - **ProvenanceTV** (tvOS)…
-4. Change the Bundle ID(s) to something unique.
+4. Change the Bundle ID for your target by replacing only `provenance-emu` with something unique.
 5. Select your Development Team.
 
 ![xcode-snippet-release242x24]
@@ -169,8 +169,12 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 #### Enable TopShelf/Spotlight
 
-1. Add a new App Group to your [Apple developer portal][apple-developer-account]
-2. Enable App Groups on the target(s), and specify an App Group ID…
+1. In Project Settings, choose a target to edit:
+    - **Spotlight** (iOS)…
+    - **TopShelf** (tvOS)…
+2. Change the Bundle ID for your target by replacing only `provenance-emu` with something unique.
+3. Add a new App Group to your [Apple developer portal][apple-developer-account]
+4. Enable App Groups on the target(s), and specify an App Group ID…
     - Spotlight (iOS)
       - `Provenance Project → Provenance → Capabilities → App Groups`
       - `Provenance Project → Spotlight → Capabilities → App Groups`
