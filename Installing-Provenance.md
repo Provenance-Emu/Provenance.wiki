@@ -71,7 +71,7 @@ _Problems building? See the [Troubleshooting Compilation Problems](https://githu
 - Connections:
   - iPhone / iPad: Lightning → USB-A / USB-C cable¹
   - Apple TV 4: USB-C → USB-C / USB-C cable¹
-  - Apple TV 4K: WiFi² ([Instructions](…))
+  - Apple TV 4K: WiFi² ([Instructions](http://www.redmondpie.com/how-to-wirelessly-connect-apple-tv-4k-to-xcode-on-mac/))
 
 <sub>¹ Depends on which [ports][apple-ports] you have.</sub><br>
 <sup>² USB ports have been discontinued on Apple TV 4K+, and will have to be paired to Xcode over WiFi.</sup><br>
@@ -199,7 +199,7 @@ The simplest way to get the source is to download the .zip directly to your comp
   - [![github-destkop-21x17]](#github-desktop) · [GitHub Desktop](#update-with-github-desktop)
   - [![xcode-21x14]](#xcode)&nbsp; [Xcode](#update-with-xcode)
   - [![tower-21x17]](#tower)&nbsp; [Tower](#update-with-tower)
-  - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git` 
+  - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git`
 
 #
 
