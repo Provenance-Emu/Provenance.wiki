@@ -81,7 +81,6 @@ _Problems building? See the [Troubleshooting Compilation Problems](https://githu
 --------------
 
 #### Source Options
-- ~~[⬇️](#download)&nbsp; [**Download**](#download) as `.zip`~~
 - [🔃](#clone)&nbsp; [**Clone**](#clone) using…
   - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git` 
   - [![github-destkop-21x17]](#github-desktop)&nbsp; [GitHub Desktop](#github-desktop)
