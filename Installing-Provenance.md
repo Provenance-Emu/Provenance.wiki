@@ -34,8 +34,8 @@
 #
 
 #### Advanced Features:
-- **[Enable Spotlight Searching](#advanced-features)** · for iOS
-- **[Enable TopShelf](#advanced-features)** · for tvOS
+- **[Enable Spotlight Searching](#advanced-features-full)** · for iOS
+- **[Enable TopShelf](#advanced-features-full)** · for tvOS
 
 <sub><a id="advanced-requirements-footnote"></a> **Requires** _paid_ [Apple Developer][apple-developer-account] account</sub><br>
 
@@ -169,7 +169,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 #
 
-### Advanced Features
+### <a id="advanced-features-full"></a>Advanced Features
 
 #### Enable TopShelf/Spotlight
 
