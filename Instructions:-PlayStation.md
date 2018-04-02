@@ -9,7 +9,7 @@ Playstation support in Provenance requires that 3 BIOS ROMs are installed. The 3
 
 You will need to obtain copies of these BIOS ROMs by yourself, they cannot be distributed here for copyright reasons.
 
-Once you have these files, upload them into the `/roms/` folder using the built-in webserver in Provenance, just like you would with game ROMs. Provided you have the correct files, their MD5s should be matched and they will be copied into the correct place.
+Once you have these files, upload them into the `/roms/` folder in 1.4, or the `/Imports/` folder if using 1.5+ using the built-in webserver in Provenance, just like you would with game ROMs. Provided you have the correct files, their MD5s should be matched and they will be copied into the correct place.
 
 If they do not automatically copy into the right place, or they appear as Genesis ROMs in the library, then it's likely you do not have the correct files.
 
