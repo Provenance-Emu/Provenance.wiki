@@ -1,11 +1,11 @@
 # BIOS
 Playstation support in Provenance requires that 3 BIOS ROMs are installed. The 3 files required are:
 
-| BIOS Name/Version | Filename | MD5 Hash |
-| --- | --- | --- |
-| SCPH-5500/v3.0J (Japan) | scph5500.bin | 8dd7d5296a650fac7319bce665a6a53c |
-| SCPH-5501/v3.0A (USA) | scph5501.bin | 490f666e1afb15b7362b406ed1cea246 |
-| SCPH-5502/v3.0E (Europe) | scph5502.bin |32736f17079d0b2b7024407c39bd3050 |
+| BIOS Name / Version | Region | Filename | MD5 Hash |
+| --- | --- | --- | --- |
+| SCPH-5500/v3.0J | Japan | scph5500.bin | 8dd7d5296a650fac7319bce665a6a53c |
+| SCPH-5501/v3.0A | USA | scph5501.bin | 490f666e1afb15b7362b406ed1cea246 |
+| SCPH-5502/v3.0E | Europe | scph5502.bin |32736f17079d0b2b7024407c39bd3050 |
 
 You will need to obtain copies of these BIOS ROMs by yourself, they cannot be distributed here for copyright reasons.
 
