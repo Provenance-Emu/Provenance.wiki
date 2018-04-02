@@ -114,6 +114,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 2. Navigate to the directory with `cd Provenance`
 3. (Provenance 1.5+) `git submodule update --init`
 4. [Continue…](#build-source)
+#
 
 #### GitHub Desktop
 1. _(Walkthrough coming soon…)_
