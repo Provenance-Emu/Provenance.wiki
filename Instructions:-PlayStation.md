@@ -60,7 +60,7 @@ If you don't see your newly imported ROM appear in the library after the import,
 
 # Multi-Disc Games
 
-Multi-disc games make use of M3U playlist files. If your PSX game doesn't already have an M3U file, you'll need to create it. It's a simple task. All you need to do is create a new text file with the file name of each CUE sheet file your game needs per line. 
+See [Multi-Disc Games](https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs#multi-disc-games) in the [Importing ROMs](https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs) section.
 
 Example:
 
