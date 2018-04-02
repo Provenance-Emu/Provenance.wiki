@@ -83,10 +83,10 @@ _Problems building? See the [Troubleshooting Compilation Problems](https://githu
 #### Source Options
 - ~~[⬇️](#download)&nbsp; [**Download**](#download) as `.zip`~~
 - [🔃](#clone)&nbsp; [**Clone**](#clone) using…
+  - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git` 
   - [![github-destkop-21x17]](#github-desktop)&nbsp; [GitHub Desktop](#github-desktop)
   - [![xcode-21x14]](#xcode)&nbsp; [Xcode](#xcode)
   - [![tower-21x17]](#tower)&nbsp; [Tower](#tower)
-  - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git` 
 
 #
 
@@ -110,6 +110,12 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 ### Clone
 
+#### Terminal
+1. In Terminal: `git clone https://github.com/Provenance-Emu/Provenance.git` + Enter
+2. Navigate to the directory with `cd Provenance`
+3. (Provenance 1.5+) `git submodule update --init`
+4. [Continue…](#build-source)
+
 #### GitHub Desktop
 1. _(Walkthrough coming soon…)_
 2. [Continue…](#build-source)
@@ -126,14 +132,6 @@ The simplest way to get the source is to download the .zip directly to your comp
 2. [Continue…](#build-source)
 
 #
-
-#### Terminal
-1. In Terminal: `git clone https://github.com/Provenance-Emu/Provenance.git` + Enter
-2. Navigate to the directory with `cd Provenance`
-3. (Provenance 1.5+) `git submodule update --init`
-4. [Continue…](#build-source)
-
-
 
 <br>Build Source
 ----------------
