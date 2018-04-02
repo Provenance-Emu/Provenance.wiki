@@ -129,8 +129,9 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 #### Terminal
 1. In Terminal: `git clone https://github.com/Provenance-Emu/Provenance.git` + Enter
-2. (Provenance 1.5+) `git submodule update --init`
-2. [Continue…](#build-source)
+2. Navigate to the directory with `cd Provenance`
+3. (Provenance 1.5+) `git submodule update --init`
+4. [Continue…](#build-source)
 
 
 
