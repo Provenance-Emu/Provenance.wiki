@@ -62,18 +62,6 @@ If you don't see your newly imported ROM appear in the library after the import,
 
 See [Multi-Disc Games](https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs#multi-disc-games) in the [Importing ROMs](https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs) section.
 
-Example:
-
-Final Fantasy VII has 3 discs, so you should have 3 CUE files and 3 BIN files. Your M3U file will need to look like:
-
-> Final Fantasy VII (USA).m3u
-```
-Final Fantasy VII (USA) (Disc 1).cue
-Final Fantasy VII (USA) (Disc 2).cue
-Final Fantasy VII (USA) (Disc 3).cue
-```
-Include the playlist file with your ROMs inside a zip and import them all together.
-
 # Swapping Discs
 
 When you start a multi-disc game, Provenance will load the first disc by default. You can swap discs by opening the menu and choosing 'Swap Disc'. You'll see another menu allowing you to choose which number disc to load. If the game is prompting you to insert a specific disc, it should automatically continue after you swap the disc. In other cases, where you might want to start with a disc other than the first, you will need to swap to that disc and then reset the game to restart the emulator with that disc loaded.
