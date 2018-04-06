@@ -219,10 +219,10 @@ Coming…
 
 #### Update with Terminal
 1. Run the following command from within the Provenance source folder.<br>
-  <sub>Replace 'develop' with the branch you are building from: ie. 'master'.</sub><br>
+  <sub>Replace 'master' with the branch you are building from: ie. 'develop'.</sub><br>
 
 ```
-git pull origin develop
+git pull origin master
 ```
 
 2. If you've made changes, git will tell you that you your changes would be overwritten by the merge. The easiest way around this is to reset the repo and pull, and then make your changes again (since the only change you should be making is to the Bundle IDs and appgroups…this shouldn't be an issue).<br>
