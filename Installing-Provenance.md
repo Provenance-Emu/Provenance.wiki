@@ -66,7 +66,7 @@ _Problems building? See the [Troubleshooting Compilation Problems](https://githu
 
 - macOS 10.12+
 - [Xcode][apple-xcode] 8+
-- iOS 10 / tvOS 10 SDKs
+- iOS 10+ / tvOS 10+ SDKs
 - Free [Apple Developer Account](http://developer.apple.com)
 - Connections:
   - iPhone / iPad: Lightning → USB-A / USB-C cable¹
