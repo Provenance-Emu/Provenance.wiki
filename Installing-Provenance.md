@@ -90,7 +90,7 @@ _Problems building? See the [Troubleshooting Compilation Problems](https://githu
 #
 
 ### Download
-🚫 Due to the inclusion of submodules this method is is no longer recommended at this time…
+🚫 Due to the inclusion of submodules this method is is no longer recommended…
 <!---
 The simplest way to get the source is to download the .zip directly to your computer from GitHub. However, you will have to update/re-download manually, and reapply bundle and entitlement changes.
 
