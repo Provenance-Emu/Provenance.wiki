@@ -153,7 +153,7 @@ The simplest way to get the source is to download the .zip directly to your comp
       - **ProvenanceTV**
       - **TopShelf**
 4. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique.
-5. Select your Development Team.
+5. Select your Development Team for your target(s).
 
 ![xcode-snippet-release242x24]
 
