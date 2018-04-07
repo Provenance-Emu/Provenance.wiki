@@ -222,7 +222,7 @@ Coming…
   <sub>Replace 'deveop' with the branch you are building from: ie. 'master'.</sub><br>
 
 ```
-git pull origin master
+git pull origin develop
 ```
 
 2. If you've made changes, git will tell you that you your changes would be overwritten by the merge. The easiest way around this is to reset the repo and pull, and then make your changes again (since the only change you should be making is to the Bundle IDs and appgroups…this shouldn't be an issue).<br>
