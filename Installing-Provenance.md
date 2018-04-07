@@ -65,7 +65,7 @@ _Problems building? See the [Troubleshooting Compilation Problems](https://githu
 #### <a id="building-requirements-footnote"></a>Requirements:
 
 - macOS 10.12+
-- [Xcode][apple-xcode] 8+
+- [Xcode][apple-xcode] 9+
 - iOS 10+ / tvOS 10+ SDKs
 - Free [Apple Developer Account](http://developer.apple.com)
 - Connections:
