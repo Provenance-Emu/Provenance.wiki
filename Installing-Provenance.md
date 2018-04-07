@@ -11,7 +11,7 @@
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
 
-[apple-developer-account]: https://developer.apple.com
+[apple-developer-account]: https://developer.apple.com/programs/
 [cydia-impactor-tutorial]: https://goo.gl/XYmnuP
 [apple-xcode]: https://itunes.apple.com/us/app/xcode/id497799835
 [apple-ports]: https://support.apple.com/en-us/HT201736
