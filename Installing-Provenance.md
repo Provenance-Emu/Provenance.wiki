@@ -219,7 +219,7 @@ Coming…
 
 #### Update with Terminal
 1. Run the following command from within the Provenance source folder.<br>
-  <sub>Replace 'master' with the branch you are building from: ie. 'develop'.</sub><br>
+  <sub>Replace 'deveop' with the branch you are building from: ie. 'master'.</sub><br>
 
 ```
 git pull origin master
@@ -231,7 +231,7 @@ git pull origin master
 ```
 git stash
 git reset --hard HEAD
-git pull origin master
+git pull origin develop
 git stash pop
 ```
 
