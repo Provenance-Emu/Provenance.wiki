@@ -23,7 +23,7 @@
 <!------------------------------>
 
 
-There are multiple ways supported for importing ROMs into Provenance, including _single-drop_ [mass-uploading](#mass-uploading):
+There are multiple ways to import ROMs into Provenance, including _single-drop_ [mass-uploading](#mass-uploading):
 - ⬆️&nbsp; **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[¹](#contents-footnote) · for iOS & tvOS
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
