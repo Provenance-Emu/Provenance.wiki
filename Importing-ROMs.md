@@ -28,7 +28,9 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ [mass-
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
 - ⬇️&nbsp; **[Downloading](#downloading)** (from Mobile Browsers) · for iOS _only_
-- ➡️&nbsp; **[Copying](#copying)** (from Other Mobile Apps) · for iOS _only_
+- ➡️&nbsp; **[Copying](#copying)** · for iOS _only_
+  - [Mobile Apps](#copying)
+  - [AirDrop](#airdrop) · _requires_ macOS
 - ⤵️&nbsp; **[Injecting](#injecting)** (with Desktop Apps) · for iOS and ATV4 _only_
   - ~[iTunes](#itunes)~
   - [Other Tools](#other-tools)
@@ -104,11 +106,18 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ [mass-
 <br>Copying
 -------
 
+### Mobile Apps
 1. Open app where ROMs are stored or accessible…
     - _Apple Files ([iCloud Drive][icloud-drive], [Dropbox][dropbox], [Google Drive][google-drive], [Nextcloud][nextcloud], [FileBrowser][filebrowser], etc…)_
 2. Navigate to your ROMs directory and tap the ROM you wish to copy to Provenance _or_ it's button that gets you to a `Share` or `Export` option, depending on the app.
 3. Locate and tap `Copy to Provenance` option. Done.
 
+### AirDrop
+1. Open AirDrop window via macOS Finder.
+2. Drag & Drop files onto yourself/your device.
+3. Locate and tap `Copy to Provenance` option. Done.
+
+<sub>👤&nbsp; If you don't see yourself in AirDrop, try setting to `Contacts Only` or `Everyone` on both devices.</sub><br>
 
 <br>Injecting
 ---------
