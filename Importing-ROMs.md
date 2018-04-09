@@ -30,7 +30,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ [mass-
 - ⬇️&nbsp; **[Downloading](#downloading)** (from Mobile Browsers) · for iOS _only_
 - ➡️&nbsp; **[Copying](#copying)** · for iOS _only_
   - [Mobile Apps](#copying)
-  - [AirDrop](#airdrop) · _requires_ macOS
+  - [AirDrop](#airdrop) · macOS → iOS or iOS → iOS
 - ⤵️&nbsp; **[Injecting](#injecting)** (with Desktop Apps) · for iOS and ATV4 _only_
   - ~[iTunes](#itunes)~
   - [Other Tools](#other-tools)
