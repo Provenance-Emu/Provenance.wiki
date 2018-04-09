@@ -130,7 +130,10 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ [mass-
 
 1. Connect device to computer and open [DiskAid][diskaid], [iExplorer][iexplorer], [iPhone Explorer][iphone-explorer], or similar app…[¹](#other-tools-footnote)
 2. Locate Provenance App.
-3. Navigate to `Documents/roms` (if the `roms` folder doesn't exist inside `Documents`, create it).
+3. Navigate to… 
+    - `Documents/roms` <sub>v1.4, previous</sub>
+    - `Documents/Imports` <sub>1.5+</sub><br>
+<sub>(if the folder doesn't exist inside `Documents`, create it)</sub><br>
 4. Drag your ROMs into the `roms` folder. Done.
 
 <sub>¹ [Exporting][exporting-files] files (ROMs, saves, cover art) is usually supported in these apps…</sub>
