@@ -1,0 +1,97 @@
+<!--- Reference Links --------->
+
+[installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
+[importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
+[exporting-files]: https://github.com/jasarien/Provenance/wiki/Exporting-Files
+[customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
+[issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
+[releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
+
+[discord-general]: https://discord.gg/4TK7PU5
+[discord-help]: https://discord.gg/NhzgrXh
+[twitter]: https://twitter.com/provenanceapp
+
+<!------------------------------>
+
+To avoid any issues with Importing ROMs, check to make sure your files are formatted correctly.
+- ✅&nbsp; **[Supported Formats](#supported-formats)** (by system)
+- 
+- ⏩&nbsp; **[Batching](#batching)** (batch renaming and archiving)
+  - [Mac](#mac)
+  - [Windows](#windows)
+
+#### <a id="requirements-footnote"></a>Requirements:
+ - _All_ [multi-file ROMs](#multi-file-roms) ***must*** to be archived as single `.zip` or `.7z` archives.[²](#requirements-footnote) &nbsp;([Instructions](#multi-file-roms))
+ - _All_ [multi-disc games](#multi-disc-games) ***must*** include a `.m3u` file in their archive. &nbsp;([Instructions](#multi-disc-games))
+
+<sub>² Though not required, it's recommended to upload _all_ ROMs as archives.</sub><br>
+
+----
+
+<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Formatting ROMs, and read [Issues Usage][issues-usage] _before_ posting a new one.</sup><br>
+
+<br>Batching
+-------------
+
+If you don't have, get The Unarchiver, and Keka (mac apps). 
+
+1. Set your default .zip and .7z unarchiver to The Unarchiver. (get info (cmd-i) on a single archive file of each type and change all to The Unarchiver)
+2. Select all your genesis roms files at once and open (cmd-o)
+3. Let  The Unarchvier queue those up and churn through those, when it;s all done , the finder should still have all the archives selected -> delete them all (cmd-del)
+4. Select all (cmd-a) ROMs and Rename with Finder to change all bin to .md or .gen (or use NameChanger, because it's awesome, but Finder is good enough for this)
+5. Open Keka and config for .7z, slowest, solid archive, delete after archiving, and archive single files) 
+6. Select all (cmd-a) the genesis rom files and drop all of them onto Keka. 
+
+
+### Multi-file ROMs
+
+ROMs consisting of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…) ***must*** be contained together in a _single_ `.zip` or `.7z` archive as a ROMset _before_ importing and _both files are required_.[¹](#multi-file-roms-footnote1) 
+
+**Contents of [game].7z (ROMset)**:
+``` 
+    [game].bin
+    [game].cue
+```
+
+<a id="multi-file-roms-footnote1"></a><a id="multi-file-roms-footnote2"></a>`.cue` files are plain text and will generally look something like this (unless it specifies additional audio track details). The name of the `.bin` specified file ***must*** match verbatim the name of the actual `.bin` file.[²](#multi-file-roms-footnote2)
+
+**Contents of [game].cue**:
+``` 
+FILE "[game].bin" BINARY
+  TRACK 01 MODE2/2352
+    INDEX 01 00:00:00
+```
+
+<sub>¹ If you need to restore a missing/damaged `.cue` file, you may want to check out the archives at [redump.org][redump].</sub><br>
+<sup>² If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, _at your own risk._</sup><br>
+<sup><sup>&nbsp;&nbsp; …archive filenames, however, are irrelevant as they are discarded after unarchiving.</sup></sup><br>
+
+
+### Multi-disc Games
+
+All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` ROMset ([multi-file](#multi-file-roms)) archive.
+
+**Contents of Final Fantasy VII (USA).7z**:
+``` 
+    Final Fantasy VII (USA) (Disc 1).bin
+    Final Fantasy VII (USA) (Disc 1).cue
+    Final Fantasy VII (USA) (Disc 2).bin
+    Final Fantasy VII (USA) (Disc 2).cue
+    Final Fantasy VII (USA) (Disc 3).bin
+    Final Fantasy VII (USA) (Disc 3).cue
+    Final Fantasy VII (USA).m3u
+```
+
+<a id="multi-disc-games-footnote">`.m3u` files can be created as plain text and ***must*** _contain_ and _match exactly_ the names of _all_ and _only_ the `.cue` files for the game.[³](#multi-disc-games-footnote)
+
+**Contents of Final Fantasy VII (USA).m3u**:
+``` 
+    Final Fantasy VII (USA) (Disc 1).cue
+    Final Fantasy VII (USA) (Disc 2).cue
+    Final Fantasy VII (USA) (Disc 3).cue
+```
+
+<sub>³ `.m3u` filenames are independent of the `.bin/cue` files, but a truncated name is recommended: ~`—(Disc #)`~ </sub><br>
+<br><br>
+
+----
