@@ -56,6 +56,7 @@ Supported Formats
 |              | Game Boy Advance                                   | .gba .                              |
 | **WIP**  |  Unfinished, Incomplete List — to be cont'd… | …  |
 
+#
 
 ### Multi-file ROMs
 
@@ -80,6 +81,7 @@ FILE "[game].bin" BINARY
 <sup>² If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, _at your own risk._</sup><br>
 <sup><sup>&nbsp;&nbsp; …archive filenames, however, are irrelevant as they are discarded after unarchiving.</sup></sup><br>
 
+#
 
 ### Multi-disc Games
 
