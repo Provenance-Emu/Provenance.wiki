@@ -4,6 +4,9 @@
 [installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
 [importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
 [exporting-files]: https://github.com/jasarien/Provenance/wiki/Exporting-Files
+[formatting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs
+[multi-file-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs#multi-disc-games
+[multi-disc-games]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs#multi-disc-games
 [customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
 [issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
@@ -38,8 +41,8 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ [mass-
 <sub>¹ [Mass Uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_.</sub><br>
 
 #### <a id="requirements-footnote"></a>Requirements:
- - _All_ [multi-file ROMs](#multi-file-roms) ***must*** to be uploaded as single `.zip` or `.7z` archives.[²](#requirements-footnote) &nbsp;([Instructions](#multi-file-roms))
- - _All_ [multi-disc games](#multi-disc-games) ***must*** include a `.m3u` file in their archive. &nbsp;([Instructions](#multi-disc-games))
+ - _All_ [multi-file ROMs][multi-file-roms] ***must*** to be uploaded as single `.zip` or `.7z` archives.[²](#requirements-footnote) &nbsp;([Instructions][multi-file-roms])
+ - _All_ [multi-disc games][multi-disc-games] ***must*** include a `.m3u` file in their archive. &nbsp;([Instructions][multi-disc-games])
 
 <sub>² Though not required, it's recommended to upload _all_ ROMs as archives.</sub><br>
 
@@ -140,60 +143,6 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ [mass-
 
 &nbsp;
 ----
-
-### Multi-file ROMs
-
-ROMs consisting of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…) ***must*** be contained together in a _single_ `.zip` or `.7z` archive as a ROMset _before_ importing and _both files are required_.[¹](#multi-file-roms-footnote1) 
-
-**Contents of [game].7z (ROMset)**:
-``` 
-    [game].bin
-    [game].cue
-```
-
-<a id="multi-file-roms-footnote1"></a><a id="multi-file-roms-footnote2"></a>`.cue` files are plain text and will generally look something like this (unless it specifies additional audio track details). The name of the `.bin` specified file ***must*** match verbatim the name of the actual `.bin` file.[²](#multi-file-roms-footnote2)
-
-**Contents of [game].cue**:
-``` 
-FILE "[game].bin" BINARY
-  TRACK 01 MODE2/2352
-    INDEX 01 00:00:00
-```
-
-<sub>¹ If you need to restore a missing/damaged `.cue` file, you may want to check out the archives at [redump.org][redump].</sub><br>
-<sup>² If you change the `.bin/cue` filenames you ***must*** change the contents of the `.cue` file, _at your own risk._</sup><br>
-<sup><sup>&nbsp;&nbsp; …archive filenames, however, are irrelevant as they are discarded after unarchiving.</sup></sup><br>
-
-
-### Multi-disc Games
-
-All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` ROMset ([multi-file](#multi-file-roms)) archive.
-
-**Contents of Final Fantasy VII (USA).7z**:
-``` 
-    Final Fantasy VII (USA) (Disc 1).bin
-    Final Fantasy VII (USA) (Disc 1).cue
-    Final Fantasy VII (USA) (Disc 2).bin
-    Final Fantasy VII (USA) (Disc 2).cue
-    Final Fantasy VII (USA) (Disc 3).bin
-    Final Fantasy VII (USA) (Disc 3).cue
-    Final Fantasy VII (USA).m3u
-```
-
-<a id="multi-disc-games-footnote">`.m3u` files can be created as plain text and ***must*** _contain_ and _match exactly_ the names of _all_ and _only_ the `.cue` files for the game.[³](#multi-disc-games-footnote)
-
-**Contents of Final Fantasy VII (USA).m3u**:
-``` 
-    Final Fantasy VII (USA) (Disc 1).cue
-    Final Fantasy VII (USA) (Disc 2).cue
-    Final Fantasy VII (USA) (Disc 3).cue
-```
-
-<sub>³ `.m3u` filenames are independent of the `.bin/cue` files, but a truncated name is recommended: ~`—(Disc #)`~ </sub><br>
-<br><br>
-
-----
-
 
 #### <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
 - Sometimes _loose_ `.bin` for CD-based game files are picked up as Sega Genesis/MegaDrive ROMs. Please refer to [Multi-file ROMs](#multi-file-roms) and [Multi-disc Games](#multi-disc-game).
