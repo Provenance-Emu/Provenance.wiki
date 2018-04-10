@@ -38,15 +38,23 @@ Supported Formats
 
 ### ROMs
 
-| Manufacturer | System                                           |  Supported Format(s) / Extensions   |
-|--------------|--------------------------------------------------|-------------------------------------|
-| Atari        | 2600                                             | .a26 <sub><sup>*(.bin)*</sup></sub> |
-|              | 5200                                             | .a52 <sub><sup>*(.bin)*</sup></sub> |
-|              | 7800                                             | .a78 <sub><sup>*(.bin)*</sup></sub> |
-|              | Lynx                                             | .lnx                                |
-| Nintendo     | Nintendo Entertainment System / Famicom (NES/FC) | .nes                                |
-|              | Game Boy / Game Boy Color                        | .gb, .gbc                           |
-| Unfinished list… | **WIP** to be cont'd… |   |
+| Manufacturer | System                                             |  Supported Format(s) / Extensions   |
+|--------------|----------------------------------------------------|-------------------------------------|
+| Atari        | 2600                                               | .a26 <sub><sup>*(.bin)*</sup></sub> |
+|              | 5200                                               | .a52 <sub><sup>*(.bin)*</sup></sub> |
+|              | 7800                                               | .a78 <sub><sup>*(.bin)*</sup></sub> |
+|              | Lynx                                               | .lnx                                |
+| Bandai       | WonderSwan                                         | .ws                                 |
+|              | WonderSwan Color                                   | .wsc                                |
+| NGK          | Neo Geo Pocket                                     | .ngp                                |
+|              | Neo Geo Pocket Color                               | .ngc, .ngpc, .npc                   |
+| Nintendo     | Nintendo Entertainment System / Famicom            | .nes                                |
+|              | Game Boy                                           | .gb                                 |
+|              | Game Boy Color                                     | .gbc                                |
+|              | Super Nintendo Entertaiment System / Super Famicom | .smc, .sfc                          |
+|              | Nintendo 64 (N64)                                  | .n64, .z64                          |
+|              | Game Boy Advance                                   | .gba .                              |
+| **WIP**  |  Unfinished, Incomplete List — to be cont'd… | …  |
 
 
 ### Multi-file ROMs
