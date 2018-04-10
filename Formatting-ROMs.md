@@ -52,15 +52,16 @@ Supported Formats
 |              | Game Boy                                           | .gb                                 |
 |              | Game Boy Color                                     | .gbc                                |
 |              | Super Nintendo Entertaiment System / Super Famicom | .smc, .sfc                          |
+|              | Virtual Boy                                        | …                                   |
 |              | Nintendo 64 (N64)                                  | .n64, .z64                          |
 |              | Game Boy Advance                                   | .gba                                |
-|              | Pokemon mini | … |
-| Sega         | Master System | … | 
-|              | SG-1000 | … |
-|              | Genesis / Mega Drive | .md, .gen <sub><sup>*(.bin)*</sup></sub> |
+|              | Pokemon mini                                       | …                                   |
+| Sega         | Master System                                      | …                                   | 
+|              | SG-1000                                            | …                                   |
+|              | Genesis / Mega Drive                               | .md, .gen <sub><sup>*(.bin)*</sup></sub> |
 |              | Game Gear | … |
-|              | CD | .bin/.cue |
 |              | 32X | … |
+|              | Sega CD | .bin/.cue |
 | Sony         | Playstation | .bin/.cue |
 | **WIP**  |  Unfinished, Incomplete List — to be cont'd… | …  |
 
