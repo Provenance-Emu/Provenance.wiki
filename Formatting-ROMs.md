@@ -15,8 +15,8 @@
 
 To avoid any issues with Importing ROMs, check to make sure your files are formatted correctly.
 - ✅&nbsp; **[Supported Formats](#supported-formats)** (by system)
-- 📑&nbsp; [Multi-file ROMs Requirements](#multi-file-roms)**
-- 💽&nbsp; [Multi-disc Games Requirements](#multi-disc-games)**
+- 📑&nbsp; **[Multi-file ROMs Requirements](#multi-file-roms)**
+- 💽&nbsp; **[Multi-disc Games Requirements](#multi-disc-games)**
 - ⏩&nbsp; **[Batching](#batching)** (batch renaming and archiving)
   - [Mac](#mac)
   - [Windows](#windows)
@@ -31,18 +31,12 @@ To avoid any issues with Importing ROMs, check to make sure your files are forma
 
 <sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Formatting ROMs, and read [Issues Usage][issues-usage] _before_ posting a new one.</sup><br>
 
-<br>Batching
+
+Supported Formats
 -------------
+*Coming soon…*
 
-If you don't have, get The Unarchiver, and Keka (mac apps). 
-
-1. Set your default .zip and .7z unarchiver to The Unarchiver. (get info (cmd-i) on a single archive file of each type and change all to The Unarchiver)
-2. Select all your genesis roms files at once and open (cmd-o)
-3. Let  The Unarchvier queue those up and churn through those, when it;s all done , the finder should still have all the archives selected -> delete them all (cmd-del)
-4. Select all (cmd-a) ROMs and Rename with Finder to change all bin to .md or .gen (or use NameChanger, because it's awesome, but Finder is good enough for this)
-5. Open Keka and config for .7z, slowest, solid archive, delete after archiving, and archive single files) 
-6. Select all (cmd-a) the genesis rom files and drop all of them onto Keka. 
-
+---
 
 ### Multi-file ROMs
 
@@ -96,3 +90,19 @@ All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z`
 <br><br>
 
 ----
+
+Batching
+-------------
+
+### Mac
+
+If you don't have, get The Unarchiver, and Keka (mac apps). 
+
+1. Set your default .zip and .7z unarchiver to The Unarchiver. (get info (cmd-i) on a single archive file of each type and change all to The Unarchiver)
+2. Select all your genesis roms files at once and open (cmd-o)
+3. Let  The Unarchvier queue those up and churn through those, when it;s all done , the finder should still have all the archives selected -> delete them all (cmd-del)
+4. Select all (cmd-a) ROMs and Rename with Finder to change all bin to .md or .gen (or use NameChanger, because it's awesome, but Finder is good enough for this)
+5. Open Keka and config for .7z, slowest, solid archive, delete after archiving, and archive single files) 
+6. Select all (cmd-a) the genesis rom files and drop all of them onto Keka. 
+
+#
