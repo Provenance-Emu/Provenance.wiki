@@ -14,9 +14,10 @@
 <!------------------------------>
 
 To avoid any issues with Importing ROMs, check to make sure your files are formatted correctly.
-- ✅&nbsp; **[Supported Formats](#supported-formats)** · *by system*
-- 📑&nbsp; **[Multi-file ROMs](#multi-file-roms)** · *requirements*
-- 💽&nbsp; **[Multi-disc Games](#multi-disc-games)** · *requirements*
+- ✅&nbsp; **[Supported Formats](#supported-formats)**
+  - 1️⃣&nbsp; **[ROMs](#roms)** · *by system*
+  - 2️⃣&nbsp; **[Multi-file ROMs](#multi-file-roms)**
+  - 3️⃣&nbsp; **[Multi-disc Games](#multi-disc-games)**
 - ⏩&nbsp; **[Batching](#batching)** · *batch renaming and archiving*
   - [Mac](#mac)
   - [Windows](#windows)
@@ -34,9 +35,19 @@ To avoid any issues with Importing ROMs, check to make sure your files are forma
 
 Supported Formats
 -------------
-*Coming soon…*
 
----
+### ROMs
+
+| Manufacturer | System                                           |  Supported Format(s) / Extensions   |
+|--------------|--------------------------------------------------|-------------------------------------|
+| Atari        | 2600                                             | .a26 <sub><sup>*(.bin)*</sup></sub> |
+|              | 5200                                             | .a52 <sub><sup>*(.bin)*</sup></sub> |
+|              | 7800                                             | .a78 <sub><sup>*(.bin)*</sup></sub> |
+|              | Lynx                                             | .lnx                                |
+| Nintendo     | Nintendo Entertainment System / Famicom (NES/FC) | .nes                                |
+|              | Game Boy / Game Boy Color                        | .gb, .gbc                           |
+| Unfinished list… | **WIP** to be cont'd… |   |
+
 
 ### Multi-file ROMs
 
