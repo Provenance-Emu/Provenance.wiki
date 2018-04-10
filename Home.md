@@ -1,6 +1,7 @@
 <!--- Reference Links --------->
 
 [installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
+[formatting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs
 [importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
 [exporting-files]: https://github.com/jasarien/Provenance/wiki/Exporting-Files
 [customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
@@ -24,6 +25,9 @@ Before posting new issues, we ask you to please read up on [Issues Usage][issues
 
 
 <br> [Installing][installing]
+-----------------------------
+
+[Formatting ROMs][formatting-roms]
 -----------------------------
 
 [Importing ROMs][importing-roms]
