@@ -15,8 +15,8 @@
 
 To avoid any issues with Importing ROMs, check to make sure your files are formatted correctly.
 - ✅&nbsp; **[Supported Formats](#supported-formats)** (by system)
-- 📑&nbsp; **[Multi-file ROMs Requirements](#multi-file-roms)**
-- 💽&nbsp; **[Multi-disc Games Requirements](#multi-disc-games)**
+- 📑&nbsp; **[Multi-file ROMs](#multi-file-roms)** Requirements
+- 💽&nbsp; **[Multi-disc Games](#multi-disc-games)** Requirements
 - ⏩&nbsp; **[Batching](#batching)** (batch renaming and archiving)
   - [Mac](#mac)
   - [Windows](#windows)
