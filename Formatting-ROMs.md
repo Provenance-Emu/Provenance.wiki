@@ -17,6 +17,7 @@
 To avoid any issues with Importing ROMs, check to make sure your files are formatted correctly.
 - ✅&nbsp; **[Supported Formats](#supported-formats)**
   - [ROMs](#roms) · *by system*
+  - [ROM Archives](#rom-archives)
   - [Multi-file ROMs](#multi-file-roms)
   - [Multi-disc Games](#multi-disc-games)
 - ⏩&nbsp; **[Batching](#batching)** · *batch renaming and archiving*
@@ -68,6 +69,14 @@ Supported Formats
 |              | 32X | .32X, .32x |
 |              | Sega CD / Mega CD | .bin/.cue |
 | Sony         | Playstation | .bin/.cue |
+
+### ROM Archives
+
+| Supported Formats |
+|-------------------|
+| .zip, .7z         |
+
+<sup>⚠️&nbsp; Only archive loose files. DO NOT contain a folder within an archive (this is a [known issue](#known-issues-alt) and will result in crash).</sup><br>
 
 #
 
@@ -121,7 +130,7 @@ All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z`
 ```
 
 <sub>³ `.m3u` filenames are independent of the `.bin/cue` files, but a truncated name is recommended: ~`—(Disc #)`~ </sub><br>
-<br><br>
+<br>
 
 ----
 
@@ -142,3 +151,9 @@ If you don't have, get The Unarchiver, and Keka (mac apps).
 
 ### Windows
 *(coming soon…)*
+
+&nbsp;
+----
+
+#### <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
+- Folders within an archive will result in crash. Archive loose files *only.*
