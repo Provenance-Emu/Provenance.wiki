@@ -70,7 +70,7 @@ Supported Formats
 |              | Sega CD / Mega CD | [.bin/.cue](#multi-file-roms) <sub><sup>*multi-file ROM*</sup></sub>   |
 | Sony         | Playstation       | [.bin/.cue](#multi-file-roms) <sub><sup>*multi-file ROM*</sup></sub>   |
 
-- If your files are using an unsupported extension (.ext), try renaming it to the supported ones above.
+- Unsupported extension (.ext)? Try renaming it to a supported one, listed above.
   <br><sub> …to batch process an entire library (ie. change `.bin` → `.md` and re-archive all), see [Batching](#batching).</sub><br>
 - DO NOT rename [multi-file ROMs](#multi-file-roms) unless you alter `.cue` file contents as well.
 ([Instructions](#multi-file-roms))
@@ -143,14 +143,25 @@ Batching
 -------------
 
 ### Mac
-If you don't have, get The Unarchiver, and Keka (mac apps). 
 
-1. Set your default .zip and .7z unarchiver to The Unarchiver. (get info (cmd-i) on a single archive file of each type and change all to The Unarchiver)
-2. Select all your genesis roms files at once and open (cmd-o)
-3. Let  The Unarchvier queue those up and churn through those, when it;s all done , the finder should still have all the archives selected -> delete them all (cmd-del)
-4. Select all (cmd-a) ROMs and Rename with Finder to change all bin to .md or .gen (or use NameChanger, because it's awesome, but Finder is good enough for this)
-5. Open Keka and config for .7z, slowest, solid archive, delete after archiving, and archive single files) 
-6. Select all (cmd-a) the genesis rom files and drop all of them onto Keka. 
+#### <a id="mac-batching-requirements"></a>Requirements:
+ - The Unarchiver
+ - Keka
+
+
+1. Set your default .zip and .7z unarchiver to The Unarchiver
+  - Select a single archive per filetype and File→Get Info (⌘I)
+  - Change `Open with:` to The Unarchiver and hit `Change All…`.
+2. In Finder, Select all (⌘A) ROM archives and File→Open (⌘O) to unarchive all.
+3. When complete, the Finder should still have all the archives selected. Delete them all (⌘␡).
+4. In Finder, Select all (⌘A) ROMs and Right-Click to `Rename items…`
+  - Example: Replace Text: Find: `.bin` Replace with… `.md` 
+5. Open Keka and select `.7z` and the following settings: 
+   - [x] slowest (highest level of compression)
+   - [x] solid archive
+   - [x] delete after archiving
+   - [x] archive single files).
+6. In Finder, Select all (⌘A) ROMs and drop them all onto Keka. Done.
 
 #
 
