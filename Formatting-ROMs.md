@@ -145,23 +145,24 @@ Batching
 ### Mac
 
 #### <a id="mac-batching-requirements"></a>Requirements:
- - The Unarchiver
- - Keka
+- The Unarchiver
+- Keka
 
+#
 
-1. Set your default .zip and .7z unarchiver to The Unarchiver
-  - Select a single archive per filetype and File→Get Info (⌘I)
-  - Change `Open with:` to The Unarchiver and hit `Change All…`.
-2. In Finder, Select all (⌘A) ROM archives and File→Open (⌘O) to unarchive all.
-3. When complete, the Finder should still have all the archives selected. Delete them all (⌘␡).
-4. In Finder, Select all (⌘A) ROMs and Right-Click to `Rename items…`
-  - Example: Replace Text: Find: `.bin` Replace with… `.md` 
+1. Set your default app for `.zip` and `.7z` to The Unarchiver:
+   1. Select a single archive per filetype and File→Get Info (`⌘I`)
+   2. Change `Open with:` to The Unarchiver and hit `Change All…`.
+2. In Finder, Select all (`⌘A`) ROM archives and File→Open (`⌘O`) to unarchive all.
+3. When complete, the Finder should still have all the archives selected. Delete them all (`⌘␡`).
+4. In Finder, Select all (`⌘A`) ROMs and Right-Click to `Rename items…`
+    - Example: `Replace Text:` Find: `.bin` Replace with… `.md` 
 5. Open Keka and select `.7z` and the following settings: 
    - [x] slowest (highest level of compression)
    - [x] solid archive
    - [x] delete after archiving
    - [x] archive single files).
-6. In Finder, Select all (⌘A) ROMs and drop them all onto Keka. Done.
+6. In Finder, Select all (`⌘A`) ROMs and drop them all onto Keka. Done.
 
 #
 
