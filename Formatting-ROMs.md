@@ -196,7 +196,13 @@ Batching
 #
 
 ### Windows
-*(coming soon…)*
+
+**If Renaming files…** 
+1. Open the Command Prompt with `⊞R` and type `cmd`
+2. Enter `cd ` and the [file-path] to a set of ROMs.<br>
+  <sub>[file-path] can be obtained by right-clicking the folder and selecting "Properties" and applied via copy/paste in the commandline.</sub><br>
+3. *Example:* `rename *.bin *.md`
+
 
 &nbsp;
 ----
