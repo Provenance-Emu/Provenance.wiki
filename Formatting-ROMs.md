@@ -12,14 +12,18 @@
 [twitter]: https://twitter.com/provenanceapp
 [redump]: http://redump.org
 
+[unarchiver]: https://theunarchiver.com
+[archiver]: http://www.kekaosx.com
+
 <!------------------------------>
 
-To avoid any issues with Importing ROMs, check to make sure your files are formatted correctly.
+To avoid any issues with [Importing ROMs][importing-roms], check to make sure your files are formatted correctly.
 - ✅&nbsp; **[Supported Formats](#supported-formats)**
   - [ROMs](#roms) · *by system*
   - [ROM Archives](#rom-archives)
   - [Multi-file ROMs](#multi-file-roms)
   - [Multi-disc Games](#multi-disc-games)
+- 📦&nbsp; **[Archiving](#batching)**
 - ⏩&nbsp; **[Batching](#batching)** · *batch renaming and (re)archiving*
   - [Mac](#mac)
   - [Windows](#windows)
@@ -80,7 +84,7 @@ Supported Formats
 |-------------------|
 | .zip, .7z         |
 
-<sup>⚠️&nbsp; Loose files *only*. DO NOT contain a folder within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
+<sup>⚠️&nbsp; Loose files *only*. DO NOT contain folder(s) within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
 
 #
 
@@ -138,30 +142,44 @@ All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z`
 
 ----
 
-Batching
+Archiving
 -------------
 
 ### Mac
 
 #### <a id="mac-batching-requirements"></a>Requirements:
-- The Unarchiver
-- Keka
+- [The Unarchiver][unarchiver]
+- [Keka][archiver]
 
 #
 
-1. Set your default app for `.zip` and `.7z` to The Unarchiver:
+#### Setup
+1. Set your default app unarchiving (`.zip`, `.7z`, `.rar`, etc…) to The Unarchiver:
    1. Select a single archive per filetype and File→Get Info (`⌘I`)
    2. Change `Open with:` to The Unarchiver and hit `Change All…`.
+2. Open Keka and select `.7z` and the following settings: 
+   - [x] Slow (highest level of compression)
+   - [x] Solid archive  
+   - [x] Exclude Mac resource forks
+   - [x] Delete file(s) after compression
+#### Archive
+1. Drag & Drop ROM file (or files if multi-file ROM, such as `.bin/.cue`) onto Keka. Done.
+
+<sup>⚠️&nbsp; Loose files *only*. DO NOT contain folder(s) within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
+
+Batching
+-------------
+
+### Mac
+
+1. Setup and Requirements from [Archiving](#archiving)
 2. In Finder, Select all (`⌘A`) ROM archives and File→Open (`⌘O`) to unarchive all.
 3. When complete, the Finder should still have all the archives selected. Delete them all (`⌘␡`).
 4. In Finder, Select all (`⌘A`) ROMs and Right-Click to `Rename items…`
     - Example: `Replace Text:` Find: `.bin` Replace with… `.md` 
-5. Open Keka and select `.7z` and the following settings: 
-   - [x] slowest (highest level of compression)
-   - [x] solid archive
-   - [x] delete after archiving
-   - [x] archive single files).
-6. In Finder, Select all (`⌘A`) ROMs and drop them all onto Keka. Done.
+5. In Keka, enable: 
+    - [x] archive single files
+5. In Finder, Select all (`⌘A`) ROMs and drop them all onto Keka. Done.
 
 #
 
