@@ -46,22 +46,25 @@ Supported Formats
 |              | Lynx                                               | .lnx                                |
 | Bandai       | WonderSwan                                         | .ws                                 |
 |              | WonderSwan Color                                   | .wsc                                |
+| NEC          | PC Engine / TurboGrafx-16                          | .pce                                |
+|              | PC Engine CD / TurboGrafx-CD | .bin/.cue |
+|              | PC-FX | .bin/.cue |
 | NGK          | Neo Geo Pocket                                     | .ngp                                |
 |              | Neo Geo Pocket Color                               | .ngc, .ngpc, .npc                   |
 | Nintendo     | Nintendo Entertainment System / Famicom            | .nes                                |
 |              | Game Boy                                           | .gb                                 |
-|              | Game Boy Color                                     | .gbc                                |
-|              | Super Nintendo Entertaiment System / Super Famicom | .smc, .sfc                          |
-|              | Virtual Boy                                        | …                                   |
+|              | Game Boy Color                                     | .gbc, .sgb                          |
+|              | Super Nintendo Entertaiment System / Super Famicom | .smc, .sfc, .snes, .fig             |
+|              | Virtual Boy                                        | .vb                                 |
 |              | Nintendo 64 (N64)                                  | .n64, .z64                          |
 |              | Game Boy Advance                                   | .gba                                |
 |              | Pokemon mini                                       | …                                   |
-| Sega         | Master System                                      | …                                   | 
+| Sega         | Master System                                      | .sms                                | 
 |              | SG-1000                                            | …                                   |
-|              | Genesis / Mega Drive                               | .md, .gen <sub><sup>*(.bin)*</sup></sub> |
-|              | Game Gear | … |
+|              | Genesis / Mega Drive                               | .md, .smd, .gen <sub><sup>*(.bin)*</sup></sub>|
+|              | Game Gear | .gg |
 |              | 32X | … |
-|              | Sega CD | .bin/.cue |
+|              | Sega CD / Mega CD | .bin/.cue |
 | Sony         | Playstation | .bin/.cue |
 | **WIP**  |  Unfinished, Incomplete List — to be cont'd… | …  |
 
