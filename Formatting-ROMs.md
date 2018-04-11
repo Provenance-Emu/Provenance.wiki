@@ -178,14 +178,17 @@ Batching
 
 ### Mac
 
-1. Setup and Requirements from [Archiving](#archiving)
-If Unarchviing first…
-1. (If unarchiving first) In Finder, Select all (`⌘A`) ROM archives and File→Open (`⌘O`) to unarchive all.
+1. Setup and Requirements from [Archiving](#archiving).
+
+**If Unarchiving, first…**
+1. In Finder, Select all (`⌘A`) ROM archives and File→Open (`⌘O`) to unarchive all.
 2. When complete, the Finder should still have all the archives selected. Delete them all (`⌘␡`).
-If renaming files… 
+
+**If Renaming files…** 
 1. In Finder, Select all (`⌘A`) ROMs and Right-Click to `Rename items…`
-    - Example: `Replace Text:` Find: `.bin` Replace with… `.md` 
-If Rearchiving…
+    - Example: `Replace Text:` Find: `.bin` Replace with… `.md`
+
+**If Re-archiving…**
 1. In Keka, enable: 
     - [x] Archive as single files
 2. In Finder, Select all (`⌘A`) ROMs and drop them all onto Keka. Done.
