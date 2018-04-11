@@ -167,19 +167,28 @@ Archiving
 
 <sup>⚠️&nbsp; Loose files *only*. DO NOT contain folder(s) within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
 
+### Windows
+*(coming soon…)*
+
+----
+
 Batching
 -------------
+⚠️ This only applies to single file ROMs. DO NOT batch process multi-file ROMs.
 
 ### Mac
 
 1. Setup and Requirements from [Archiving](#archiving)
-2. In Finder, Select all (`⌘A`) ROM archives and File→Open (`⌘O`) to unarchive all.
-3. When complete, the Finder should still have all the archives selected. Delete them all (`⌘␡`).
-4. In Finder, Select all (`⌘A`) ROMs and Right-Click to `Rename items…`
+If Unarchviing first…
+1. (If unarchiving first) In Finder, Select all (`⌘A`) ROM archives and File→Open (`⌘O`) to unarchive all.
+2. When complete, the Finder should still have all the archives selected. Delete them all (`⌘␡`).
+If renaming files… 
+1. In Finder, Select all (`⌘A`) ROMs and Right-Click to `Rename items…`
     - Example: `Replace Text:` Find: `.bin` Replace with… `.md` 
-5. In Keka, enable: 
-    - [x] archive single files
-5. In Finder, Select all (`⌘A`) ROMs and drop them all onto Keka. Done.
+If Rearchiving…
+1. In Keka, enable: 
+    - [x] Archive as single files
+2. In Finder, Select all (`⌘A`) ROMs and drop them all onto Keka. Done.
 
 #
 
