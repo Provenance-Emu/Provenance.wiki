@@ -10,6 +10,7 @@
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
 [twitter]: https://twitter.com/provenanceapp
+[redump]: http://redump.org
 
 <!------------------------------>
 
@@ -128,7 +129,6 @@ Batching
 -------------
 
 ### Mac
-
 If you don't have, get The Unarchiver, and Keka (mac apps). 
 
 1. Set your default .zip and .7z unarchiver to The Unarchiver. (get info (cmd-i) on a single archive file of each type and change all to The Unarchiver)
@@ -139,3 +139,6 @@ If you don't have, get The Unarchiver, and Keka (mac apps).
 6. Select all (cmd-a) the genesis rom files and drop all of them onto Keka. 
 
 #
+
+### Windows
+*(coming soon…)*
