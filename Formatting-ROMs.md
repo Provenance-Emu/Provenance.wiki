@@ -28,7 +28,7 @@ To avoid any issues with Importing ROMs, check to make sure your files are forma
  - _All_ [multi-file ROMs](#multi-file-roms) ***must*** to be archived as single `.zip` or `.7z` archives.[²](#requirements-footnote) &nbsp;([Instructions](#multi-file-roms))
  - _All_ [multi-disc games](#multi-disc-games) ***must*** include a `.m3u` file in their archive. &nbsp;([Instructions](#multi-disc-games))
 
-<sub>² Though not required, it's recommended to upload _all_ ROMs as archives.</sub><br>
+<sub>² Though not required, it's recommended to archive _all_ ROMs, individually.</sub><br>
 
 ----
 
