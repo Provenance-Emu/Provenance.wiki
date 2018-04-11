@@ -41,8 +41,9 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ [mass-
 <sub>¹ [Mass Uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_.</sub><br>
 
 #### <a id="requirements-footnote"></a>Requirements:
- - _All_ [multi-file ROMs][multi-file-roms] ***must*** to be uploaded as single `.zip` or `.7z` archives.[²](#requirements-footnote) &nbsp;([Instructions][multi-file-roms])
- - _All_ [multi-disc games][multi-disc-games] ***must*** include a `.m3u` file in their archive. &nbsp;([Instructions][multi-disc-games])
+- _All_ ROMs ***must*** be [formatted correctly][formatting-roms] before importing.
+- _All_ [multi-file ROMs][multi-file-roms] ***must*** to be uploaded as single `.zip` or `.7z` archives.[²](#requirements-footnote) &nbsp;([Instructions][multi-file-roms])
+- _All_ [multi-disc games][multi-disc-games] ***must*** include a `.m3u` file in their archive. &nbsp;([Instructions][multi-disc-games])
 
 <sub>² Though not required, it's recommended to upload _all_ ROMs as archives.</sub><br>
 
