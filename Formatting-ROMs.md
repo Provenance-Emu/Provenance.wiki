@@ -20,15 +20,9 @@ To avoid any issues with Importing ROMs, check to make sure your files are forma
   - [ROM Archives](#rom-archives)
   - [Multi-file ROMs](#multi-file-roms)
   - [Multi-disc Games](#multi-disc-games)
-- ⏩&nbsp; **[Batching](#batching)** · *batch renaming and archiving*
+- ⏩&nbsp; **[Batching](#batching)** · *batch renaming and (re)archiving*
   - [Mac](#mac)
   - [Windows](#windows)
-
-#### <a id="requirements-footnote"></a>Requirements:
- - _All_ [multi-file ROMs](#multi-file-roms) ***must*** to be archived as single `.zip` or `.7z` archives.[²](#requirements-footnote) &nbsp;([Instructions](#multi-file-roms))
- - _All_ [multi-disc games](#multi-disc-games) ***must*** include a `.m3u` file in their archive. &nbsp;([Instructions](#multi-disc-games))
-
-<sub>² Though not required, it's recommended to archive _all_ ROMs, individually.</sub><br>
 
 ----
 
@@ -74,6 +68,11 @@ Supported Formats
   <br><sub> …to batch process an entire library (ie. change `.bin` → `.md` and re-archive all), see [Batching](#batching).</sub><br>
 - DO NOT rename [multi-file ROMs](#multi-file-roms) unless you alter `.cue` file contents as well.
 ([Instructions](#multi-file-roms))
+- _All_ [multi-file ROMs](#multi-file-roms) ***must*** be contained in a single-file archives.[°](#requirements-footnote) &nbsp;([Instructions](#multi-file-roms))
+- _All_ [multi-disc games](#multi-disc-games) ***must*** include a `.m3u` file in their archive. &nbsp;([Instructions](#multi-disc-games))
+
+<sub>° Though not required, it's recommended to archive _all_ ROMs, individually.</sub><br>
+
 
 ### ROM Archives
 
