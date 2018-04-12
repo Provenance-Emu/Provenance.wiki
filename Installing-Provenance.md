@@ -24,8 +24,8 @@
 
 
 #### Installation Options:
-- [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · with _our_ pre-built .ipa
-- [▶️](#building)&nbsp; **[Building](#building)** · from source, Xcode
+- [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · with _our_ pre-built .ipa (releases *only*)
+- [▶️](#building)&nbsp; **[Building](#building)** · from source, Xcode (releases and betas)
 
 <sub>Side-loading from 3rd party sources ***is not supported***</sub><br> 
 <sub><a id="requirements-footnote"></a>**Requires** _free_ [Apple Developer][apple-developer-account] account, but code-signing provisioning expires every 7 days.</sub><br> 
@@ -83,9 +83,9 @@ _Problems building? See the [Troubleshooting Compilation Problems](https://githu
 #### Source Options
 - [🔃](#clone)&nbsp; [**Clone**](#clone) using…
   - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git` 
-  - [![github-destkop-21x17]](#github-desktop)&nbsp; [GitHub Desktop](#github-desktop)
-  - [![xcode-21x14]](#xcode)&nbsp; [Xcode](#xcode)
-  - [![tower-21x17]](#tower)&nbsp; [Tower](#tower)
+  - [![github-destkop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
+  - [![xcode-21x14]](#xcode)&nbsp; ~Xcode~
+  - [![tower-21x17]](#tower)&nbsp; ~Tower~
 - [⬇️](#download)&nbsp; ~~Download~~
 #
 
@@ -191,12 +191,13 @@ The simplest way to get the source is to download the .zip directly to your comp
 ------------
 
 #### Update Options
-- [⤵️](#re-sideload)&nbsp; [**Sideload**](#side-load)
+- [⤵️](#re-sideload)&nbsp; [**Sideload**](#side-loading) (releases *only*)
 - [🔃](#pull)&nbsp; [**Pull**](#pull) latest changes using…
-  - [![github-destkop-21x17]](#github-desktop) · [GitHub Desktop](#update-with-github-desktop)
-  - [![xcode-21x14]](#xcode)&nbsp; [Xcode](#update-with-xcode)
-  - [![tower-21x17]](#tower)&nbsp; [Tower](#update-with-tower)
   - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git`
+  - [![github-destkop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
+  - [![xcode-21x14]](#xcode)&nbsp; ~Xcode~
+  - [![tower-21x17]](#tower)&nbsp; ~Tower~
+
 
 #
 
