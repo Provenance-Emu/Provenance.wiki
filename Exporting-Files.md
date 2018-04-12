@@ -8,5 +8,5 @@ If you are moving from 1.4 to 1.5 beta or changing your Bundle ID, you will need
    - Make sure your ROM file names don't change by the time you put them back, they need to match verbatim, and pay attention to the folder structures. DO NOT rename anything!
 4. After replacing Provenance… Manually place your files back the way you found them (You may have to recreate folder structures or let them be recreated
 
-⚠️ DO NOT manually place the ROMs files themselves, in case they are not detected and added to database. Use Imports folder to re-import your ROM library.
+⚠️ DO NOT manually place the ROMs files themselves, in case they are not detected and added to database. Use `Imports` folder to re-import your ROM library.
 
