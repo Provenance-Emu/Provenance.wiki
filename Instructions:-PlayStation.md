@@ -16,7 +16,7 @@ If they do not automatically copy into the right place, or they appear as Genesi
 if you're sure they're the correct files but they still do not auto import, you can manually copy them into `/BIOS/com.provenance.psx/` yourself.
 
 # Importing ROMs
-Any Playstation ROMs must be a cue sheet + binary images (eg. one `.cue` and one or more `.bin`/`.img` files, etc). ISO's with separate music files are not supported.
+Any Playstation ROMs must be a cue sheet + binary images (eg. one `.cue` and one or more `.bin` files, etc). ISO's with separate music files are not supported.
 
 **They must be imported as a zip archive so that all files are imported together.**
 
