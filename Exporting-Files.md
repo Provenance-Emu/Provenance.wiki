@@ -10,3 +10,6 @@ If you are moving from 1.4 to 1.5 beta or changing your Bundle ID, you will need
 
 ⚠️ DO NOT manually place the ROMs files themselves, in case they are not detected and added to database. Use `Imports` folder to re-import your ROM library.
 
+
+(ROUGH DRAFT ··· Follow the [Doc Updates](https://github.com/Provenance-Emu/Provenance/projects/7) project for status)
+
