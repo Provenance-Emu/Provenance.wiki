@@ -79,9 +79,9 @@ Supported Formats
 
 ### ROM Archives
 
-| Supported Formats |
-|-------------------|
-| .zip, .7z         |
+| Supported Formats | Recommended |
+|-------------------|-------------|
+| .zip, .7z         | .7z         |
 
 <sup>⚠️&nbsp; Loose files *only*. DO NOT contain folder(s) within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
 
@@ -89,7 +89,7 @@ Supported Formats
 
 ### Multi-file ROMs
 
-ROMs consisting of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…) ***must*** be contained together in a _single_ `.zip` or `.7z` archive as a ROMset _before_ importing and _both files are required_.[¹](#multi-file-roms-footnote1) 
+A ROM consisting of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…) ***must*** be contained together in a _single_ `.zip` or `.7z` archive as a ROMset _before_ importing and _both files are required_.[¹](#multi-file-roms-footnote1) 
 
 **Contents of [game].7z (ROMset)**:
 ``` 
