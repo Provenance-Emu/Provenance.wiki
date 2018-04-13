@@ -171,6 +171,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 #### Enable TopShelf/Spotlight
 
+⚠️ Requires a paid Apple Developer account.
 
 1. Add a new App Group to your [Apple developer portal][apple-developer-account]
 2. Enable App Groups on the target(s), and specify an App Group ID…
