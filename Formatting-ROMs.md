@@ -71,7 +71,6 @@ Supported Formats
 - Unsupported extension (.ext)? Try renaming it to a supported one, listed above.
   <br><sub> …to batch process an entire library (ie. change `.bin` → `.md` and re-archive all), see [Batching](#batching).</sub><br>
 - DO NOT rename [multi-file ROMs](#multi-file-roms) unless you alter `.cue` file contents as well.
-([Instructions](#multi-file-roms))
 - _All_ [multi-file ROMs](#multi-file-roms) ***must*** be contained in a single-file archives.[°](#requirements-footnote) &nbsp;([Instructions](#multi-file-roms))
 - _All_ [multi-disc games](#multi-disc-games) ***must*** include a `.m3u` file in their archive. &nbsp;([Instructions](#multi-disc-games))
 
