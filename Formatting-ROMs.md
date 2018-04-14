@@ -47,8 +47,8 @@ Supported Formats
 | Bandai       | WonderSwan                                         | .ws                                   |
 |              | WonderSwan Color                                   | .wsc                                  |
 | NEC          | PC Engine / TurboGrafx-16                          | .pce                                  |
-|   | PC Engine CD / TurboGrafx-CD | [.bin/.cue](#multi-file-roms) <sub><sup>*multi-file ROM*</sup></sub>   |
-|              | PC-FX             | [.bin/.cue](#multi-file-roms) <sub><sup>*multi-file ROM*</sup></sub>   |
+|| PC Engine CD / TurboGrafx-CD | [.bin/.cue, .img/.ccd](#multi-file-roms) <sub><sup>*multi-file ROM*</sup></sub>|
+|      | PC-FX             | [.bin/.cue, .img/.ccd](#multi-file-roms) <sub><sup>*multi-file ROM*</sup></sub>|
 | NGK          | Neo Geo Pocket                                     | .ngp                                  |
 |              | Neo Geo Pocket Color                               | .ngc, .ngpc, .npc                     |
 | Nintendo     | Nintendo Entertainment System / Famicom            | .nes                                  |
