@@ -55,7 +55,7 @@ Supported Formats
 |              | Famicom Disk System                                | `.fds`                                  |
 |              | Game Boy                                           | `.gb `                                |
 |              | Game Boy Color                                     | `.gbc`, `.sgb`                        |
-|              | Super Nintendo Entertaiment System / Super Famicom | `.snes`, `.smc`, `.sfc`, `.fig`       |
+|              | Super Nintendo Entertainment System / Famicom | `.snes`, `.smc`, `.sfc`, `.fig`       |
 |              | Virtual Boy                                        | `.vb`                                 |
 |              | Nintendo 64 (N64)                                  | `.n64`, `.z64  `                          |
 |              | Game Boy Advance                                   | `.gba`                                  |
