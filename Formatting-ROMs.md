@@ -94,7 +94,7 @@ A ROM consisting of multiple files: `.bin` + `.cue` for CD-based games (Sega CD,
 
 #### ROMsets: 
 
-Contents of [game].7z:
+Examples of [game].7z contents:
 ``` 
     [game].bin
     [game].cue
