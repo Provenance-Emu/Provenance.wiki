@@ -7,7 +7,7 @@ ROMs in Provenance can be modified with the following customizations:
 
 ----
 
-<sub>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding customizing ROMs before posting a new one.</sub><br>
+<sub>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding customizing ROMs _before_ posting a new one.</sub><br>
 <br>
 
 # Replacing Cover Art
@@ -48,7 +48,7 @@ There are a couple methods of getting custom or replacement artwork into the app
     - Select the `+` button in the Game Library, or…
     - In Settings, select the `Import/Export` option.[¹](#exporting-footnote)
 
-<sup>&nbsp;&nbsp; This is similar to [Importing ROMs](https://ithub.com/jasarien/Provenance/wiki/Importing-ROMs#uploading)</sup><br>
+<sup>&nbsp;&nbsp; This is similar to [Importing ROMs](https://ithub.com/jasarien/Provenance/wiki/Importing-ROMs#uploading).</sup><br>
 
 
 ### <a id="exporting-footnote"></a>Web Server UI
@@ -78,7 +78,7 @@ There are a couple methods of getting custom or replacement artwork into the app
     - `Cover Art` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
 
-<sub>² Requires all the correct [formatting](#formatting) requirements be met before [uploading](#uploading).</sub><br>
+<sub>² Requires all the correct [formatting](#formatting) requirements be met _before_ [uploading](#uploading).</sub><br>
 
 &nbsp;
 ----
