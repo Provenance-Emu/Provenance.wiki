@@ -145,7 +145,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ [mass-
 - Sometimes _loose_ `.bin` for CD-based game files are picked up as Sega Genesis/MegaDrive ROMs. Please refer to [Multi-file ROMs][multi-file-roms] and [Multi-disc Games][multi-disc-games].
 - Failed checksum ROMs (translations, hacks, etc…) will not be matched automatically.
 - Exhaustive meta data web-scraping fallbacks to additional sources for meta data are _not_ currently implemented.
-- Uploading ROMs + [Custom Cover Art][customizing-roms] in _one archive_ may not yield a replacement until next Provenance quit/launch is cycled.
+- Uploading ROMs + [Custom Cover Art][customizing-roms] in _one archive_ may not yield a replacement until next Provenance is quit (with App Switcher) and relaunched.
 
 
 
