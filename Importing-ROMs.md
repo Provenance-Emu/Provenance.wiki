@@ -142,7 +142,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 
 #### <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
 - Sometimes _loose_ `.bin` for CD-based game files are picked up as Sega Genesis/MegaDrive ROMs. Please refer to [Multi-file ROMs][multi-file-roms] and [Multi-disc Games][multi-disc-games] (v1.4).
-- CD-based, or multi-file ROMs and especially multi-disc games need to be uploaded and processed *one at a time*, until the Game Importer can be built to handle these in a queue. If yours are broken, it's best to delete the game, and any file remnants from ROMs (com.provenance.[system]) and from Imports, and re-upload.
+- CD-based, or multi-file ROMs and especially multi-disc games need to be uploaded and processed *one at a time*, until the Game Importer can be built to handle these in a queue. If yours are broken, it's best to delete the game(s) from the app UI, and delete any file remnants in the file system in ROMs (com.provenance.[system]) and from Imports using the WebUI, WebDav or an iOS file manager, and re-upload.
 - Failed checksum ROMs (translations, hacks, etc…) will not be matched automatically.
 - Exhaustive meta data web-scraping fallbacks to additional sources for meta data are _not_ currently implemented.
 - Uploading ROMs + [Custom Cover Art][customizing-roms] in _one archive_ may not yield a replacement until next Provenance is quit (with App Switcher) and relaunched.
