@@ -26,8 +26,8 @@
 <!------------------------------>
 
 
-Provenance supports multiple ways to import ROMs, including _single-drop_ mass-uploading:
-- ⬆️&nbsp; **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)[¹](#contents-footnote) · for iOS & tvOS
+Provenance supports multiple ways to import ROMs, including _single-drop_ mass-uploading[°](#contents-footnote):
+- ⬆️&nbsp; **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server) · for iOS & tvOS
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
 - ⬇️&nbsp; **[Downloading](#downloading)** (from Mobile Browsers) · for iOS _only_
@@ -38,7 +38,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
   - ~[iTunes](#itunes)~
   - [Other Tools](#other-tools)
 
-<sub>¹ [Mass-uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_, and works better with [WebUI](web-server-ui) than WebDav.</sub><br>
+<sub>° [Mass-uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_, and works better with [WebUI](web-server-ui) than WebDav.</sub><br>
 
 #### <a id="requirements-footnote"></a>Requirements:
 - _All_ ROMs ***must*** be [formatted correctly][formatting-roms] before importing. ([Formatting ROMs][formatting-roms])
