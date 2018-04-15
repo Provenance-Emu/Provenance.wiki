@@ -91,15 +91,25 @@ Supported Formats
 
 A ROM consisting of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…) ***must*** be contained together in a _single_ `.zip` or `.7z` archive as a ROMset _before_ importing and _both files are required_.[¹](#multi-file-roms-footnote1) 
 
-**Contents of [game].7z (ROMset)**:
+
+#### ROMsets: 
+
+Contents of [game].7z:
 ``` 
     [game].bin
     [game].cue
 ```
+``` 
+    [game].ccd
+    [game].img
+    [game].sub
+```
+<sub>⚠️ 3x multi-file ROMs (`.ccd + .img + .sub`) are not importing correctly. **Workaround:** move the `.sub` file into its system directory, manually.</sub><br>
 
+#### .cue Files:
 <a id="multi-file-roms-footnote1"></a><a id="multi-file-roms-footnote2"></a>`.cue` files are plain text and will generally look something like this (unless it specifies additional audio track details). The name of the `.bin` specified file ***must*** match verbatim the name of the actual `.bin` file.[²](#multi-file-roms-footnote2)
 
-**Contents of [game].cue**:
+Contents of [game].cue:
 ``` 
 FILE "[game].bin" BINARY
   TRACK 01 MODE2/2352
