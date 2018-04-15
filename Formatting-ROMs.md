@@ -40,33 +40,33 @@ Supported Formats
 
 | Manufacturer | System                                             |  Supported Format(s) / Extensions     |
 |--------------|----------------------------------------------------|---------------------------------------|
-| Atari        | 2600                                               | .a26 <sub><sup>*(.bin)*</sup></sub>   |
-|              | 5200                                               | .a52 <sub><sup>*(.bin)*</sup></sub>   |
-|              | 7800                                               | .a78 <sub><sup>*(.bin)*</sup></sub>   |
-|              | Lynx                                               | .lnx                                  |
-| Bandai       | WonderSwan                                         | .ws                                   |
-|              | WonderSwan Color                                   | .wsc                                  |
-| NEC          | PC Engine / TurboGrafx-16                          | .pce                                  |
-|| PC Engine CD / TurboGrafx-CD | [.bin/.cue, .img/.ccd](#multi-file-roms) <sub><sup>*multi-file ROM*</sup></sub>|
-|      | PC-FX             | [.bin/.cue, .img/.ccd](#multi-file-roms) <sub><sup>*multi-file ROM*</sup></sub>|
-| NGK          | Neo Geo Pocket                                     | .ngp                                  |
-|              | Neo Geo Pocket Color                               | .ngc, .ngpc, .npc                     |
-| Nintendo     | Nintendo Entertainment System / Famicom            | .nes                                  |
-|              | Famicom Disk System                                | .fds                                  |
-|              | Game Boy                                           | .gb                                   |
-|              | Game Boy Color                                     | .gbc, .sgb                            |
-|              | Super Nintendo Entertaiment System / Super Famicom | .snes, .smc, .sfc, .fig               |
-|              | Virtual Boy                                        | .vb                                   |
-|              | Nintendo 64 (N64)                                  | .n64, .z64                            |
-|              | Game Boy Advance                                   | .gba                                  |
-|              | Pokemon mini                                       | .min                                  |
-| Sega         | Master System                                      | .sms                                  | 
-|              | SG-1000                                            | .sg                                   |
-|              | Genesis / Mega Drive                       | .md, .smd, .gen <sub><sup>*(.bin)*</sup></sub>|
-|              | Game Gear                                          | .gg                                   |
-|              | 32X                                                | .32X, .32x                            |
-|              | Sega CD / Mega CD | [.bin/.cue](#multi-file-roms) <sub><sup>*multi-file ROM*</sup></sub>   |
-| Sony         | Playstation       | [.bin/.cue](#multi-file-roms) <sub><sup>*multi-file ROM*</sup></sub>   |
+| Atari        | 2600                                               | `.a26` <sub><sup>*(.bin)*</sup></sub>   |
+|              | 5200                                               | `.a52` <sub><sup>*(.bin)*</sup></sub>   |
+|              | 7800                                               | `.a78` <sub><sup>*(.bin)*</sup></sub>   |
+|              | Lynx                                               | `.lnx`                                  |
+| Bandai       | WonderSwan                                         | `.ws `                                  |
+|              | WonderSwan Color                                   | `.wsc`                                  |
+| NEC          | PC Engine / TurboGrafx-16                          | `.pce `                                 |
+|| PC Engine CD / TurboGrafx-CD | `.cue + .bin/iso`, `.ccd + .img + .sub` <sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>|
+|      | PC-FX             | `.cue + .bin/iso`, `.ccd + .img + .sub` <sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>|
+| NGK          | Neo Geo Pocket                                     | `.ngp `                                 |
+|              | Neo Geo Pocket Color                               | `.ngc`, `.ngpc`, `.npc`               |
+| Nintendo     | Nintendo Entertainment System / Famicom            | `.nes`                                 |
+|              | Famicom Disk System                                | `.fds`                                  |
+|              | Game Boy                                           | `.gb `                                |
+|              | Game Boy Color                                     | `.gbc`, `.sgb`                        |
+|              | Super Nintendo Entertaiment System / Super Famicom | `.snes`, `.smc`, `.sfc`, `.fig`       |
+|              | Virtual Boy                                        | `.vb`                                 |
+|              | Nintendo 64 (N64)                                  | `.n64`, `.z64  `                          |
+|              | Game Boy Advance                                   | `.gba`                                  |
+|              | Pokemon mini                                       | `.min`                                  |
+| Sega         | Master System                                      | `.sms `                                 | 
+|              | SG-1000                                            | `.sg`                                   |
+|              | Genesis / Mega Drive                       | `.md`, `.smd`, `.gen` <sub><sup>*(.bin)*</sup></sub>|
+|              | Game Gear                                          | `.gg`                                   |
+|              | 32X                                                | `.32X`, `.32x`                            |
+|              | Sega CD / Mega CD | `.cue + .bin` <sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>   |
+| Sony         | Playstation       | `.cue + .bin` <sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>   |
 
 - Unsupported extension (.ext)? Try renaming it to a supported one, listed above.
   <br><sub> …to batch process an entire library (ie. change `.bin` → `.md` and re-archive all), see [Batching](#batching).</sub><br>
