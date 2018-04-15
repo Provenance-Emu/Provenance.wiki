@@ -26,7 +26,7 @@
 <!------------------------------>
 
 
-Provenance supports multiple ways to import ROMs, including _single-drop_ mass-uploading[°](#contents-footnote):
+Provenance supports multiple ways to import ROMs, including _single-drop_ mass-uploading:[°](#contents-footnote)
 - ⬆️&nbsp; **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server) · for iOS & tvOS
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
