@@ -59,7 +59,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
     - Web UI: `http://[device-ip]`
     - WebDav: `http://[device-ip]:81`
 
-<sup>&nbsp;&nbsp; This is similar to [Uploading Custom Cover Art][customizing-roms]</sup><br>
+<sup>&nbsp;&nbsp; This is similar to [Uploading Custom Cover Art][customizing-roms].</sup><br>
 
 ![web-ui-imports]
 ### <a id="exporting-footnote"></a>Web Server UI
