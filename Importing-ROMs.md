@@ -41,7 +41,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 <sub>° [Mass-uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_, and works better with [WebUI](web-server-ui) than WebDav, especially with multi-file ROMs.</sub><br>
 
 #### <a id="requirements-footnote"></a>Requirements:
-- _All_ ROMs ***must*** be [formatted correctly][formatting-roms] before importing. ([Formatting ROMs][formatting-roms])
+- 🛑 _All_ ROMs ***must*** be [formatted correctly][formatting-roms] before importing. ([Formatting ROMs][formatting-roms])
 
 ------
 
