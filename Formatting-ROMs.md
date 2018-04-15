@@ -104,7 +104,8 @@ Examples of [game].7z contents:
     [game].img
     [game].sub
 ```
-<sub>⚠️ 3x multi-file ROMs (`.ccd + .img + .sub`) are not importing correctly. **Workaround:** move the `.sub` file into its system directory, manually.</sub><br>
+<sub>⚠️&nbsp; 3x multi-file ROMs (`.ccd + .img + .sub`) are not importing correctly. Move `.sub` file into its system directory, manually.</sub><br>
+<sup>⚠️&nbsp; Loose files *only*. DO NOT contain folder(s) within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
 
 #### .cue Files:
 <a id="multi-file-roms-footnote1"></a><a id="multi-file-roms-footnote2"></a>`.cue` files are plain text and will generally look something like this (unless it specifies additional audio track details). The name of the `.bin` specified file ***must*** match verbatim the name of the actual `.bin` file.[²](#multi-file-roms-footnote2)
