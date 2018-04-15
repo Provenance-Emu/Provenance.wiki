@@ -1,9 +1,30 @@
+<!--- Reference Links --------->
+
+[installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
+[importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
+[exporting-files]: https://github.com/jasarien/Provenance/wiki/Exporting-Files
+[customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
+[issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
+[releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
+[v1-5]: https://github.com/jasarien/Provenance/releases/tag/1.5
+
+
+[discord-general]: https://discord.gg/4TK7PU5
+[discord-help]: https://discord.gg/NhzgrXh
+[twitter]: https://twitter.com/provenanceapp
+
+[unarchiver]: https://theunarchiver.com
+[archiver]: http://www.kekaosx.com
+
+<!------------------------------>
+
+
 ROMs in Provenance can be modified with the following customizations: 
-`Cover Art, Title, Descriptions, Genre, Publisher, Release Date, Region, Play History` — all fully editable from the Game Info View ([v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5)) or with the following methods:
+`Cover Art, Title, Descriptions, Genre, Publisher, Release Date, Region, Play History` — all fully editable from the Game Info View ([v1.5][v1-5]) or with the following methods:
 
 - **[Replacing Cover Art](##replacing-cover-art)**
 - **[Renaming Games](#renaming)**
-- **[Editing Game Info](#editing-game-info)** · _[v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5), iOS only_ 
+- **[Editing Game Info](#editing-game-info)** · _[v1.5][v1-5], iOS only_ 
 
 ----
 
@@ -48,7 +69,7 @@ There are a couple methods of getting custom or replacement artwork into the app
     - Select the `+` button in the Game Library, or…
     - In Settings, select the `Import/Export` option.[¹](#exporting-footnote)
 
-<sup>&nbsp;&nbsp; This is similar to [Importing ROMs](https://ithub.com/jasarien/Provenance/wiki/Importing-ROMs#uploading).</sup><br>
+<sup>&nbsp;&nbsp; This is similar to [Importing ROMs][importing-roms].</sup><br>
 
 
 ### <a id="exporting-footnote"></a>Web Server UI
@@ -127,7 +148,7 @@ or…
 2. Tap & Hold (Long Press) on a field.
 3. Type, Paste, or Reset.² `Done`
 
-<sub>¹ Game Info requires [v1.5](https://github.com/jasarien/Provenance/releases/tag/1.5)+, Editing is supported in iOS _only_</sub><br>
+<sub>¹ Game Info requires [v1.5][v1-5]+, Editing is supported in iOS _only_</sub><br>
 <sup>² Play History (Play Count, Time Spent Playing) can be reset, but not edited.</sup><br>
 <br>
 
@@ -140,3 +161,4 @@ or…
 - Custom Game Names are [not currently considered](https://github.com/jasarien/Provenance/issues/514) when doing Refresh Library.
 - Exhaustive meta data web-scraping fallbacks to additional sources are _not_ currently implemented.
 - Option to match ROMs manually or Search for Covers from within app is _not_ currently supported.
+- Files with extra `.` in filename will cause a crash.
