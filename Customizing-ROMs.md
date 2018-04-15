@@ -48,8 +48,7 @@ There are a couple methods of getting custom or replacement artwork into the app
     - Select the `+` button in the Game Library, or…
     - In Settings, select the `Import/Export` option.[¹](#exporting-footnote)
 
-<sup>&nbsp;&nbsp; This is essentially the same for [Importing ROMs](https://ithub.com/jasarien/Provenance/wiki/Importing-ROMs#uploading), with the difference of the `Cover Art` directory.</sup><br>
-<sup><sup>&nbsp;&nbsp; …to be combined with `roms` as a universal `Imports` directory following the [Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
+<sup>&nbsp;&nbsp; This is similar to [Importing ROMs](https://ithub.com/jasarien/Provenance/wiki/Importing-ROMs#uploading)</sup><br>
 
 
 ### <a id="exporting-footnote"></a>Web Server UI
