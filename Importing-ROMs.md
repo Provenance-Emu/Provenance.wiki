@@ -38,7 +38,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ [mass-
   - ~[iTunes](#itunes)~
   - [Other Tools](#other-tools)
 
-<sub>¹ [Mass Uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_.</sub><br>
+<sub>¹ [Mass-uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_.</sub><br>
 
 #### <a id="requirements-footnote"></a>Requirements:
 - _All_ ROMs ***must*** be [formatted correctly][formatting-roms] before importing. ([Formatting ROMs][formatting-roms])
