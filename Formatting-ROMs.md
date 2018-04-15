@@ -104,7 +104,7 @@ Examples of [game].7z contents:
     [game].img
     [game].sub
 ```
-<sub>⚠️&nbsp; 3x multi-file ROMs (`.ccd + .img + .sub`) are not importing correctly. Move `.sub` file into its system directory, manually.</sub><br>
+<sub>⚠️&nbsp;  3x ROMsets: `.ccd + .img + .sub` are not importing correctly. Move `.sub` file into its system directory, manually.</sub><br>
 <sup>⚠️&nbsp; Loose files *only*. DO NOT contain folder(s) within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
 
 #### .cue Files:
