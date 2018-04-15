@@ -59,8 +59,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ [mass-
     - Web UI: `http://[device-ip]`
     - WebDav: `http://[device-ip]:81`
 
-<sup>&nbsp;&nbsp; This is essentially the same for [Uploading Custom Cover Art][customizing-roms], with the difference of the `roms` directory.</sup><br>
-<sup><sup>&nbsp;&nbsp; …to be combined with `Cover Art` as a universal `Imports` directory following the [Directory Restructure](https://github.com/jasarien/Provenance/issues/687) in [v2.0](https://github.com/jasarien/Provenance/milestone/2)</sup></sup><br>
+<sup>&nbsp;&nbsp; This is essentially the same for [Uploading Custom Cover Art][customizing-roms], with the difference of the `roms` directory (v1.4), now combined as `Imports` (v1.5)</sup><br>
 
 ![web-ui-imports]
 ### <a id="exporting-footnote"></a>Web Server UI
