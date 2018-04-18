@@ -10,5 +10,11 @@
 - [PlayStation](https://github.com/jasarien/Provenance/wiki/Instructions:-PlayStation)
 - [N64: High-Res Textures](https://github.com/jasarien/Provenance/wiki/Instructions:-N64:-High-Resolution-Textures)
 #
+
+### Extra Features
+- [TopShelf (tvOS)](https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance#advanced-features-full)
+- [Spotlight Search (iOS)](https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance#advanced-features-full)
+#
+
 #### [Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)
 #### [Release Roadmap](https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open)
