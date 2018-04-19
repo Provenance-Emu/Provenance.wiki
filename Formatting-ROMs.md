@@ -1,11 +1,11 @@
 <!--- Reference Links --------->
 
-[installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
-[importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
-[restoring-files]: https://github.com/jasarien/Provenance/wiki/Restoring-Files
-[customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
-[issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
-[releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
+[installing]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance
+[importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
+[restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
+[customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
+[issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
+[releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
 
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
