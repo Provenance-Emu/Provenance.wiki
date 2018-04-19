@@ -1,5 +1,4 @@
 <!--- Reference Links --------->
-
 [wiki]: https://github.com/Provenance-Emu/Provenance/wiki
 [installing]: https://github.com/Provenance-EmuProvenance/wiki/Installing-Provenance
 [importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
