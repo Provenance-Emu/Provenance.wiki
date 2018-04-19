@@ -2,9 +2,6 @@
 ### [BIOS Requirements](https://github.com/jasarien/Provenance/wiki/BIOS-Requirements)
 ### [Formatting ROMs](https://github.com/jasarien/Provenance/wiki/Formatting-ROMs)
 ### [Importing ROMs](https://github.com/jasarien/Provenance/wiki/Importing-ROMs)
-
-#
-
 ### [Customizing ROMs](https://github.com/jasarien/Provenance/wiki/Customizing-ROMs)
 ### [Restoring Files](https://github.com/jasarien/Provenance/wiki/Restoring-Files)
 
