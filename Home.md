@@ -3,7 +3,7 @@
 [installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
 [formatting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs
 [importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
-[exporting-files]: https://github.com/jasarien/Provenance/wiki/Exporting-Files
+[restoring-files]: https://github.com/jasarien/Provenance/wiki/Restoring-Files
 [customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
 [issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
@@ -36,7 +36,7 @@ Before posting new issues, we ask you to please read up on [Issues Usage][issues
 [Customizing ROMs][customizing-roms]
 -----------------------------------
 
-[Exporting Files][exporting-files]
+[Restoring Files][restoring-files]
 ----------------------------------
 
 Core-Specific Instructions
