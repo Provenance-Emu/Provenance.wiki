@@ -1,12 +1,12 @@
 <!--- Reference Links --------->
 
-[wiki]: https://github.com/jasarien/Provenance/wiki
-[installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
-[importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
-[restoring-files]: https://github.com/jasarien/Provenance/wiki/Restoring-Files
-[customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
-[issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
-[releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
+[wiki]: https://github.com/Provenance-Emu/Provenance/wiki
+[installing]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance
+[importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
+[restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
+[customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
+[issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
+[releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
 
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
@@ -16,9 +16,9 @@
 [apple-xcode]: https://itunes.apple.com/us/app/xcode/id497799835
 [apple-ports]: https://support.apple.com/en-us/HT201736
 
-[master-zip]: https://github.com/jasarien/Provenance/archive/master.zip
-[dev-branch]: https://github.com/jasarien/Provenance/tree/develop
-[branches]: https://github.com/jasarien/Provenance/branches
+[master-zip]: https://github.com/Provenance-Emu/Provenance/archive/master.zip
+[dev-branch]: https://github.com/Provenance-Emu/Provenance/tree/develop
+[branches]: https://github.com/Provenance-Emu/Provenance/branches
 
 <!------------------------------>
 
