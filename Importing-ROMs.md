@@ -2,6 +2,7 @@
 
 [wiki]: https://github.com/Provenance-Emu/Provenance/wiki
 [installing]: https://github.com/Provenance-EmuProvenance/wiki/Installing-Provenance
+[bios-requirements]: https://github.com/Provenance-Emu/Provenance/wiki/BIOS-Requirements
 [importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 [formatting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs
@@ -43,6 +44,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 
 #### <a id="requirements-footnote"></a>Requirements:
 - 🛑 _All_ ROMs ***must*** be [formatted correctly][formatting-roms] before importing. ([Formatting ROMs][formatting-roms])
+- ☑️ Certain systems ***require*** [BIOS][bios-requirements] files in order to play ROMs. ([BIOS Requirements][bios-requirements])
 
 ------
 
