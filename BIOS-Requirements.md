@@ -62,7 +62,7 @@ Some emulator cores require BIOS files in order to play.
 |              | SG-1000                                             |      |
 |              | Genesis / Mega Drive                                |      |
 |              | Game Gear                                           |      |
-|              |[32X](#sega-32x)                                     | ✅   |
+|              | 32X                                                 |      |
 |              |[Sega CD / Mega CD](#sega-cd--mega-cd)               | ✅x3 |
 | Sony         |[PlayStation](#sony-playstation)                     | ✅x3 |
 
@@ -70,7 +70,9 @@ Some emulator cores require BIOS files in order to play.
 
 
 ### Atari 5200
-
+| Filename   | MD5 Hash |
+| ---------- | -------- |
+| `5200.rom` | 281f20ea4320404ec820fb7ec0693b38 |
 
 ### Atari Lynx
 | Filename   | MD5 Hash |
@@ -79,9 +81,9 @@ Some emulator cores require BIOS files in order to play.
 
 
 ### Nintendo Famicom Disk System 
-| Filename      |
-| ------------- | 
-| `disksys.rom` |
+| Filename      | MD5 Hash |
+| ------------- | -------- |
+| `disksys.rom` | ca30b50f880eb660a320674ed365ef7a |
 
 
 ### NEC PC Engine CD-ROM² System / TurboGrafx-CD
@@ -91,17 +93,17 @@ Some emulator cores require BIOS files in order to play.
 
 
 ### NEC PC-FX
-
-
-### Sega 32X
+| Filename       | MD5 Hash |
+| -------------- | -------- |
+| `pcfx.rom` | 08e36edbea28a017f79f8d4f7ff9b6d7 |
 
 
 ### Sega CD / Mega CD
-| Filename | Region |
-| -------- | ------ |
-| `bios_CD_U.bin` | US     |
-| `bios_CD_E.bin` | Europe |
-| `bios_CD_J.bin` | Japan  |
+| Filename | BIOS Name / Version | Region | MD5 Hash |
+| -------- | ------ | ------ | ------ |
+| `bios_CD_U.bin` | Sega CD Model 1 (US 921011) BIOS 1.10  | US     | 2efd74e3232ff260e371b99f84024f7f |
+| `bios_CD_E.bin` | Mega-CD Model 1 (EU 921027) BIOS 1.00  | Europe | e66fa1dc5820d254611fdcdba0662372 |
+| `bios_CD_J.bin` | Mega-CD Model 1 (JP 911217) BIOS 1.00p | Japan  | 278a9397d192149e84e820ac621a8edd |
 
 <sup>&nbsp; All 3 BIOS are required.</sup>
 
