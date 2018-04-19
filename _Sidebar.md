@@ -2,7 +2,7 @@
 ### [Formatting ROMs](https://github.com/jasarien/Provenance/wiki/Formatting-ROMs)
 ### [Importing ROMs](https://github.com/jasarien/Provenance/wiki/Importing-ROMs)
 ### [Customizing ROMs](https://github.com/jasarien/Provenance/wiki/Customizing-ROMs)
-### [Exporting Files](https://github.com/jasarien/Provenance/wiki/Exporting-Files)
+### [Restoring Files](https://github.com/jasarien/Provenance/wiki/Restoring-Files)
 ### Core-Specific Instructions
 
 - [Famicom Disk System](https://github.com/jasarien/Provenance/wiki/Instructions:-Famicom-Disk-System)
