@@ -1,0 +1,87 @@
+<!--- Reference Links --------->
+
+[wiki]: https://github.com/Provenance-Emu/Provenance/wiki
+[installing]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance
+[importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
+[multi-file-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs#multi-disc-games
+[multi-disc-games]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs#multi-disc-games
+[customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
+[restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
+
+[issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
+[releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
+
+[discord-general]: https://discord.gg/4TK7PU5
+[discord-help]: https://discord.gg/NhzgrXh
+[twitter]: https://twitter.com/provenanceapp
+[redump]: http://redump.org
+
+[unarchiver]: https://theunarchiver.com
+[archiver]: http://www.kekaosx.com
+
+<!------------------------------>
+
+Some emulator cores require BIOS files to play.
+- ✅&nbsp; **[Systems](#systems)** requiring BIOS
+- ℹ️&nbsp; **[Specifications](#specifications)** per System
+
+----
+
+<sup>⚠️&nbsp; Without BIOS files certain systems will not work.</sup><br>
+
+### Systems
+ 
+| Manufacturer | System                                              | BIOS |
+|--------------|-----------------------------------------------------|------|
+| Atari        | 2600                                                |      |
+|              |[5200](#atari-5200)                                  | ✅   |
+|              | 7800                                                |      |
+|              |[Lynx](#atari-lynx)                                  | ✅   |
+| Bandai       | WonderSwan                                          |      |
+|              | WonderSwan Color                                    |      |
+| NEC          | PC Engine / TurboGrafx-16                           |      |
+|              |[PC Engine CD-ROM² System / TurboGrafx-CD](#nec-pc-engine-cd-rom-system--turbografx-cd)| ✅   |
+|              |[PC-FX](#nec-pc-fx)                                  | ✅   |
+| NGK          | Neo Geo Pocket                                      |      |
+|              | Neo Geo Pocket Color                                |      |
+| Nintendo     | Nintendo Entertainment System / Famicom             |      |
+|              |[Famicom Disk System](#nintendo-famicom-disk-system) | ✅   |
+|              | Game Boy                                            |      |
+|              | Game Boy Color                                      |      |
+|              | Super Nintendo Entertainment System / Super Famicom |      |
+|              | Virtual Boy                                         |      |
+|              | Nintendo 64 (N64)                                   |      |
+|              | Game Boy Advance                                    |      |
+|              | Pokemon mini                                        |      |
+| Sega         | Master System                                       |      | 
+|              | SG-1000                                             |      |
+|              | Genesis / Mega Drive                                |      |
+|              | Game Gear                                           |      |
+|              |[32X](#sega-32x)                                     | ✅   |
+|              |[Sega CD / Mega CD](#sega-cd--mega-cd)               | ✅   |
+| Sony         |[PlayStation](#sony-playstation)                     | ✅   |
+
+### Specifications
+
+## Atari 5200
+
+
+## Atari Lynx
+
+
+## Nintendo Famicom Disk System 
+
+
+## NEC PC Engine CD-ROM² System / TurboGrafx-CD
+
+
+## NEC PC-FX
+
+
+## Sega 32X
+
+
+## Sega CD / Mega CD
+
+
+## Sony PlayStation
