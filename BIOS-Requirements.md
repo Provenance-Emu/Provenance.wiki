@@ -25,7 +25,7 @@
 
 <!------------------------------>
 
-Some emulator cores require BIOS files in order to play.
+In Provenance, certain emulator cores require BIOS files in order to play.
 - ✅&nbsp; **[Systems](#systems)** requiring BIOS
 - ℹ️&nbsp; **[Specifications](#specifications)** per System
 - 🛃&nbsp; **[Importing](#importing)** BIOS files
