@@ -1,15 +1,15 @@
 <!--- Reference Links --------->
 
-[wiki]: https://github.com/jasarien/Provenance/wiki
-[installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
-[importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
-[exporting-files]: https://github.com/jasarien/Provenance/wiki/Exporting-Files
+[wiki]: https://github.com/Provenance-Emu/Provenance/wiki
+[installing]: https://github.com/Provenance-EmuProvenance/wiki/Installing-Provenance
+[importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
+[restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 [formatting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs
 [multi-file-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs#multi-disc-games
 [multi-disc-games]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs#multi-disc-games
-[customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
-[issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
-[releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
+[customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
+[issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
+[releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
 
 [icloud-drive]: https://www.apple.com/icloud/icloud-drive
 [dropbox]: https://itunes.apple.com/us/app/dropbox/id327630330
@@ -54,7 +54,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 1. Make sure your device's WiFi is turned on and connected to the _same network as your computer._
 2. In Provenance: Turn on the Web Server:
     - Select the `+` button in the Game Library, or…
-    - In Settings, select the `Import/Export` option.[¹](#exporting-footnote)
+    - In Settings, select the `Import/Export` option.[¹](#importing-footnote)
 3. Web Server Active. Make not of the `[device-ip]` 
     - Web UI: `http://[device-ip]`
     - WebDav: `http://[device-ip]:81`
@@ -62,7 +62,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 <sup>&nbsp;&nbsp; This is similar to [Uploading Custom Cover Art][customizing-roms].</sup><br>
 
 ![web-ui-imports]
-### <a id="exporting-footnote"></a>Web Server UI
+### <a id="importing-footnote"></a>Web Server UI
 4. On computer, go to the URL `http://[device-ip]` in the pop-up dialog.
 5. Open the directory corresponding to your build…
     - `roms` <sub>v1.4, previous</sub>
@@ -80,7 +80,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
     - `Imports` <sub>1.5+</sub>
 7. _(Optional)_ tvOS: Enable Background Web Server option in Settings, if preferred.
 
-<sup>¹ [Exporting][exporting-files] files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup><br>
+<sup>¹ [Restoring][restoring-files] files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup><br>
 
 #### <a id="mass-uploading-requirements-footnote"></a>Mass Uploading
 
@@ -135,7 +135,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 <sub>(if the folder doesn't exist inside `Documents`, create it)</sub><br>
 4. Drag your ROMs into the `roms` folder. Done.
 
-<sub>¹ [Exporting][exporting-files] files (ROMs, saves, cover art) is usually supported in these apps…</sub>
+<sub>¹ [Restoring][restoring-files] files (ROMs, saves, cover art) is usually supported in these apps…</sub>
 
 &nbsp;
 ----
