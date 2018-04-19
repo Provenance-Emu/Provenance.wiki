@@ -63,44 +63,60 @@ Some emulator cores require BIOS files in order to play.
 |              | Genesis / Mega Drive                                |      |
 |              | Game Gear                                           |      |
 |              |[32X](#sega-32x)                                     | ✅   |
-|              |[Sega CD / Mega CD](#sega-cd--mega-cd)               | ✅   |
-| Sony         |[PlayStation](#sony-playstation)                     | ✅   |
+|              |[Sega CD / Mega CD](#sega-cd--mega-cd)               | ✅x3 |
+| Sony         |[PlayStation](#sony-playstation)                     | ✅x3 |
 
-### Specifications
-
-## Atari 5200
+## Specifications
 
 
-## Atari Lynx
+### Atari 5200
 
 
-## Nintendo Famicom Disk System 
+### Atari Lynx
+| Filename   | MD5 Hash |
+| ---------- | -------- |
+| `lynxboot.img` | fcd403db69f54290b51035d82f835e7b |
 
 
-## NEC PC Engine CD-ROM² System / TurboGrafx-CD
+### Nintendo Famicom Disk System 
+| Filename      |
+| ------------- | 
+| `disksys.rom` |
 
 
-## NEC PC-FX
+### NEC PC Engine CD-ROM² System / TurboGrafx-CD
+| Filename       | MD5 Hash |
+| -------------- | -------- |
+| `syscard3.pce` | ff1a674273fe3540ccef576376407d1d |
 
 
-## Sega 32X
+### NEC PC-FX
 
 
-## Sega CD / Mega CD
+### Sega 32X
 
 
-## Sony PlayStation
-Playstation support in Provenance requires that 3 BIOS ROMs are installed. The 3 files required are:
+### Sega CD / Mega CD
+| Filename | Region |
+| -------- | ------ |
+| `bios_CD_U.bin` | US     |
+| `bios_CD_E.bin` | Europe |
+| `bios_CD_J.bin` | Japan  |
 
-| BIOS Name / Version | Region | Filename | MD5 Hash |
-| ------------------- | ------ | -------- | -------- |
-| SCPH-5500 / v3.0J | Japan  | `scph5500.bin` | `8dd7d5296a650fac7319bce665a6a53c` |
-| SCPH-5501 / v3.0A | USA    | `scph5501.bin` | `490f666e1afb15b7362b406ed1cea246` |
-| SCPH-5502 / v3.0E | Europe | `scph5502.bin` | `32736f17079d0b2b7024407c39bd3050` |
+<sup>&nbsp; All 3 BIOS are required.</sup>
 
-### Importing
+
+### Sony PlayStation
+| Filename | BIOS Name / Version | Region | MD5 Hash |
+| -------- | ------------------- | ------ | -------- |
+| `scph5500.bin` | SCPH-5500 / v3.0J | Japan  | `8dd7d5296a650fac7319bce665a6a53c` |
+| `scph5501.bin` | SCPH-5501 / v3.0A |  USA   | `490f666e1afb15b7362b406ed1cea246` |
+| `scph5502.bin` | SCPH-5502 / v3.0E | Europe | `32736f17079d0b2b7024407c39bd3050` |
+
+<sup>&nbsp; All 3 BIOS are required for the mednafen core.</sup>
+
+
+## Importing
 BIOS files are imported exactly the same as ROMs: [Importing ROMs][importing-roms]
 
-#
-
-<sub>If you're sure they're the correct files but they still do not Import, you can manually [upload][importing-roms-uploading] them into `/BIOS/com.provenance.[system]/` via [WebUI][importing-roms-webui] or [WebDav][importing-roms-webdav].</sub><br>
+<sub>Alternatively, BIOS files can be force [uploaded][importing-roms-uploading] manually into `/BIOS/com.provenance.[system]` via [WebUI][importing-roms-webui] or [WebDav][importing-roms-webdav].</sub><br>
