@@ -21,13 +21,14 @@
 
 <!------------------------------>
 
-Some emulator cores require BIOS files to play.
+Some emulator cores require BIOS files in order to play.
 - ✅&nbsp; **[Systems](#systems)** requiring BIOS
 - ℹ️&nbsp; **[Specifications](#specifications)** per System
+- 🛃&nbsp; **[Importing](#importing)** BIOS files
 
 ----
 
-<sup>⚠️&nbsp; Without BIOS files certain systems will not work.</sup><br>
+<sup>⚠️&nbsp; DO NOT ask us where to obtain BIOS files. Distributing BIOS files violates copyright law.</sup><br>
 
 ### Systems
  
@@ -85,3 +86,14 @@ Some emulator cores require BIOS files to play.
 
 
 ## Sony PlayStation
+Playstation support in Provenance requires that 3 BIOS ROMs are installed. The 3 files required are:
+
+| BIOS Name / Version | Region | Filename | MD5 Hash |
+| ------------------- | ------ | -------- | -------- |
+| SCPH-5500/v3.0J | Japan  | `scph5500.bin` | `8dd7d5296a650fac7319bce665a6a53c` |
+| SCPH-5501/v3.0A | USA    | `scph5501.bin` | `490f666e1afb15b7362b406ed1cea246` |
+| SCPH-5502/v3.0E | Europe | `scph5502.bin` | `32736f17079d0b2b7024407c39bd3050` |
+
+You will need to obtain copies of these BIOS ROMs by yourself, they cannot be distributed here for copyright reasons.
+
+<sub>If you're sure they're the correct files but they still do not auto import, you can manually copy them into `/BIOS/com.provenance.psx/` yourself.</sub><br>
