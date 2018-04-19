@@ -8,6 +8,10 @@
 [customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 
+[importing-roms-uploading]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs#uploading
+[importing-roms-webui]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs#web-server-ui
+[importing-roms-webdav]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs#webdav-clients
+
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
 
@@ -90,10 +94,13 @@ Playstation support in Provenance requires that 3 BIOS ROMs are installed. The 3
 
 | BIOS Name / Version | Region | Filename | MD5 Hash |
 | ------------------- | ------ | -------- | -------- |
-| SCPH-5500/v3.0J | Japan  | `scph5500.bin` | `8dd7d5296a650fac7319bce665a6a53c` |
-| SCPH-5501/v3.0A | USA    | `scph5501.bin` | `490f666e1afb15b7362b406ed1cea246` |
-| SCPH-5502/v3.0E | Europe | `scph5502.bin` | `32736f17079d0b2b7024407c39bd3050` |
+| SCPH-5500 / v3.0J | Japan  | `scph5500.bin` | `8dd7d5296a650fac7319bce665a6a53c` |
+| SCPH-5501 / v3.0A | USA    | `scph5501.bin` | `490f666e1afb15b7362b406ed1cea246` |
+| SCPH-5502 / v3.0E | Europe | `scph5502.bin` | `32736f17079d0b2b7024407c39bd3050` |
 
-You will need to obtain copies of these BIOS ROMs by yourself, they cannot be distributed here for copyright reasons.
+### Importing
+BIOS files are imported exactly the same as ROMs: [Importing ROMs][importing-roms]
 
-<sub>If you're sure they're the correct files but they still do not auto import, you can manually copy them into `/BIOS/com.provenance.psx/` yourself.</sub><br>
+#
+
+<sub>If you're sure they're the correct files but they still do not Import, you can manually [upload][importing-roms-uploading] them into `/BIOS/com.provenance.[system]/` via [WebUI][importing-roms-webui] or [WebDav][importing-roms-webdav].</sub><br>
