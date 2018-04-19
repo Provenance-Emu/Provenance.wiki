@@ -4,6 +4,7 @@
 [formatting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs
 [importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/jasarien/Provenance/wiki/Restoring-Files
+[bios-requirements]: https://github.com/jasarien/Provenance/wiki/BIOS-Requirements
 [customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
 [issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
@@ -24,34 +25,20 @@ Before posting new issues, we ask you to please read up on [Issues Usage][issues
 
 
 
-<br> [Installing][installing]
------------------------------
-
-[Formatting ROMs][formatting-roms]
------------------------------
-
-[Importing ROMs][importing-roms]
------------------------------
-
-[Customizing ROMs][customizing-roms]
------------------------------------
-
-[Restoring Files][restoring-files]
-----------------------------------
-
-Core-Specific Instructions
---------------------------
-
-- **[Sega CD/MegaCD (SCD/SMCD)](https://github.com/jasarien/Provenance/wiki/Instructions:-Sega-CD-MegaCD)**
-- **[Nintendo Famicom Disk System (FDS)](https://github.com/jasarien/Provenance/wiki/Instructions:-Famicom-Disk-System)**
-- **[Sony PlayStation (PS1)](https://github.com/jasarien/Provenance/wiki/Instructions:-PlayStation)**
-- **[Nintendo 64 (N64): High Resolution Textures](https://github.com/jasarien/Provenance/wiki/Instructions:-N64:-High-Resolution-Textures)**
+### <br> [Installing][installing]
+### [BIOS Requirements][bios-requirements]
+### [Formatting ROMs][formatting-roms]
+### [Importing ROMs][importing-roms]
 
 #
 
-### [Issues Usage][issues-usage]
+### [Customizing ROMs][customizing-roms]
+### [Restoring Files][restoring-files]
 
-### [Release Roadmap][releases-roadmap]
+#
+
+#### [Issues Usage][issues-usage]
+#### [Release Roadmap][releases-roadmap]
 
 #
 
