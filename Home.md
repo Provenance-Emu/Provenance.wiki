@@ -35,10 +35,9 @@ Before posting new issues, we ask you to please read up on [Issues Usage][issues
 ### [Customizing ROMs][customizing-roms]
 ### [Restoring Files][restoring-files]
 
-#
+----
 
-#### [Issues Usage][issues-usage]
-#### [Release Roadmap][releases-roadmap]
+**[Issues Usage][issues-usage]**  &nbsp;|&nbsp;  **[Release Roadmap][releases-roadmap]**
 
 #
 
