@@ -24,10 +24,10 @@
 
 
 #### Installation Options:
-- [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · with _our_ pre-built .ipa (releases *only*)
+- [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · using _official_ pre-built .ipa (releases *only*)
 - [▶️](#building)&nbsp; **[Building](#building)** · from source, Xcode (releases and betas)
 
-<sub>Side-loading from 3rd party sources ***is not supported***</sub><br> 
+<sub>Side-loading from 3rd party sources ***is not*** supported.</sub><br> 
 <sub><a id="requirements-footnote"></a>**Requires** _free_ [Apple Developer][apple-developer-account] account, but code-signing provisioning expires every 7 days.</sub><br> 
 <sup>…You will have to re-sign/re-build.</sup><br>
 
