@@ -180,6 +180,8 @@ Archiving
 ### Windows
 *(coming soon…)*
 
+<sup>⚠️&nbsp; Loose files *only*. DO NOT contain folder(s) within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
+
 ----
 
 Batching
