@@ -23,7 +23,7 @@ To avoid any issues with [Importing ROMs][importing-roms], check to make sure yo
   - [ROM Archives](#rom-archives)
   - [Multi-file ROMs](#multi-file-roms)
   - [Multi-disc Games](#multi-disc-games)
-- 📦&nbsp; **[Archiving](#batching)**
+- 📦&nbsp; **[Archiving](#archiving)**
 - ⏩&nbsp; **[Batching](#batching)** · *batch renaming and (re)archiving*
   - [Mac](#mac)
   - [Windows](#windows)
