@@ -147,7 +147,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 
 
 #### <a id="troubleshooting-alt"></a>💢&nbsp; Troubleshooting:
-- Multiple ROMs from 1 archive? You may be using a Region Pack ROMset, meaning more than one version of the same ROM is in your archive. Unarchive the set, isolate single region ROM file(s), [[re-archive][archiving], and…] re-import the single region ROM, individually.
+- Multiple ROMs from one archive? You may be using a Region Pack ROMset, meaning more than one version of the same ROM is in your archive. Unarchive the set, isolate single region ROM file(s), [[re-archive][archiving], and…] re-import the single region ROM, individually.
 
 #### <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
 - Sometimes _loose_ `.bin` for CD-based game files are picked up as Sega Genesis/MegaDrive ROMs. Please refer to [Multi-file ROMs][multi-file-roms] and [Multi-disc Games][multi-disc-games] (v1.4).
