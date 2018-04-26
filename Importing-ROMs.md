@@ -9,6 +9,7 @@
 [multi-file-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs#multi-disc-games
 [multi-disc-games]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs#multi-disc-games
 [customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
+[archiving]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs#archiving
 
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
@@ -48,6 +49,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 
 ------
 
+<sup>💢&nbsp; If you run into any problems, check out [Troubleshooting](#troubleshooting-alt).</sup><br>
 <sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Importing ROMs, and read [Issues Usage][issues-usage] _before_ posting a new one.</sup><br>
 
 
@@ -138,10 +140,13 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 <sub>(if the folder doesn't exist inside `Documents`, create it)</sub><br>
 4. Drag your ROMs into the `roms` (v1.4) or `Imports` (v1.5) folder. Done.
 
-<sub>¹ [Restoring][restoring-files] files (ROMs, saves, cover art) is usually supported in these apps…</sub>
+<sub>¹ [Restoring][restoring-files] files (ROMs, saves, cover art) is usually supported in these apps…</sub><br>
 
-&nbsp;
 ----
+
+
+#### <a id="troubleshooting-alt"></a>💢&nbsp; Troubleshooting:
+- Multiple ROMs from 1 archive? You may be using a Region Pack ROMset, meaning more than one version of the same ROM is in your archive. Unarchive the set, isolate single region ROM file(s), [[re-archive][archiving], and…] re-import the single region ROM, individually.
 
 #### <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
 - Sometimes _loose_ `.bin` for CD-based game files are picked up as Sega Genesis/MegaDrive ROMs. Please refer to [Multi-file ROMs][multi-file-roms] and [Multi-disc Games][multi-disc-games] (v1.4).
