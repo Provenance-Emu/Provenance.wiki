@@ -140,7 +140,8 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 <sub>(if the folder doesn't exist inside `Documents`, create it)</sub><br>
 4. Drag your ROMs into the `roms` (v1.4) or `Imports` (v1.5) folder. Done.
 
-<sub>¹ [Restoring][restoring-files] files (ROMs, saves, cover art) is usually supported in these apps…</sub><br>
+<sub>¹ [Restoring][restoring-files] files (ROMs, saves, cover art) is usually supported in these apps…</sub>
+<br><br>
 
 ----
 
