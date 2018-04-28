@@ -22,6 +22,19 @@
 
 <!------------------------------>
 
+Installing & Updating
+---------------------
+
+- [⬇️](#installing)&nbsp; **[Installing](#installing)** · initial installation
+- [🔄](#updating)&nbsp; **[Updating](#updating)** · update existing installation
+
+----
+<sup>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sup><br>
+<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Installation, and read [Issues Usage][issues-usage] before posting a new one.</sup><br>
+
+
+Installing
+----------
 
 #### Installation Options:
 - [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · using _official_ pre-built .ipa (releases *only*)
@@ -29,7 +42,7 @@
 
 <sub>Side-loading from 3rd party sources ***is not*** supported.</sub><br> 
 <sub><a id="requirements-footnote"></a>**Requires** _free_ [Apple Developer][apple-developer-account] account, but code-signing provisioning expires every 7 days.</sub><br> 
-<sup>…You will have to re-sign/re-build.</sup><br>
+<sup>…You will have to re-sign/re-build.</sup>
 
 #
 
@@ -37,20 +50,15 @@
 - **[Enable Spotlight Searching](#advanced-features-full)** · for iOS
 - **[Enable TopShelf](#advanced-features-full)** · for tvOS
 
-<sub><a id="advanced-requirements-footnote"></a> **Requires** _paid_ [Apple Developer][apple-developer-account] account</sub><br>
+<sub><a id="advanced-requirements-footnote"></a> **Requires** _paid_ [Apple Developer][apple-developer-account] account</sub><br><br>
 
-----
-<sup>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sup><br>
-<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Installation, and read [Issues Usage][issues-usage] before posting a new one.</sup><br>
-
-
-<br>Side-Loading
+Side-Loading
 ================
 
 Pre-built .ipa releases are available via [Releases](https://github.com/jasarien/Provenance/releases) and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/).° ([Instructions][cydia-impactor-tutorial])
 
 <sub>° Free [Apple iOS Developer][apple-developer-account] account is still required at a minimum.</sub><br>
-<sup>Side-loading from 3rd party sources ***is not supported***</sup><br> 
+<sup>Side-loading from 3rd party sources ***is not supported***.</sup><br> 
 
 <br>Building
 ============
