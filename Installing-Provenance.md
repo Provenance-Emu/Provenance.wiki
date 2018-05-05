@@ -5,8 +5,11 @@
 [importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 [customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
+[virtualizing-macos]: https://github.com/Provenance-Emu/Provenance/wiki/Virtualizing-macOS
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
+
+[troubleshooting-compilation]: https://github.com/jasarien/Provenance/wiki/Troubleshooting-Compilation-Problems
 
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
@@ -63,7 +66,7 @@ Pre-built .ipa releases are available via [Releases](https://github.com/jasarien
 <br>Building
 ============
 
-_Problems building? See the [Troubleshooting Compilation Problems](https://github.com/jasarien/Provenance/wiki/Troubleshooting-Compilation-Problems) page._
+_Problems building? See the [Troubleshooting Compilation Problems][troubleshooting-compilation]._
 
 ### Build from Source:
 1. **[Get Source](#get-source)**
@@ -72,7 +75,8 @@ _Problems building? See the [Troubleshooting Compilation Problems](https://githu
 
 #### <a id="building-requirements-footnote"></a>Requirements:
 
-- macOS 10.13+
+- macOS 10.13+ 
+  - on a Mac, Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos])
 - [Xcode][apple-xcode] 9.3+
 - iOS 10+ / tvOS 10+ SDKs
 - Free [Apple Developer Account](http://developer.apple.com)
