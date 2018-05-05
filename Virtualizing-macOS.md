@@ -18,7 +18,7 @@ Windows
 - VMWare (Virtual Workstation)
 - Virtual copy of macOS
   - Includes 5 files: `.nvram`, `.vmdk`, `.vmsd`, `.vmx`, `.vmxf` (keep all files in same folder)
-  - macOS High Sierra (any copy of macOS will do, but will need to be updated to after install)
+  - macOS High Sierra · *(any copy of macOS will do, but will need to be updated to after install)*
 
 ## Setup
 
