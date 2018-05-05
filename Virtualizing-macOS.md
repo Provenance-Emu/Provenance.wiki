@@ -26,9 +26,7 @@ Windows
 3. Setup a new virtual machine…
     - Select File → New Virtual Machine for install wizard *or…*
     - Select `.vmx` file of your Virtual Disk files mantually through File → Open
-4. When a new tab is created for your macOS (you should see Home tab, My Computer tab, then OS tab),
-the options under are a Power and Edit option.  Before you power on, we will need to change
-some things in 'Edit virtual machine settings':
+4. Before powering, sertup `Power and Edit` option:  
     1. Set memory for at least 2GB, 4GB is adequate. Hard Disk should be at least 150 GB
     2. Select USB Controller and set USB Compatibility to 2.0 (required or it will not detect your iPhone, even if you have USB 3.0) and enable all of the options underneath:
          1. ☑️ Automatically connect new USB devices 
