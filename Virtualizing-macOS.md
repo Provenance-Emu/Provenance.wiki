@@ -28,7 +28,7 @@ Windows
     - Select `.vmx` file of your Virtual Disk files mantually through File → Open
 4. Before powering, sertup `Power and Edit` option:  
     1. Set memory for at least 2GB, 4GB is adequate. Hard Disk should be at least 150 GB
-    2. Select USB Controller and set USB Compatibility to 2.0 (required or it will not detect your iPhone, even if you have USB 3.0) and enable all of the options underneath:
+    2. Select USB Controller and set USB Compatibility to 2.0 (required or it will not detect your iPhone, even if you have USB 3.0) and enable these options:
          1. ☑️ Automatically connect new USB devices 
          2. ☑️ Show all USB input devices
          3. ☑️ Share Bluetooth devices with the virtual machine. 
