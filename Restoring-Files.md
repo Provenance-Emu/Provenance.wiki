@@ -3,7 +3,7 @@ ROUGH DRAFT
 ```
 If you are moving from v1.4 to v1.5b (beta, changing your Bundle ID, or upgrading beta builds that have undergone database changes which require the app to be clean installed, you will need to backup your save games and ROMs or you will lose them all 
 
-⚠️ DO NO rely on the beta as your main playing build - to install the beta beside a stable release at the same time, use a different BundleID.
+⚠️ DO NOT rely on the beta as your main playing build - to install the beta beside a stable release at the same time, use a different BundleID.
 
 At the moment exporting or restoring files such can only be done manually…
 
