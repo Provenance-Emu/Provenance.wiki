@@ -16,7 +16,7 @@ At the moment exporting or restoring files such can only be done manually…
 4. After replacing Provenance… Manually place your files back the way you found them (you may have to recreate folder structures or let them be recreated).
     - You should probably open your game at least once and save a state so it creates its base folders.
 5. After placing your files into the new folder structure, you [may] need to Build the app over itself once more in order for them to be migrated into new structure properly at buildtime
-    - When complete, these migrated Save States
+    - When complete, these migrated Save States will not have screenshots as the new ones do, etc…
 
 <sub>⚠️ DO NOT manually place the ROMs files themselves, in case they are not detected and added to database. Use `Imports` folder to re-import your ROM library (this might actually work now, but fair warning of uncertainty).</sub><br>
 
