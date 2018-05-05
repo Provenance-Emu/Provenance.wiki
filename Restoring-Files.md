@@ -18,7 +18,7 @@ At the moment exporting or restoring files such can only be done manually…
 5. After placing your files into the new folder structure, you [may] need to Build the app over itself once more in order for them to be migrated into new strcture properly at buildtime
     - When complete, these migrated Save States
 
-⚠️ DO NOT manually place the ROMs files themselves, in case they are not detected and added to database. Use `Imports` folder to re-import your ROM library (this might actually work now, but fair warning of uncertainty).
+<sub>⚠️ DO NOT manually place the ROMs files themselves, in case they are not detected and added to database. Use `Imports` folder to re-import your ROM library (this might actually work now, but fair warning of uncertainty).</sub><br>
 
 
 <sub>ROUGH DRAFT ··· Follow the [Doc Updates](https://github.com/Provenance-Emu/Provenance/projects/7) project for status</sub>
