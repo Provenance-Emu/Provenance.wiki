@@ -284,6 +284,12 @@ https://github.com/lkzhao/Hero
 <img src="https://cdn.rawgit.com/lkzhao/Hero/ebb3f2c/Resources/defaultAnimations.svg"/>
 <img src="https://cdn.rawgit.com/lkzhao/Hero/ebb3f2c/Resources/defaultAnimations2.svg"/>
 
+### SearchTextField
+UITextField subclass with autocompletion suggestions list<br/>
+https://github.com/apasccon/SearchTextField<br/>
+<img src="https://raw.githubusercontent.com/apasccon/SearchTextField/master/Example/SearchTextField/SearchTextField_Demo.gif"  width="40%" height="40%">
+
+
 ## GitHub Templates
 https://github.com/devspace/awesome-github-templates
 https://github.com/angular-translate/angular-translate/blob/master/.github/PULL_REQUEST_TEMPLATE.md
