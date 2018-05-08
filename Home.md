@@ -27,14 +27,14 @@ Before posting new issues, we ask you to please read up on [Issues Usage][issues
 
 
 ## Installation and Usage
-### <br> [Installing][installing]
+### [Installing][installing]
 ### [BIOS Requirements][bios-requirements]
 ### [Formatting ROMs][formatting-roms]
 ### [Importing ROMs][importing-roms]
 
 ## <br> Advanced Usage
 
-### <br> [Customizing ROMs][customizing-roms]
+### [Customizing ROMs][customizing-roms]
 ### [Restoring Files][restoring-files]
 
 ## <br> Help
