@@ -30,7 +30,7 @@ _Before_ posting new issues or asking the team or community, please check these 
 🗯 If you still cannot find the answers you're looking for… you may ask for [help][discord-help] on our Discord.
 
 ## Why does Provenance not install?
-Make sure you follow _each_ and _every_ step when [Installing Provenance][installing]. **Do not** skip anything or make any assumptions. If stuck, refer to [Troubleshooting][installing-troubleshooting]. If still stuck…ask for [help][discord-help] on our Discord.
+Make sure you follow _each_ and _every_ step when [Installing][installing]. **Do not** skip anything or make any assumptions. If stuck, refer to [Troubleshooting][installing-troubleshooting]. If still stuck…ask for [help][discord-help] on our Discord.
 
 ## Where can I get ROMs, or BIOS?
 Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Beyond this you are on your own. 
