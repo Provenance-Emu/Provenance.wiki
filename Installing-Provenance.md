@@ -15,6 +15,7 @@
 [discord-help]: https://discord.gg/NhzgrXh
 
 [apple-developer-account]: https://developer.apple.com/programs/
+[apple-id]: https://appleid.apple.com/
 [cydia-impactor-tutorial]: https://goo.gl/XYmnuP
 [apple-xcode]: https://itunes.apple.com/us/app/xcode/id497799835
 [apple-ports]: https://support.apple.com/en-us/HT201736
@@ -62,15 +63,14 @@ Pre-built .ipa releases are available via [Releases](https://github.com/jasarien
 
 <sub>° Free [Apple iOS Developer][apple-developer-account] account is still required at a minimum.</sub><br>
 <sup>Side-loading from 3rd party sources ***is not supported***.</sup><br> 
+<sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 <br>Building
 ============
 
-_Problems building? See the [Troubleshooting Compilation Problems][troubleshooting-compilation]._
-
 ### Build from Source:
 1. **[Get Source](#get-source)**
-2. **[Build to Device](#build-source)** (Xcode)
+2. **[Build Source](#build-source)** building to device (Xcode)
 3. (Optional) **[Enable Advanced Features](#advanced-features)**
 
 #### <a id="building-requirements-footnote"></a>Requirements:
@@ -87,7 +87,7 @@ _Problems building? See the [Troubleshooting Compilation Problems][troubleshooti
 
 <sub>¹ Depends on which [ports][apple-ports] you have.</sub><br>
 <sup>² USB ports have been discontinued on Apple TV 4K+, and will have to be [paired to Xcode over WiFi](http://www.redmondpie.com/how-to-wirelessly-connect-apple-tv-4k-to-xcode-on-mac/).</sup><br>
-
+<sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 <br>Get Source
 --------------
@@ -175,7 +175,7 @@ The simplest way to get the source is to download the .zip directly to your comp
     - If no signing identities are found, just press `Fix it` and re-build.
 9. Provenance will compile and run on your iOS device. Stop. _Done._
 
-<sub>If errors: missing files, or unable to find built products, please ensure your build location is set to Xcode's default in Xcode → Preferences → Locations.</sub><br>
+<sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 #
 
@@ -257,26 +257,45 @@ git submodule update --init --recursive
 
 <sub>° If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
 
-<br><br>
-
-
 ----
+<br>
 
-#### <a id="troubleshooting-alt"></a>💢&nbsp; Troubleshooting:
-- Stuttering sound or app lag probably means you built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, Re-build using `Provenance-Release` option in Xcode.
-- `—application-identifier entitlement does not match…` This means need to match the Bundle ID on the existing installation from your previous side-load or build on your device. If you don't know it, or used a 3rd party web-sign (unsupported), we recommend you [backup your files][restoring-files], delete the app and try to [clean-install](#installation-options).
-- Seeing double? When updating, you have to use the _same_ Bundle ID as your original build or you'll end up with a double installation..
-- If you used to have a free Safari Developer Account which is no longer supported by Apple, you have two options: 1) Upgrade to a paid Apple Developer account. 2) Use a different Apple ID that is not an expired and deprecated Safari Developer account.
-- If you are side-loading and using 2-Factor Authentication, you will need to go to Apple ID settings at apple.com and make a key and save it for use in Cydia Impactor, type it verbatim.
+## <a id="troubleshooting-alt"></a>💢&nbsp; Troubleshooting:
+If you are having trouble building or side-loading the app, check for your issue here or below in Known Issues.
+
+### Unable to code-sign / install…
+- Change the Bundle IDs of the app targets and extensions, as described in [Build Source](#build-source) steps.
+
+### Can't install after changing fork / pulling…
+- Check the Bundle IDs haven't been reset to the projects defaults.
+- If not, select your team drop down and reselect your team / name. Sometimes Xcode gets out of sync with the identity being used after a merge / pull / branch change, especially in the extension targets.
+
+### Stuttering sound or lag
+- This probably means you built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, Re-build using `Provenance-Release` option in Xcode.
+
+### Side-loading cannot authenticate
+- If using 2-Factor Authentication, you will need to go to [Apple ID][apple-id] settings and make a key and save it for use in Cydia Impactor, type it verbatim.
+
+#### `—application-identifier entitlement does not match…`
+- This means need to match the Bundle ID on the existing installation from your previous side-load or build on your device. If you don't know it, or used a 3rd party web-sign (unsupported), we recommend you [backup your files][restoring-files], delete the app and try to [clean-install](#installation-options).
+
+### Unsupported arch
+- You are probably trying to build for a 32-bit device. Provenance only support 64bit devices at this time.  as only mupen64plus requires 64-bit at this time, try this as a **workaround**: Remove the mupen64plus framework from the apps `Embed` and `Link` stages and from the `Build → Targets` list in the `Edit Scheme…` settings.
+
+### Duplicate app
+- If app installs or updates as a duplicate app instead of updating existing installation, you need delete it and  use the _same_ Bundle ID as your original build or you'll end up with a double installation…
+
+<br>
+
+## <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
+### Safari Developer Account?
+- If you used to have a free Safari Developer Account which is no longer supported by Apple, you have two options: 
+  1) Upgrade to a paid Apple Developer account. 
+  2) Use a different Apple ID that is not an expired and deprecated Safari Developer account.
+
+---
 
 🗯 If you are still stuck ask for [help][discord-help] on our Discord.
-
-#
-
-#### <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
-…coming.
-
-
 
 <!--- Ref Icons ---------------->
 [github-destkop-21x17]: https://user-images.githubusercontent.com/3118097/37563567-dbbdcc18-2a40-11e8-9746-aebb621cc4c5.png
