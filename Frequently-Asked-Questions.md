@@ -16,7 +16,7 @@
 [twitter]: https://twitter.com/provenanceapp
 
 <!------------------------------>
-Please check these Frequently Asked Questions or search the `💢 Troubleshooting` and `⚠️ Known Issues` sub-sections of the wikis _before_ posting new issues or asking the team or community.
+_Before_ posting new issues or asking the team or community, please check these Frequently Asked Questions or search the `💢 Troubleshooting` and `⚠️ Known Issues` sub-sections of the wikis.
 
 🗯 If you still cannot find the answers you're looking for… you may ask for [help][discord-help] on our Discord.
 
