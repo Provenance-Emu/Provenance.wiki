@@ -19,6 +19,7 @@
 [cydia-impactor-tutorial]: https://goo.gl/XYmnuP
 [apple-xcode]: https://itunes.apple.com/us/app/xcode/id497799835
 [apple-ports]: https://support.apple.com/en-us/HT201736
+[atv4k-xcode]: http://www.redmondpie.com/how-to-wirelessly-connect-apple-tv-4k-to-xcode-on-mac/
 
 [master-zip]: https://github.com/Provenance-Emu/Provenance/archive/master.zip
 [dev-branch]: https://github.com/Provenance-Emu/Provenance/tree/develop
@@ -83,10 +84,10 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 - Connections:
   - iPhone / iPad: Lightning → USB-A / USB-C cable¹
   - Apple TV 4: USB-C → USB-C / USB-C cable¹
-  - Apple TV 4K: WiFi² ([Instructions](http://www.redmondpie.com/how-to-wirelessly-connect-apple-tv-4k-to-xcode-on-mac/))
+  - Apple TV 4K: WiFi² ([Instructions][atv4k-xcode])
 
 <sub>¹ Depends on which [ports][apple-ports] you have.</sub><br>
-<sup>² USB ports have been discontinued on Apple TV 4K+, and will have to be [paired to Xcode over WiFi](http://www.redmondpie.com/how-to-wirelessly-connect-apple-tv-4k-to-xcode-on-mac/).</sup><br>
+<sup>² USB ports have been discontinued on Apple TV 4K+, and will have to be [paired to Xcode over WiFi][atv4k-xcode].</sup><br>
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 <br>Get Source
@@ -105,7 +106,7 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 ### Clone
 
 #### Terminal
-1. (Optional) In Terminal: Navigate to the directory you want to install Provenance into with `cd [path]`<br> 
+1. (Optional) In Terminal: Choose an install directory with `cd [path]`<br> 
   <sup>(alternatively, you can drag and drop a folder on to Terminal after `cd` if do not know how to get the directory path)</sup><br> 
 2. Download Provenance with `git clone https://github.com/Provenance-Emu/Provenance.git`
 4. Navigate to the directory with `cd Provenance`
