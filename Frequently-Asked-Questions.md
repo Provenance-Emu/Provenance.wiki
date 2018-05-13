@@ -41,7 +41,10 @@ This is usually due to one of the following reasons…
   - [Side-load][installing-sideloading] using the same Apple ID used previously.
   - [Build][installing-building] over the app using the same Bundle IDs used previously.
   - [Upgrade][apple-developer-account] to a paid Apple developer account and use the app indefinitely.
-- You were using an unsupported 3rd party build of the app and Apple revoked the provisioning profile as it violates their terms of use.
+- You were using an unsupported 3rd party build of the app and Apple revoked the provisioning profile as it violates their terms of use. You should…
+  1. Delete the 3rd-party app and any profiles they may have installed.
+  2. Boycott them (stop using, sharing, or supporting their sites).
+  3. Re-install from the *official* source *only:* [Installing Provenance][installing]
 
 ⚠️ If using beta this could be a bug… check the open [Issues][issues], specifically labelled: [`crash`][issues-crash]
 
