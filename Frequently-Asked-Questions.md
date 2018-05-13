@@ -44,7 +44,7 @@ Due to copyright law, we cannot share ROMs or where to obtain them. You are lega
 - If [building from source][installing-building], you don't technically need a Mac, just macOS. Using a custom built Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos]) with macOS would suffice. If these are not an option, side-load the current release or wait for the next release (beta is build _only_).
 
 ## Can I install without a computer?
-Currently there ***is not a safe method*** for you install the app to your device(s) from the internet via web-signing.
+Currently, there ***is not a safe method*** for you install the app to your device(s) from the internet via web-signing—any 3rd party sites hosting the app are not approved nor endorsed by the Provenance team. **Do not use them.**
 
 ## Why is the app crashing at launch?
 This is usually due to one of the following reasons…
