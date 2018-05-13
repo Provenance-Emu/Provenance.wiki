@@ -28,7 +28,7 @@ Make sure you follow _each_ and _every_ step when [Installing Provenance][instal
 ## Where can I get ROMs, or BIOS?
 Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Beyond this you are on your own. 
 
-🚫 **DO NOT** ask us or the community where where to obtain ROMs or BIOS files.
+🚫 **DO NOT** ask us or the community where to obtain ROMs or BIOS files.
 
 ## App is crashing at launch
 This is usually due to one of the following reasons…
