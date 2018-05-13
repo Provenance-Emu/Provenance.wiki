@@ -70,7 +70,7 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 
 ### Build from Source:
 1. **[Get Source](#get-source)**
-2. **[Build Source](#build-source)** building to device (Xcode)
+2. **[Build Source](#build-source)** to device (Xcode)
 3. (Optional) **[Enable Advanced Features](#advanced-features)**
 
 #### <a id="building-requirements-footnote"></a>Requirements:
@@ -140,9 +140,10 @@ The simplest way to get the source is to download the .zip directly to your comp
 2. [Continue…](#build-source)
 
 --->
-
+<!---
 <sub>&nbsp; **Contributors:** Alternatively, you could build the [develop][dev-branch] or feature [branches][branches], but is unsupported.</sub><br>
 <sup>&nbsp; ***Do not*** post new issues for these unless submitting PRs or beta-testing.</sup><br>
+--->
 <sub>&nbsp; ⚠️&nbsp; If building from a dev or feature branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
 <sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
 
