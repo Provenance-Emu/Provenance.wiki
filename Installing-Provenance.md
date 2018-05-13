@@ -281,7 +281,7 @@ If you are having trouble building or side-loading the app, check for your issue
 - If not, select your team drop down and reselect your team / name. Sometimes Xcode gets out of sync with the identity being used after a merge / pull / branch change, especially in the extension targets.
 
 ### Stuttering sound or lag
-- This probably means you built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, Re-build using `Provenance-Release` option in Xcode.
+- This probably means you built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, Re-build using `Provenance-Release` (iOS) or `ProvenanceTV-Release` (tvOS) option in Xcode.
 
 ### Side-loading cannot authenticate
 - If using 2-Factor Authentication, you will need to go to [Apple ID][apple-id] settings and make a key and save it for use in Cydia Impactor, type it verbatim.
