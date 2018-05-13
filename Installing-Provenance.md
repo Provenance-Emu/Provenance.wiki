@@ -6,10 +6,10 @@
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 [customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
 [virtualizing-macos]: https://github.com/Provenance-Emu/Provenance/wiki/Virtualizing-macOS
+[releases]: https://github.com/Provenance-Emu/Provenance/releases
+
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
-
-[troubleshooting-compilation]: https://github.com/jasarien/Provenance/wiki/Troubleshooting-Compilation-Problems
 
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
@@ -58,7 +58,7 @@ Installing
 Side-Loading
 ================
 
-Pre-built .ipa releases are available via [Releases](https://github.com/jasarien/Provenance/releases) and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/).° ([Instructions][cydia-impactor-tutorial])
+Pre-built .ipa releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/).° ([Instructions][cydia-impactor-tutorial])
 
 <sub>° Free [Apple iOS Developer][apple-developer-account] account is still required at a minimum.</sub><br>
 <sup>Side-loading from 3rd party sources ***is not supported***.</sup><br> 
