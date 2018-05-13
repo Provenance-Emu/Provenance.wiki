@@ -38,7 +38,7 @@ This is usually due to one of the following reasons…
   - Upgrade to a paid Apple developer and use the app indefinitely.
 - You were using an unsupported 3rd party build of the app and Apple revoked the provisioning profile as it violates their terms of use.
 
-⚠️ If using the current beta this could be a bug… Please check the open [Issues][issues], and specifically the ones labelled: [`crash`][issues-crash]
+⚠️ If using beta this could be a bug… check the open [Issues][issues], specifically labelled: [`crash`][issues-crash]
 
 ## Why is the app running slow?
 - Make sure you have the `-Release` profile selected when [building from source](https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance#build-source)
