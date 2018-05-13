@@ -10,6 +10,8 @@
 [releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
 [installing-troubleshooting]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance/#troubleshooting-alt
 [faq]: https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions
+[issues]: https://github.com/Provenance-Emu/Provenance/issues
+[issues-crash]: https://github.com/Provenance-Emu/Provenance/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Acrash
 
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
@@ -27,6 +29,16 @@ Make sure you follow _each_ and _every_ step when [Installing Provenance][instal
 Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Beyond this you are on your own. 
 
 🚫 **DO NOT** ask us or members of our community where where to obtain ROMs or BIOS ROM files.
+
+## App is crashing at launch
+This is usually due to one of the following reasons…
+- You are using a free Apple developer account, which requires you to re-sign every 7 days. You can…
+  - Side-load using the same AppleID used previously.
+  - Build over the app using the same Bundle IDs used previously.
+  - Upgrade to a paid Apple developer and use the app indefinitely.
+- You were using an unsupported 3rd party build of the app and Apple revoked the provisioning profile as it violates their terms of use.
+
+⚠️ If using the current beta this could be a bug… Please check the open [Issues][issues], and specifically the ones labelled: [`crash`][issues-crash]
 
 ## Why is the app running slow?
 - Make sure you have the `-Release` profile selected when [building from source](https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance#build-source)
