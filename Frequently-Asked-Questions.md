@@ -38,8 +38,8 @@ Due to copyright law, we cannot share ROMs or where to obtain them. You are lega
 🚫 **DO NOT** ask us or the community where to obtain ROMs or BIOS files.
 
 ## What if I don't have a Mac?
-- You don't need a Mac if you are [side-loading][installing-sideloading] a [Release][releases], which is cross-platform.
-- If building from source, you don't technically need a Mac, just macOS. Using a custom built Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos]) with macOS would suffice.
+- You don't need a Mac if you are [side-loading][installing-sideloading] a release, which is cross-platform.
+- If [building from source][installing-building], you don't technically need a Mac, just macOS. Using a custom built Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos]) with macOS would suffice.
 
 ## App is crashing at launch
 This is usually due to one of the following reasons…
