@@ -38,7 +38,7 @@ Due to copyright law, we cannot share ROMs or where to obtain them. You are lega
 🚫 **DO NOT** ask us or the community where to obtain ROMs or BIOS files.
 
 ## What if I don't have a Mac?
-Technically, what you need is macOS, not a Mac. Using a custom built Hackintosh or virtual machine [Virtualizing macOS][virtualizing-macos] with macOS would suffice.
+Technically, what you need is macOS, not a Mac. Using a custom built Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos]) with macOS would suffice.
 
 ## App is crashing at launch
 This is usually due to one of the following reasons…
