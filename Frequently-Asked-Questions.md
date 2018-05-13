@@ -44,7 +44,7 @@ Due to copyright law, we cannot share ROMs or where to obtain them. You are lega
 ## Can I install without a computer?
 Currently there ***is not a safe method*** for you install the app to your device(s) from the internet via web-signing.
 
-## App is crashing at launch
+## Why is the app crashing at launch?
 This is usually due to one of the following reasons…
 - You are using a free Apple developer account, which requires you to re-sign every 7 days. You can…
   - [Side-load][installing-sideloading] using the same Apple ID used previously.
