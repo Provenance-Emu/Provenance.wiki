@@ -105,10 +105,12 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 ### Clone
 
 #### Terminal
-1. In Terminal: `git clone https://github.com/Provenance-Emu/Provenance.git` + Enter
-2. Navigate to the directory with `cd Provenance`
-3. (Provenance 1.5+) `git submodule update --init`
-4. [Continue…](#build-source)
+1. (Optional) In Terminal: Navigate to the directory you want to install Provenance into with `cd [path]`<br> 
+  <sup>(alternatively, you can drag and drop a folder on to Terminal after `cd` if do not know how to get the directory path)</sup><br> 
+2. Download Provenance with `git clone https://github.com/Provenance-Emu/Provenance.git`
+4. Navigate to the directory with `cd Provenance`
+4. (Provenance 1.5+) Install Submodules with `git submodule update --init`
+5. [Continue…](#build-source)
 
 <!----
 #
@@ -144,7 +146,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 <sub>&nbsp; **Contributors:** Alternatively, you could build the [develop][dev-branch] or feature [branches][branches], but is unsupported.</sub><br>
 <sup>&nbsp; ***Do not*** post new issues for these unless submitting PRs or beta-testing.</sup><br>
 --->
-<sub>&nbsp; ⚠️&nbsp; If building from a dev or feature branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
+<sub>&nbsp; ⚠️&nbsp; If building from a dev (beta or feature) branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
 <sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
 
 #
