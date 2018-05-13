@@ -173,11 +173,13 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 ![xcode-snippet-release242x24]
 
-6. Select `Provenance-Release` from the Scheme Menu. 
+6. Select profile from the Scheme Menu.
+    - iOS: `Provenance-Release`
+    - tvOS: `ProvenanceTV-Release`
 7. Connect your device(s) and select in the Device Menu.
 8. Hit the `▶︎` (Run) button.
     - If no signing identities are found, just press `Fix it` and re-build.
-9. Provenance will compile and run on your iOS device. Stop. _Done._
+9. Provenance will compile and run on your iOS device. Hit `◼︎` (Stop). _Done._
 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
