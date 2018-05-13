@@ -18,6 +18,8 @@
 [issues]: https://github.com/Provenance-Emu/Provenance/issues
 [issues-crash]: https://github.com/Provenance-Emu/Provenance/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Acrash
 
+[mupen-core-line34]: https://github.com/Provenance-Emu/Provenance/blob/574f6834573392b57d9b6c5b58d84620844700a8/PVMupen64Plus/MupenGameCore.m#L34
+
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
 [twitter]: https://twitter.com/provenanceapp
@@ -39,7 +41,7 @@ Due to copyright law, we cannot share ROMs or where to obtain them. You are lega
 
 ## What if I don't have a Mac?
 - You don't need a Mac if you are [side-loading][installing-sideloading] a release, which is cross-platform.
-- If [building from source][installing-building], you don't technically need a Mac, just macOS. Using a custom built Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos]) with macOS would suffice. If these are not an option, side-load the current release or wait for the next release (beta is build only).
+- If [building from source][installing-building], you don't technically need a Mac, just macOS. Using a custom built Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos]) with macOS would suffice. If these are not an option, side-load the current release or wait for the next release (beta is build _only_).
 
 ## Can I install without a computer?
 Currently there ***is not a safe method*** for you install the app to your device(s) from the internet via web-signing.
@@ -58,8 +60,8 @@ This is usually due to one of the following reasons…
 ⚠️ If using beta this could be a bug… check the open [Issues][issues], specifically labelled: [`crash`][issues-crash]
 
 ## Why is the app running slow?
-- Make sure you have the `-Release` profile selected when [building from source](https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance#build-source)
-- On older devices, to speed up N64, change `#define FORCE_RICE_VIDEO 0` to `#define FORCE_RICE_VIDEO 1` in [MupenGameCore.m](https://github.com/Provenance-Emu/Provenance/blob/574f6834573392b57d9b6c5b58d84620844700a8/PVMupen64Plus/MupenGameCore.m#L34)
+- You might have built the `Debug` version (the app will be named `Prov Debug` the version is also noted in Settings). Make sure you have the `-Release` profile selected for your device when [building from source][installing-building].
+- On older devices, to speed up N64, change `#define FORCE_RICE_VIDEO 0` to `#define FORCE_RICE_VIDEO 1` in [MupenGameCore.m][mupen-core-line34]
 - All cores should run full speed on any generation Apple TV, or iPhone 7 or newer.
 - Turn off `Smoothing` and `CRT` effects in the application settings.
 - Devices as old as iPad 2 should run up to 16 bit generation systems at full speed. A complete performance comparison has not been done but this is a general guideline based on user reports and developer testing.
