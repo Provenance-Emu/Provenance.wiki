@@ -6,10 +6,10 @@
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 [bios-requirements]: https://github.com/Provenance-Emu/Provenance/wiki/BIOS-Requirements
 [customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
-[issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
-[releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
 
 [faq]: https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions
+[issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
+[releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
 
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
