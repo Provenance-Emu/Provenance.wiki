@@ -39,7 +39,10 @@ Due to copyright law, we cannot share ROMs or where to obtain them. You are lega
 
 ## What if I don't have a Mac?
 - You don't need a Mac if you are [side-loading][installing-sideloading] a release, which is cross-platform.
-- If [building from source][installing-building], you don't technically need a Mac, just macOS. Using a custom built Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos]) with macOS would suffice.
+- If [building from source][installing-building], you don't technically need a Mac, just macOS. Using a custom built Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos]) with macOS would suffice. If these are not an option, side-load a release. If you want to use the current beta, you'll have to wait for release.
+
+## Can I install without a computer?
+Currently there ***is not a safe method*** for you install the app to your device(s) from the internet via web-signing.
 
 ## App is crashing at launch
 This is usually due to one of the following reasons…
