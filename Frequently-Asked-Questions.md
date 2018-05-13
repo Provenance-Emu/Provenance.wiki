@@ -10,10 +10,10 @@
 [bios-requirements]: https://github.com/Provenance-Emu/Provenance/wiki/BIOS-Requirements
 [customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
 [virtualizing-macos]: https://github.com/Provenance-Emu/Provenance/wiki/Virtualizing-macOS
+
+[releases]: https://github.com/Provenance-Emu/Provenance/releases
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
-
-[faq]: https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions
 
 [issues]: https://github.com/Provenance-Emu/Provenance/issues
 [issues-crash]: https://github.com/Provenance-Emu/Provenance/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Acrash
@@ -38,7 +38,8 @@ Due to copyright law, we cannot share ROMs or where to obtain them. You are lega
 🚫 **DO NOT** ask us or the community where to obtain ROMs or BIOS files.
 
 ## What if I don't have a Mac?
-Technically, what you need is macOS, not a Mac. Using a custom built Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos]) with macOS would suffice.
+- You don't need a Mac if you are [side-loading][installing-sideloading] a [Release][releases], which is cross-platform.
+- If building from source, you don't technically need a Mac, just macOS. Using a custom built Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos]) with macOS would suffice.
 
 ## App is crashing at launch
 This is usually due to one of the following reasons…
