@@ -86,7 +86,7 @@ In Provenance, certain emulator cores require BIOS files in order to play.
 | `disksys.rom` | ca30b50f880eb660a320674ed365ef7a |
 
 
-### NEC PC Engine CD-ROM² System / TurboGrafx-CD
+### NEC PC Engine Super CD-ROM² System / TurboGrafx-CD
 | Filename       | MD5 Hash |
 | -------------- | -------- |
 | `syscard3.pce` | ff1a674273fe3540ccef576376407d1d |
