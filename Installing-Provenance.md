@@ -264,7 +264,8 @@ If you are having trouble building or side-loading the app, check for your issue
 
 ### Unable to code-sign / install…
 - Change the Bundle IDs of the app targets and extensions, as described in [Build Source](#build-source) steps.
-
+- If you are using a free Apple developer account, you can only install a total of 3 apps per Apple ID at a time. You must use delete some apps you are signing, or install with different Apple ID and Bundle IDs.
+ 
 ### Can't install after changing fork / pulling…
 - Check the Bundle IDs haven't been reset to the projects defaults.
 - If not, select your team drop down and reselect your team / name. Sometimes Xcode gets out of sync with the identity being used after a merge / pull / branch change, especially in the extension targets.
