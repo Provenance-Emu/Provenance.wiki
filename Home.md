@@ -9,7 +9,7 @@
 [issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
 [troubleshooting-compilation-problems]: https://github.com/Provenance-Emu/Provenance/wiki/Troubleshooting-Compilation-Problems
-[faq]: https://github.com/Provenance-Emu/Provenance/wiki/FAQ-:-Frequently-Asked-Questions
+[faq]: https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions
 
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
