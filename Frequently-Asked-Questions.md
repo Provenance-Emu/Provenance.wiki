@@ -1,6 +1,8 @@
 <!--- Reference Links --------->
 
 [installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
+[installing-sideloading]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance/#side-loading
+[installing-building]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance/#building
 [formatting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs
 [importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/jasarien/Provenance/wiki/Restoring-Files
@@ -10,12 +12,15 @@
 [releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
 [installing-troubleshooting]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance/#troubleshooting-alt
 [faq]: https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions
+
 [issues]: https://github.com/Provenance-Emu/Provenance/issues
 [issues-crash]: https://github.com/Provenance-Emu/Provenance/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Acrash
 
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
 [twitter]: https://twitter.com/provenanceapp
+
+[apple-developer-account]: https://developer.apple.com/programs/
 
 <!------------------------------>
 _Before_ posting new issues or asking the team or community, please check these Frequently Asked Questions or search the `💢 Troubleshooting` and `⚠️ Known Issues` sub-sections within each of the wikis.
@@ -33,9 +38,9 @@ Due to copyright law, we cannot share ROMs or where to obtain them. You are lega
 ## App is crashing at launch
 This is usually due to one of the following reasons…
 - You are using a free Apple developer account, which requires you to re-sign every 7 days. You can…
-  - Side-load using the same AppleID used previously.
-  - Build over the app using the same Bundle IDs used previously.
-  - Upgrade to a paid Apple developer and use the app indefinitely.
+  - [Side-load][installing-sideloading] using the same Apple ID used previously.
+  - [Build][installing-building] over the app using the same Bundle IDs used previously.
+  - [Upgrade][apple-developer-account] to a paid Apple developer account and use the app indefinitely.
 - You were using an unsupported 3rd party build of the app and Apple revoked the provisioning profile as it violates their terms of use.
 
 ⚠️ If using beta this could be a bug… check the open [Issues][issues], specifically labelled: [`crash`][issues-crash]
