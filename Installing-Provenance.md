@@ -66,6 +66,7 @@ Pre-built .ipa releases are available via [Releases][releases] and ***must*** be
 
 <br>Building
 ============
+Follow each and every step. Make no assumptions. **Do not** skip anything.
 
 ### Build from Source:
 1. **[Get Source](#get-source)**
@@ -90,7 +91,6 @@ Pre-built .ipa releases are available via [Releases][releases] and ***must*** be
 
 <br>Get Source
 --------------
-Use only the steps for Terminal right now, and nothing else. Make no assumptions, DO NOT skip any steps.
 
 #### Source Options
 - [🔃](#clone)&nbsp; [**Clone**](#clone) using…
