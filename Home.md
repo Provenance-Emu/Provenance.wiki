@@ -38,10 +38,8 @@ Before posting new issues, we ask you to please read up on [Issues Usage][issues
 ### [Restoring Files][restoring-files]
 
 ## <br> Help
-### [Troubleshooting Build Problems][troubleshooting-compilation-problems]
-### [F.A.Q][faq]
+### [Frequently Asked Questions][faq]
 
-----
 ## <br> About Development
 **[Issues Usage][issues-usage]**  &nbsp;|&nbsp;  **[Release Roadmap][releases-roadmap]**
 
