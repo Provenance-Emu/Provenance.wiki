@@ -277,7 +277,7 @@ If you are having trouble building or side-loading the app, check for your issue
 - If using 2-Factor Authentication, you will need to go to [Apple ID][apple-id] settings and make a key and save it for use in Cydia Impactor, type it verbatim.
 
 #### `—application-identifier entitlement does not match…`
-- This means need to match the Bundle ID on the existing installation from your previous side-load or build on your device. If you don't know it, or used a 3rd party web-sign (unsupported), we recommend you [backup your files][restoring-files], delete the app and try to [clean-install](#installation-options).
+- This means you need to match the Bundle IDs with the ones from your previous side-load or build on your device. If you don't know it, or used a 3rd party web-sign (unsupported), we recommend you [backup your files][restoring-files], delete the app and try to [clean-install](#installation-options).
 
 ### Unsupported arch
 - You are probably trying to build for a 32-bit device. Provenance only support 64bit devices at this time.  as only mupen64plus requires 64-bit at this time, try this as a **workaround**: Remove the mupen64plus framework from the apps `Embed` and `Link` stages and from the `Build → Targets` list in the `Edit Scheme…` settings.
