@@ -180,9 +180,10 @@ The simplest way to get the source is to download the .zip directly to your comp
     - iOS: `Provenance-Release`
     - tvOS: `ProvenanceTV-Release`
 7. Connect your device(s) and select in the Device Menu.
-8. Hit the `▶︎` (Run) button.
-    - If no signing identities are found, just press `Fix it` and re-build.
-9. Provenance will compile and run on your iOS device. Hit `◼︎` (Stop). _Done._
+8. If you have…
+    - Paid Apple Developer: [Continue to Enable Advanced Features…](#advanced-features-full)
+    - Free Apple Developer: Hit the `▶︎` (Run) button.
+9. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
@@ -194,7 +195,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 ⚠️ Requires a paid Apple Developer account.
 
-1. Add a new App Group to your [Apple developer portal][apple-developer-account]
+1. Add a new App Group to your [Apple developer portal][apple-developer-account], or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
 2. Enable App Groups on the target(s), and specify an App Group ID…
     - Spotlight (iOS)
       - `Provenance Project → Provenance → Capabilities → App Groups`
@@ -205,9 +206,9 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 ![xcode-appconstants]
 
-3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your app group.
+3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.
 4. Hit the `▶︎` (Run) button to [build](#build-source) to your device.
-
+5. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
 <br>Updating
 ------------
