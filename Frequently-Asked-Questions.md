@@ -1,16 +1,18 @@
 <!--- Reference Links --------->
 
 [installing]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance
-[installing-sideloading]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance/#side-loading
-[installing-building]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance/#building
+[installing-sideloading]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance/#side-loading
+[installing-building]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance/#building
+[installing-troubleshooting]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance/#troubleshooting-alt
 [formatting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs
-[importing-roms]: https://github.com/jasarien/Provenance/wiki/Importing-ROMs
-[restoring-files]: https://github.com/jasarien/Provenance/wiki/Restoring-Files
-[bios-requirements]: https://github.com/jasarien/Provenance/wiki/BIOS-Requirements
-[customizing-roms]: https://github.com/jasarien/Provenance/wiki/Customizing-ROMs
-[issues-usage]: https://github.com/jasarien/Provenance/wiki/Issues-Usage
-[releases-roadmap]: https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open
-[installing-troubleshooting]: https://github.com/jasarien/Provenance/wiki/Installing-Provenance/#troubleshooting-alt
+[importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
+[restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
+[bios-requirements]: https://github.com/Provenance-Emu/Provenance/wiki/BIOS-Requirements
+[customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
+[virtualizing-macos]: https://github.com/Provenance-Emu/Provenance/wiki/Virtualizing-macOS
+[issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
+[releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
+
 [faq]: https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions
 
 [issues]: https://github.com/Provenance-Emu/Provenance/issues
@@ -34,6 +36,9 @@ Make sure you follow _each_ and _every_ step when [Installing Provenance][instal
 Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Beyond this you are on your own. 
 
 🚫 **DO NOT** ask us or the community where to obtain ROMs or BIOS files.
+
+## What if I don't have a Mac?
+Technically, what you need is macOS, not a Mac. Using a custom built Hackintosh or virtual machine [Virtualizing macOS][virtualizing-macos] with macOS would suffice.
 
 ## App is crashing at launch
 This is usually due to one of the following reasons…
