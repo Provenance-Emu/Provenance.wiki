@@ -45,7 +45,7 @@ In Provenance, certain emulator cores require BIOS files in order to play.
 | Bandai       | WonderSwan                                          |      |
 |              | WonderSwan Color                                    |      |
 | NEC          | PC Engine / TurboGrafx-16                           |      |
-|              |[PC Engine CD-ROM² System / TurboGrafx-CD](#nec-pc-engine-cd-rom-system--turbografx-cd)| ✅   |
+|              |[PC Engine Super CD-ROM² System / TurboGrafx-CD](#nec-pc-engine-cd-rom-system--turbografx-cd)| ✅   |
 |              |[PC-FX](#nec-pc-fx)                                  | ✅   |
 | NGK          | Neo Geo Pocket                                      |      |
 |              | Neo Geo Pocket Color                                |      |
@@ -63,8 +63,8 @@ In Provenance, certain emulator cores require BIOS files in order to play.
 |              | Genesis / Mega Drive                                |      |
 |              | Game Gear                                           |      |
 |              | 32X                                                 |      |
-|              |[Sega CD / Mega CD](#sega-cd--mega-cd)               | ✅x3 |
-| Sony         |[PlayStation](#sony-playstation)                     | ✅x3 |
+|              |[Sega CD / Mega CD](#sega-cd--mega-cd)               | ✅×3 |
+| Sony         |[PlayStation](#sony-playstation)                     | ✅×3 |
 
 ## Specifications
 
