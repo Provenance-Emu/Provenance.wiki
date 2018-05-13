@@ -26,13 +26,13 @@ The Provenance Wiki hosts key setup and usage instructions, known issues and cod
 Before posting new issues, we ask you to please read up on [Issues Usage][issues-usage]. You can give props with a shout out on our twitter: [@provenanceapp][twitter] and of course, new GitHub contributors are always welcome. _Thank you._
 
 
-## Installation and Usage
+## Installation & Usage
 ### [Installing][installing]
 ### [BIOS Requirements][bios-requirements]
 ### [Formatting ROMs][formatting-roms]
 ### [Importing ROMs][importing-roms]
 
-## <br> Advanced Usage
+##
 
 ### [Customizing ROMs][customizing-roms]
 ### [Restoring Files][restoring-files]
@@ -42,9 +42,10 @@ Before posting new issues, we ask you to please read up on [Issues Usage][issues
 ### [F.A.Q][faq]
 
 ----
-## <br> About Developlment
+## <br> About Development
 **[Issues Usage][issues-usage]**  &nbsp;|&nbsp;  **[Release Roadmap][releases-roadmap]**
 
 #
 
-**Thank you for supporting the Provenance project.** We hope you enjoy the app. - _Provenance Team_
+**Thank you for supporting the Provenance project.** We hope you enjoy the app. 
+<br> ~ _Provenance Team_
