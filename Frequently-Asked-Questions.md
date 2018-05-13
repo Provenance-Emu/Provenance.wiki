@@ -16,11 +16,17 @@
 [twitter]: https://twitter.com/provenanceapp
 
 <!------------------------------>
+Please check these Frequently Asked Questions or search the `💢 Troubleshooting` and `⚠️ Known Issues` sub-sections of the wikis _before_ posting new issues or asking the team or community.
+
+🗯 If you still cannot find the answers you're looking for… you may ask for [help][discord-help] on our Discord.
+
 ## Why does Provenance not install?
-Make sure you follow _each_ and _every_ step when [Installing Provenance][installing]. If you are still stuck, refer to to the [Installation Troubleshooting][installing-troubleshooting].
+Make sure you follow _each_ and _every_ step when [Installing Provenance][installing]. **Do not** skip anything or make any assumptions. If stuck, refer to [Troubleshooting][installing-troubleshooting]. If still stuck…ask for [help][discord-help] on our Discord.
 
 ## Where can I get ROMs, or BIOS?
-Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use. Anything outside of this, and you are on your own. **DO NOT** ask us or members of our community where where to obtain ROMs or BIOS ROM files.
+Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Beyond this you are on your own. 
+
+🚫 **DO NOT** ask us or members of our community where where to obtain ROMs or BIOS ROM files.
 
 ## Why is the app running slow?
 - Make sure you have the `-Release` profile selected when [building from source](https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance#build-source)
