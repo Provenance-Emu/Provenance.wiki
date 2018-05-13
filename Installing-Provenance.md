@@ -90,16 +90,18 @@ Pre-built .ipa releases are available via [Releases][releases] and ***must*** be
 
 <br>Get Source
 --------------
+Use only the steps for Terminal right now, and nothing else. Make no assumptions, DO NOT skip any steps.
 
 #### Source Options
 - [🔃](#clone)&nbsp; [**Clone**](#clone) using…
-  - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git` 
+  - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git`
+<!---- 
   - [![github-destkop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
   - [![xcode-21x14]](#xcode)&nbsp; ~Xcode~
   - [![tower-21x17]](#tower)&nbsp; ~Tower~
 - [⬇️](#download)&nbsp; ~~Download~~
 #
-
+--->
 ### Clone
 
 #### Terminal
@@ -107,6 +109,8 @@ Pre-built .ipa releases are available via [Releases][releases] and ***must*** be
 2. Navigate to the directory with `cd Provenance`
 3. (Provenance 1.5+) `git submodule update --init`
 4. [Continue…](#build-source)
+
+<!----
 #
 
 #### GitHub Desktop
@@ -135,7 +139,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 1. [⬇️][master-zip]&nbsp; Download .zip ([master.zip][master-zip])
 2. [Continue…](#build-source)
 
----->
+--->
 
 <sub>&nbsp; **Contributors:** Alternatively, you could build the [develop][dev-branch] or feature [branches][branches], but is unsupported.</sub><br>
 <sup>&nbsp; ***Do not*** post new issues for these unless submitting PRs or beta-testing.</sup><br>
@@ -206,29 +210,17 @@ The simplest way to get the source is to download the .zip directly to your comp
 - [⤵️](#re-sideload)&nbsp; [**Sideload**](#side-loading) (releases *only*)
 - [🔃](#pull)&nbsp; [**Pull**](#pull) latest changes using…
   - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git`
+
+<!---
   - [![github-destkop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
   - [![xcode-21x14]](#xcode)&nbsp; ~Xcode~
   - [![tower-21x17]](#tower)&nbsp; ~Tower~
-
+--->
 
 #
 
 ### Pull
 
-#### Update with GitHub Desktop
-Coming…
-
-#
-
-#### Update with Xcode
-Coming…
-
-#
-
-#### Update with Tower
-Coming…
-
-#
 
 #### Update with Terminal
 1. Run the following command from within the Provenance source folder.<br>
@@ -255,6 +247,24 @@ git submodule update --init --recursive
 ```
 
 <sub>° If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
+
+<!---
+
+#### Update with GitHub Desktop
+Coming…
+
+#
+
+#### Update with Xcode
+Coming…
+
+#
+
+#### Update with Tower
+Coming…
+
+#
+--->
 
 ----
 <br>
