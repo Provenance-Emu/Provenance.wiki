@@ -9,6 +9,7 @@
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 [bios-requirements]: https://github.com/Provenance-Emu/Provenance/wiki/BIOS-Requirements
 [customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
+[supported-systems]: https://github.com/Provenance-Emu/Provenance/wiki/Supported-Systems
 [virtualizing-macos]: https://github.com/Provenance-Emu/Provenance/wiki/Virtualizing-macOS
 
 [releases]: https://github.com/Provenance-Emu/Provenance/releases
@@ -27,12 +28,16 @@
 [apple-developer-account]: https://developer.apple.com/programs/
 
 <!------------------------------>
+
 _Before_ posting new issues or asking the team or community, please check these Frequently Asked Questions or search the `💢 Troubleshooting` and `⚠️ Known Issues` sub-sections within each of the wikis.
 
 🗯 If you still cannot find the answers you're looking for… you may ask for [help][discord-help] on our Discord.
 
 ## Why does Provenance not install?
 Make sure you follow _each_ and _every_ step when [Installing][installing]. **Do not** skip anything or make any assumptions. If stuck, refer to [Troubleshooting][installing-troubleshooting]. If still stuck…ask for [help][discord-help] on our Discord.
+
+## What systems are supported?
+A full list of currently supported systems can be found on the [Supported Systems][supported-systems] wiki.
 
 ## Where can I get ROMs, or BIOS?
 Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Anything outside of this, you are on your own. 
