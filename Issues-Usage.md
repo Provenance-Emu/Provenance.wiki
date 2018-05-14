@@ -61,4 +61,4 @@ I think we all appreciate the gratitude, but the Issues isn't the place for it u
 - **Don't derail the issue.** 
   - Keep your comments on the issue topic
   - Link other related issues in the description or comments using `#[issuenumber]`
-  - If needed, open a new ticket for unrelated issues that pop up in the comments (unless there is an existing issue already covers it)
+  - If needed, open a new ticket for unrelated issues that pop up in the comments (unless there is an existing issue that already covers it)
