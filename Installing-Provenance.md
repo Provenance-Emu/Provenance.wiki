@@ -108,7 +108,7 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 #### Terminal
 1. (Optional) In Terminal: Choose an install directory with `cd [path]`<br> 
   <sup>(alternatively, you can drag and drop a folder on to Terminal after `cd` if do not know how to get the directory path)</sup><br> 
-2. Download Provenance with `git clone https://github.com/Provenance-Emu/Provenance.git`
+2. Download source with `git clone https://github.com/Provenance-Emu/Provenance.git`
 4. Navigate to the directory with `cd Provenance`
 4. (Provenance 1.5+) Install Submodules with `git submodule update --init`
 5. [Continue…](#build-source)
