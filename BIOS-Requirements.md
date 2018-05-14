@@ -55,7 +55,7 @@ In Provenance, certain emulator cores require BIOS files in order to play.
 |              | Game Boy Color                                      |      |
 |              | Super Nintendo Entertainment System / Super Famicom |      |
 |              | Virtual Boy                                         |      |
-|              | Nintendo 64 (N64)                                   |      |
+|              | Nintendo 64                                         |      |
 |              | Game Boy Advance                                    |      |
 |              | Pokemon mini                                        |      |
 | Sega         | Master System                                       |      | 
