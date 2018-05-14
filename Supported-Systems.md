@@ -32,7 +32,7 @@
 |              | Game Boy Color                                      |
 |              | Super Nintendo Entertainment System / Super Famicom |
 |              | Virtual Boy                                         |
-|              | Nintendo 64 (N64)                                   |
+|              | Nintendo 64 <sup><sub>**v1.5+ *only***</sub></sup>    |
 |              | Game Boy Advance                                    |
 |              | Pokemon mini                                        |
 | Sega         | Master System                                       | 
