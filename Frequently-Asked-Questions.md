@@ -60,7 +60,7 @@ This is usually due to one of the following reasons…
 ⚠️ If using beta this could be a bug… check the open [Issues][issues], specifically labelled: [`crash`][issues-crash]
 
 ## Why is the app running slow, or stuttering?
-- You might have built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, [Re-build][install-building] using `Provenance-Release` (iOS) or `ProvenanceTV-Release` (tvOS) in Xcode.
+- You might have built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, [Re-build][installing-building] using `Provenance-Release` (iOS) or `ProvenanceTV-Release` (tvOS) in Xcode.
 - On older devices, to speed up N64, change `#define FORCE_RICE_VIDEO 0` to `#define FORCE_RICE_VIDEO 1` in [MupenGameCore.m][mupen-core-line34]
 - All cores should run full speed on any generation Apple TV, or iPhone 7 or newer.
 - Turn off `Smoothing` and `CRT` effects in the application settings.
