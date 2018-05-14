@@ -18,6 +18,8 @@
 
 [issues]: https://github.com/Provenance-Emu/Provenance/issues
 [issues-crash]: https://github.com/Provenance-Emu/Provenance/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Acrash
+[pulls]: https://github.com/Provenance-Emu/Provenance/pulls
+[commits]: https://github.com/Provenance-Emu/Provenance/commits/develop
 
 [mupen-core-line34]: https://github.com/Provenance-Emu/Provenance/blob/574f6834573392b57d9b6c5b58d84620844700a8/PVMupen64Plus/MupenGameCore.m#L34
 
@@ -80,3 +82,19 @@ The CRT filter emulates the the look of an old TV that many of these systems wer
 
 <sub> ⚠️ Can slow down older devices. If slow, try disabling.</sub><br>
 <sub> ***Not*** recommended for handheld systems, however an LCD effect is planned for later.</sub><br>
+
+## How can I contribute?
+- **Development**: We are always looking for new devs. The best way to get started is to browse the open [Issues][issues] and submit code as a [PR (Pull Request)][pulls] to our GitHub with a fix.
+- **Beta-testing**: Testers¹ are welcome, but *only* when following these rules:
+  1. Read [Issues Usage][issues-usage]
+  2. Only report against the very latest `develop` build²
+  3. Pay attention to #git-updates activity on Discord or the [commit history][commits] on GitHub.
+  4. Check the [Issues][issues] and [PRs][pulls] on our GitHub, before reporting bugs.
+  5. Be very conscious of the active conversations in the #bugs channel on Discord.<br>
+<sub>¹ There is a major difference in just 'using' the beta and actually participating in beta-testing.</sub><br>
+<sub>² You can install the beta alongside of stable release if you use an alternate Bundle ID.</sub><br>
+
+- **Web**: We are looking for a web dev (preferably a dev/designer hybrid) that can help us upgrade and maintain our .com (WordPress).
+- **Content**: We are looking for advocates who interested in recording content for YouTube with the app in action.
+- **Moderators**: We are looking for moderators on the our Discord to help maintain and moderate the community. If interested, start by joining our Discord and helping other users, too boost your rank in the levels system we have there.
+- **Helpers**: Any other good Samaritans are welcome to offer assistance to new users in the #help channel on our Discord.
