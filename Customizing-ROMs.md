@@ -121,7 +121,7 @@ There are a couple methods of getting custom or replacement artwork into the app
 ```
 <sup>&nbsp; ↑ v1.4, previous</sup><br>
 ```
-[game].[romext].[imgext] — ⚠️ Legacy format broken in beta. Do not use.]
+[game].[romext].[imgext] — ⚠️ Legacy format broken in beta. Do not use!
 or…
 [game].[imgext]
 ```
