@@ -1,4 +1,6 @@
-### Presently only works for Rice video plugin, not GLiden64 (default). You can force 'Rice' by setting `#define FORCE_RICE_VIDEO` to `1` in `MupenGameCore.m` if building from source
+Presently only works for Rice video plugin, not GLiden64 (default). You can force 'Rice' by setting `#define FORCE_RICE_VIDEO` to `1` in `MupenGameCore.m` if building from source
+
+#
 
 The option is enabled by default since if it doesn't find textures for the current ROM nothing happens. 
 To use hi-res texture packs you need to copy them to the directory `com.provenance.n64/hires_texture/{ROM NAME}`
