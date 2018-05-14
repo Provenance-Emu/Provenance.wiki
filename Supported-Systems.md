@@ -1,0 +1,31 @@
+### Systems Supported
+ 
+| Manufacturer | System                                              |
+|--------------|-----------------------------------------------------|
+| Atari        | 2600                                                |
+|              | 5200                                                |
+|              | 7800                                                |
+|              | Lynx                                                |
+| Bandai       | WonderSwan                                          |
+|              | WonderSwan Color                                    |
+| NEC          | PC Engine / TurboGrafx-16                           |
+|              | PC Engine Super CD-ROM² System / TurboGrafx-CD      |
+|              | PC-FX                                               |
+| NGK          | Neo Geo Pocket                                      |
+|              | Neo Geo Pocket Color                                | 
+| Nintendo     | Nintendo Entertainment System / Famicom             |
+|              | Famicom Disk System                                 |
+|              | Game Boy                                            |
+|              | Game Boy Color                                      |
+|              | Super Nintendo Entertainment System / Super Famicom |
+|              | Virtual Boy                                         |
+|              | Nintendo 64 (N64)                                   |
+|              | Game Boy Advance                                    |
+|              | Pokemon mini                                        |
+| Sega         | Master System                                       | 
+|              | SG-1000                                             |
+|              | Genesis / Mega Drive                                |
+|              | Game Gear                                           |
+|              | 32X                                                 |
+|              | Sega CD / Mega CD                                   |
+| Sony         | PlayStation                                         |
