@@ -57,7 +57,7 @@ Supported Formats
 |              | Game Boy Color                                     | `.gbc`, `.sgb`                        |
 |              | Super Nintendo Entertainment System / Super Famicom | `.snes`, `.smc`, `.sfc`, `.fig`       |
 |              | Virtual Boy                                        | `.vb`                                 |
-|              | Nintendo 64 (N64)                                  | `.n64`, `.z64  `                          |
+|              | Nintendo 64                                        | `.n64`, `.z64  `                          |
 |              | Game Boy Advance                                   | `.gba`                                  |
 |              | Pokemon mini                                       | `.min`                                  |
 | Sega         | Master System                                      | `.sms `                                 | 
