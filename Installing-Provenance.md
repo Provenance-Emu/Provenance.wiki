@@ -160,8 +160,11 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 1. Open the Provenance Xcode workspace: ![xcode-workspace-21x17] `Provenance.xcworkspace`<br>
 <sub>⚠️&nbsp; **Do not** use the .xcodeproj file or you will have build errors!</sub><br>
-
-2. Open Xcode Preferences → Accounts tab: Sign in to you developer account.
+![xcode-prefs-sign-in-gif]
+2. Go to Preferences via Menubar: Xcode → Preferences or use `⌘,` shortcut.
+    - Select Accounts tab
+    - Click `+` 
+    - Sign in with an Apple ID that is a developer account.
 
 ![xcode-project-settings]
 
@@ -335,3 +338,4 @@ If you are having trouble building or side-loading the app, check for your issue
 [xcode-snippet-release242x24]: https://user-images.githubusercontent.com/3118097/37574115-b9ebf934-2adb-11e8-8f29-28f6d46891db.png
 [xcode-snippet-release171x17]: https://user-images.githubusercontent.com/3118097/37574118-bdb06302-2adb-11e8-8b17-96887147744d.png
 [get-source-terminal-gif]: https://user-images.githubusercontent.com/3118097/40098973-dc3642e4-5892-11e8-8248-eb7861acea23.gif
+[xcode-prefs-sign-in-gif]: https://user-images.githubusercontent.com/3118097/40101778-4dbc3fae-589d-11e8-916a-062202283aa1.gif
