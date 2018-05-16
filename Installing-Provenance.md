@@ -176,6 +176,9 @@ The simplest way to get the source is to download the .zip directly to your comp
       - **ProvenanceTV**
       - **TopShelf**
 4. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique, and use the same replacement for all of your targets.
+
+![xcode-snippet-team]
+
 5. Select your Development Team for your targets.
 
 ![xcode-snippet-release242x24]
@@ -337,5 +340,6 @@ If you are having trouble building or side-loading the app, check for your issue
 [xcode-appconstants]: https://user-images.githubusercontent.com/3118097/37565204-feb06084-2a61-11e8-980e-39f10f0d3a05.png
 [xcode-snippet-release242x24]: https://user-images.githubusercontent.com/3118097/37574115-b9ebf934-2adb-11e8-8f29-28f6d46891db.png
 [xcode-snippet-release171x17]: https://user-images.githubusercontent.com/3118097/37574118-bdb06302-2adb-11e8-8b17-96887147744d.png
+[xcode-snippet-team]: https://user-images.githubusercontent.com/3118097/40101989-0a73fa7e-589e-11e8-8f73-7f99195133a1.png
 [get-source-terminal-gif]: https://user-images.githubusercontent.com/3118097/40098973-dc3642e4-5892-11e8-8248-eb7861acea23.gif
 [xcode-prefs-sign-in-gif]: https://user-images.githubusercontent.com/3118097/40101778-4dbc3fae-589d-11e8-916a-062202283aa1.gif
