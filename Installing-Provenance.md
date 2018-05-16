@@ -151,7 +151,6 @@ The simplest way to get the source is to download the .zip directly to your comp
 <sub>&nbsp; ⚠️&nbsp; If building from a dev (beta or feature) branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
 <sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
 
-#
 
 <br>Build Source
 ----------------
