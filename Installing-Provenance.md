@@ -166,7 +166,7 @@ The simplest way to get the source is to download the .zip directly to your comp
     - Click `+` 
     - Sign in with an Apple ID that is a developer account.
 
-![xcode-project-settings]
+![xcode-project-settings-general-gif]
 
 3. In Project Settings, edit all of the targets for your device:
     - iOS
@@ -343,3 +343,4 @@ If you are having trouble building or side-loading the app, check for your issue
 [xcode-snippet-team]: https://user-images.githubusercontent.com/3118097/40101989-0a73fa7e-589e-11e8-8f73-7f99195133a1.png
 [get-source-terminal-gif]: https://user-images.githubusercontent.com/3118097/40098973-dc3642e4-5892-11e8-8248-eb7861acea23.gif
 [xcode-prefs-sign-in-gif]: https://user-images.githubusercontent.com/3118097/40101778-4dbc3fae-589d-11e8-916a-062202283aa1.gif
+[xcode-project-settings-general-gif]: https://user-images.githubusercontent.com/3118097/40105626-5b7e9bc2-58a8-11e8-8c39-3b1d8119979a.gif
