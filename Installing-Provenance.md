@@ -107,7 +107,9 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 
 ![get-source-terminal-gif]
 #### Terminal
-1. (Optional) In Terminal: Choose an install directory with `cd [path]`<br> 
+The Terminal app can be found in: */Applications/Utilities*
+
+1. (Optional) Choose an install directory with `cd [path]`<br> 
   <sup>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sup><br> 
 2. Download source with `git clone https://github.com/Provenance-Emu/Provenance.git`
 4. Navigate to the directory with `cd Provenance`
