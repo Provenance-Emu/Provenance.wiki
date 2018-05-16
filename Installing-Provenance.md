@@ -105,6 +105,7 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 --->
 ### Clone
 
+![get-source-terminal-gif]
 #### Terminal
 1. (Optional) In Terminal: Choose an install directory with `cd [path]`<br> 
   <sup>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sup><br> 
@@ -333,3 +334,4 @@ If you are having trouble building or side-loading the app, check for your issue
 [xcode-appconstants]: https://user-images.githubusercontent.com/3118097/37565204-feb06084-2a61-11e8-980e-39f10f0d3a05.png
 [xcode-snippet-release242x24]: https://user-images.githubusercontent.com/3118097/37574115-b9ebf934-2adb-11e8-8f29-28f6d46891db.png
 [xcode-snippet-release171x17]: https://user-images.githubusercontent.com/3118097/37574118-bdb06302-2adb-11e8-8b17-96887147744d.png
+[get-source-terminal-gif]: https://user-images.githubusercontent.com/3118097/40098973-dc3642e4-5892-11e8-8248-eb7861acea23.gif
