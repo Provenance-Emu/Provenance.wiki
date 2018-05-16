@@ -160,7 +160,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 1. Open the Provenance Xcode workspace: ![xcode-workspace-21x17] `Provenance.xcworkspace`<br>
 <sub>⚠️&nbsp; **Do not** use the .xcodeproj file or you will have build errors!</sub><br>
 ![xcode-prefs-sign-in-gif]
-2. Go to Preferences via Menubar: Xcode → Preferences or use `⌘,` shortcut.
+2. Go to Preferences via Menubar: `Xcode` → `Preferences` or use `⌘,` shortcut.
     - Select Accounts tab
     - Click `+` 
     - Sign in with an Apple ID that is a developer account.
