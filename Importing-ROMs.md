@@ -36,12 +36,12 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 - ⬇️&nbsp; **[Downloading](#downloading)** (from Mobile Browsers) · for iOS _only_
 - ➡️&nbsp; **[Copying](#copying)** · for iOS _only_
   - [Mobile Apps](#copying)
-  - [AirDrop](#airdrop) · macOS → iOS or iOS → iOS
+  - [AirDrop](#airdrop) · macOS → iOS *or* OS → iOS
 - ⤵️&nbsp; **[Injecting](#injecting)** (with Desktop Apps) · for iOS and ATV4 _only_
   - ~[iTunes](#itunes)~
   - [Other Tools](#other-tools)
 
-<sub>° [Mass-uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) _only_, and works better with [WebUI](web-server-ui) than WebDav, especially with multi-file ROMs.</sub><br>
+<sub>° [Mass-uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) (works better with [WebUI](web-server-ui) than WebDav, generally) and [Airdrop] _only_. Avoid mass-uploading multi-disc ROMs.</sub><br>
 
 #### <a id="requirements-footnote"></a>Requirements:
 - 🛑 _All_ ROMs ***must*** be [formatted correctly][formatting-roms] before importing. ([Formatting ROMs][formatting-roms])
