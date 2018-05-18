@@ -90,8 +90,8 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 #### <a id="mass-uploading-requirements-footnote"></a>Mass Uploading
 
 1. On Computer, store all your favorite ROMs in _one folder._[²](#mass-uploading-requirements-footnote)
-2. Update all ROMs with Custom Art all in one single drop into…
-    - `Cover Art` <sub>v1.4, previous</sub>
+2. Import all ROMs or Custom Art all in one single drop into…
+    - `roms` and `Cover Art` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
 
 <sub>² Requires all the [requirements](#requirements) be met _before_ [uploading](#uploading).</sub><br>
