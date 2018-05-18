@@ -96,5 +96,5 @@ The CRT filter emulates the the look of an old TV that many of these systems wer
 
 - **Web**: We are looking for a web dev (preferably a dev/designer hybrid) that can help us upgrade and maintain our .com (WordPress).
 - **Content**: We are looking for advocates who interested in recording content for YouTube with the app in action.
-- **Moderators**: We are looking for moderators on the our Discord to help maintain and moderate the community. If interested, start by joining our [Discord][discord-general] and helping other users to boost your rank in the levels system that awards experience for user participation.
+- **Moderators**: We are looking for moderators for our Discord to help maintain and moderate the community. If interested, start by joining our [Discord][discord-general] and helping other users to boost your rank in the levels system that awards experience for user participation.
 - **Helpers**: Any other good Samaritans are welcome to offer assistance to new users in the [#help][discord-help] channel on our Discord.
