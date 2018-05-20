@@ -168,7 +168,6 @@ Archiving
    1. Select a single archive per filetype and File→Get Info (`⌘I`)
    2. Change `Open with:` to The Unarchiver and hit `Change All…`.
 2. Open Keka and select `.7z` and the following settings: 
-   - [x] Slow (highest level of compression)
    - [x] Solid archive  
    - [x] Exclude Mac resource forks
    - [x] Delete file(s) after compression
