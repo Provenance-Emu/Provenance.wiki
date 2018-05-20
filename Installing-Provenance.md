@@ -44,8 +44,8 @@ Installing
 - [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · using _official_ pre-built .ipa (releases *only*)
 - [▶️](#building)&nbsp; **[Building](#building)** · from source, Xcode (releases and betas)
 
-<sub>Side-loading from 3rd party sources ***is not*** supported.</sub><br> 
-<sub><a id="requirements-footnote"></a>**Requires** _free_ [Apple Developer][apple-developer-account] account, but code-signing provisioning expires every 7 days.</sub><br> 
+<sub>🚫&nbsp; Side-loading from 3rd party sources ***is not*** supported.</sub><br> 
+<sub><a id="requirements-footnote"></a>♿️&nbsp; **Requires** _free_ [Apple Developer][apple-developer-account] account, but code-signing provisioning expires every 7 days.</sub><br> 
 <sup>…You will have to re-sign/re-build.</sup>
 
 #
@@ -54,15 +54,15 @@ Installing
 - **[Enable Spotlight Searching](#advanced-features-full)** · for iOS
 - **[Enable TopShelf](#advanced-features-full)** · for tvOS
 
-<sub><a id="advanced-requirements-footnote"></a> **Requires** _paid_ [Apple Developer][apple-developer-account] account</sub><br><br>
+<sub><a id="advanced-requirements-footnote"></a>🛂&nbsp; **Requires** _paid_ [Apple Developer][apple-developer-account] account</sub><br><br>
 
 Side-Loading
 ================
 
-Pre-built .ipa releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/).° ([Instructions][cydia-impactor-tutorial])
+Pre-built .ipa releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/). ([Instructions][cydia-impactor-tutorial])
 
-<sub>° Free [Apple iOS Developer][apple-developer-account] account is still required at a minimum.</sub><br>
-<sup>Side-loading from 3rd party sources ***is not supported***.</sup><br> 
+<sub>♿️&nbsp; Free [Apple iOS Developer][apple-developer-account] account is still required at a minimum.</sub><br>
+<sub>🚫&nbsp; Side-loading from 3rd party sources ***is not supported***.</sub><br> 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 <br>Building
