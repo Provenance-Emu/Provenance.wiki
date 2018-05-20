@@ -176,7 +176,7 @@ The simplest way to get the source is to download the .zip directly to your comp
     - tvOS
       - **ProvenanceTV**
       - **TopShelf**
-4. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique, and use the same replacement for all of your targets.
+4. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for all of your targets.
 
 ![xcode-snippet-team]
 
@@ -203,7 +203,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 ⚠️ Requires a paid Apple Developer account.
 
-1. Add a new App Group to your [Apple developer portal][apple-developer-account], or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
+1. Add a new App Group ID: `group.[change-this].provenance` to your [Apple developer portal][apple-developer-account], or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
 
 ![xcode-build-settings-capabilities-appgroups-gif]
 
@@ -227,7 +227,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 #### Update Options
 - [⤵️](#re-sideload)&nbsp; [**Sideload**](#side-loading) (releases *only*)
 - [🔃](#pull)&nbsp; [**Pull**](#pull) latest changes using…
-  - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal) using `git`
+  - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal)
 
 <!---
   - [![github-destkop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
