@@ -205,7 +205,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 1. Add a new App Group to your [Apple developer portal][apple-developer-account], or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
 
-![xcode-build-capabilities-appgroups-gif]
+![xcode-build-settings-capabilities-appgroups-gif]
 
 2. Enable App Groups on the target(s), and specify an App Group ID…
     - Spotlight (iOS)
@@ -293,6 +293,10 @@ If you are having trouble building or side-loading the app, check for your issue
 ### Unable to code-sign / install…
 - Change the Bundle IDs of the app targets and extensions, as described in [Build Source](#build-source) steps.
 - If you are using a free Apple developer account, you can only install a total of 3 apps per Apple ID at a time. You must use delete some apps you are signing, or install with different Apple ID and Bundle IDs.
+- If you used to have a free Safari Developer Account which is no longer supported by Apple, you have two options: 
+  1) Upgrade to a paid Apple Developer account. 
+  2) Use a different Apple ID that is not an expired and deprecated Safari Developer account.
+
  
 ### Can't install after changing fork / pulling…
 - Check the Bundle IDs haven't been reset to the projects defaults.
@@ -322,10 +326,6 @@ If you are having trouble building or side-loading the app, check for your issue
 <br>
 
 ## <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
-### Safari Developer Account?
-- If you used to have a free Safari Developer Account which is no longer supported by Apple, you have two options: 
-  1) Upgrade to a paid Apple Developer account. 
-  2) Use a different Apple ID that is not an expired and deprecated Safari Developer account.
 
 ---
 
@@ -351,4 +351,4 @@ If you are having trouble building or side-loading the app, check for your issue
 [get-source-terminal-gif]: https://user-images.githubusercontent.com/3118097/40098973-dc3642e4-5892-11e8-8248-eb7861acea23.gif
 [xcode-prefs-sign-in-gif]: https://user-images.githubusercontent.com/3118097/40101778-4dbc3fae-589d-11e8-916a-062202283aa1.gif
 [xcode-project-settings-general-gif]: https://user-images.githubusercontent.com/3118097/40105626-5b7e9bc2-58a8-11e8-8c39-3b1d8119979a.gif
-[xcode-build-capabilities-appgroups-gif]: https://user-images.githubusercontent.com/3118097/40277048-468e08ce-5bcd-11e8-824d-9e3ee78c17f2.gif
+[xcode-build-settings-capabilities-appgroups-gif]: https://user-images.githubusercontent.com/3118097/40277312-d8cb585a-5bd1-11e8-8292-29482e3b8fe6.gif
