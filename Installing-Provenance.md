@@ -328,7 +328,8 @@ If you are having trouble building or side-loading the app, check for your issue
 ## <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
 
 #### `something about database` build error
-- This means there have been changes to the database model which is no longer compatible with your previous build. In order to update you ***must*** clean install (delete app and re-install, not build or install over over existing app). If you would like to migrate your save games and states, you can refer to [Restoring Files][restoring-files]. Alternatively, you could change your Bundle ID if you want to install it "sidecar" or alongside the previous app as duplicate installation.
+- This means there have been changes to the database model which is no longer compatible with your previous build. In order to update you ***must*** clean install (delete app and re-install, not build or install over over existing app). If you would like to migrate your save games and states, you can refer to [Restoring Files][restoring-files].<br>
+<sub> Alternatively, you could change your Bundle ID if you want to install it "sidecar" or alongside the previous app at the same time.</sub><br>
 
 ---
 
