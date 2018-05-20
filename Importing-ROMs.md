@@ -54,20 +54,22 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 <sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Importing ROMs, and read [Issues Usage][issues-usage] _before_ posting a new one.</sup><br>
 
 
-<br>Uploading
+<br> Uploading
 -------------
 
 1. Make sure your device's WiFi is turned on and connected to the _same network as your computer._
 2. In Provenance: Turn on the Web Server:
     - Select the `+` button in the Game Library, or…
     - In Settings, select the `Import/Export` option.[¹](#importing-footnote)
-3. Web Server Active. Make not of the `[device-ip]` 
+3. Web Server Active. Make note of the `[device-ip]` 
     - Web UI: `http://[device-ip]`
     - WebDav: `http://[device-ip]:81`
 
-<sup>&nbsp;&nbsp; This is similar to [Uploading Custom Cover Art][customizing-roms].</sup><br>
+<sup>⏬&nbsp; Mass-uploading ROM libraries or uploading multiple ROMs simultaneously is supported.</sup><br>
+<sup>↩️&nbsp; [Restoring][restoring-files] files (ROMs, BIOS, Saves, Cover Art) is also supported in both methods.</sup><br>
 
 ![web-ui-imports]
+
 ### <a id="importing-footnote"></a>Web Server UI
 4. On computer, go to the URL `http://[device-ip]` in the pop-up dialog.
 5. Open the directory corresponding to your build…
@@ -76,6 +78,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 6. Upload your ROMs…
     - `Upload Files…` _button allows multiple file selections._
     - _Drag & Drop is also supported._
+
 
 ### WebDav Clients
 4. On computer, open a WebDav Client…
@@ -86,17 +89,13 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
     - `Imports` <sub>1.5+</sub>
 7. _(Optional)_ tvOS: Enable Background Web Server option in Settings, if preferred.
 
-<sup>¹ [Restoring][restoring-files] files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup><br>
 
 #### <a id="mass-uploading-requirements-footnote-uploading"></a>Mass Uploading
 
-1. On Computer, store all your favorite ROMs in _one folder._[²](#mass-uploading-requirements-footnote-uploading)
+1. On Computer, store all your favorite ROMs in _one folder._
 2. Import all ROMs or Custom Art all in one single drop into…
     - `roms` and `Cover Art` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
-
-<sub>² Requires all the [requirements](#requirements) be met _before_ [uploading](#uploading).</sub><br>
-
 
 <br>Downloading
 -----------
@@ -119,11 +118,11 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 
 ### AirDrop
 1. Open AirDrop window via macOS Finder.
-2. Drag & Drop files¹ onto yourself/your device.
+2. Drag & Drop file(s)<sup><sub>⏬</sub></sup> onto yourself/your device.<sup><sub>👤</sub></sup>
 3. Locate and tap `Copy to Provenance` option. Done.
 
 <sub>👤&nbsp; If you don't see yourself in AirDrop, try setting to `Contacts Only` or `Everyone` on both devices.</sub><br>
-<sub>⏬ Mass-uploading is supported, just drag & drop multiple files. Requires all the [requirements](#requirements) be met _before_ [uploading](#uploading).</sub><br>
+<sub>⏬&nbsp;  Mass-uploading is supported, just drag & drop multiple files.
 
 
 <br>Injecting
@@ -131,11 +130,11 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 
 ### ~iTunes~
 
-<sub>⚠️&nbsp; iTunes File Sharing support is currently broken… (Until resolved, refer to [Other Tools](#other-tools)</sub><br>
+<sub>⚠️&nbsp; iTunes File Sharing support is currently broken… (until resolved, refer to [Other Tools](#other-tools))</sub><br>
 
 ### <a id="other-tools-footnote"></a>Other Tools
 
-1. Connect device to computer and open [DiskAid][diskaid], [iExplorer][iexplorer], [iPhone Explorer][iphone-explorer], or similar app…[¹](#other-tools-footnote)
+1. Connect device to computer and open [DiskAid][diskaid], [iExplorer][iexplorer], [iPhone Explorer][iphone-explorer], or similar app… <sup><sub>↩️</sub></sup>
 2. Locate Provenance App.
 3. Navigate to… 
     - `Documents/roms` <sub>v1.4, previous</sub>
@@ -143,7 +142,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 <sub>(if the folder doesn't exist inside `Documents`, create it)</sub><br>
 4. Drag your ROMs into the `roms` (v1.4) or `Imports` (v1.5) folder. Done.
 
-<sub>¹ [Restoring][restoring-files] files (ROMs, saves, cover art) is usually supported in these apps…</sub>
+<sub>↩️&nbsp; [Restoring][restoring-files] files (ROMs, saves, cover art) is usually supported in these apps…</sub>
 <br><br>
 
 ----
