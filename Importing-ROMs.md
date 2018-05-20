@@ -113,7 +113,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 ### Mobile Apps
 1. Open app where ROMs are stored or accessible…
     - _Apple Files ([iCloud Drive][icloud-drive], [Dropbox][dropbox], [Google Drive][google-drive], [Nextcloud][nextcloud], [FileBrowser][filebrowser], etc…)_
-2. Navigate to your ROMs directory and tap the ROM you wish to copy to Provenance _or_ it's button that gets you to a `Share` or `Export` option, depending on the app.
+2. Navigate to your ROMs directory and tap the ROM you wish to copy to Provenance _or_ its button that gets you to a `Share` or `Export` option, depending on the app.
 3. Locate and tap `Copy to Provenance` option. Done.
 
 ### AirDrop
