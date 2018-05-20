@@ -45,8 +45,8 @@ Installing
 - [▶️](#building)&nbsp; **[Building](#building)** · from source, Xcode (releases and betas)
 
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not*** supported.</sub><br> 
-<sub><a id="requirements-footnote"></a>♿️&nbsp; **Requires** _free_ [Apple Developer][apple-developer-account] account, but code-signing provisioning expires every 7 days.</sub><br> 
-<sup>…You will have to re-sign/re-build.</sup>
+<sub><a id="requirements-footnote"></a>♿️&nbsp; **Requires** _<u>free</u>_ [Apple Developer][apple-developer-account] account, but code-signing provisioning expires _every 7 days_.</sub><br> 
+<sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; …You will have to re-sign/re-build.</sup>
 
 #
 
@@ -54,14 +54,13 @@ Installing
 - **[Enable Spotlight Searching](#advanced-features-full)** · for iOS
 - **[Enable TopShelf](#advanced-features-full)** · for tvOS
 
-<sub><a id="advanced-requirements-footnote"></a>🛂&nbsp; **Requires** _paid_ [Apple Developer][apple-developer-account] account</sub><br><br>
+<sub><a id="advanced-requirements-footnote"></a>🛂&nbsp; **Requires** _<u>paid</u>_ [Apple Developer][apple-developer-account] account</sub><br><br>
 
 Side-Loading
 ================
+Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/). ([Instructions][cydia-impactor-tutorial])
 
-Pre-built .ipa releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/). ([Instructions][cydia-impactor-tutorial])
-
-<sub>♿️&nbsp; Free [Apple iOS Developer][apple-developer-account] account is still required at a minimum.</sub><br>
+<sub>♿️&nbsp; _<u>Free</u>_ [Apple iOS Developer][apple-developer-account] account is still required at a minimum.</sub><br>
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not supported***.</sub><br> 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
@@ -201,7 +200,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 #### Enable TopShelf/Spotlight
 
-⚠️ Requires a paid Apple Developer account.
+<sub>⚠️ Requires a _<u>paid</u>_ [Apple Developer][apple-developer-account] account.</sub><br>
 
 1. Add a new App Group ID: `group.[change-this].provenance` to your [Apple developer portal][apple-developer-account], or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
 
@@ -294,8 +293,8 @@ If you are having trouble building or side-loading the app, check for your issue
 - Change the Bundle IDs of the app targets and extensions, as described in [Build Source](#build-source) steps.
 - If you are using a free Apple developer account, you can only install a total of 3 apps per Apple ID at a time. You must use delete some apps you are signing, or install with different Apple ID and Bundle IDs.
 - If you used to have a free Safari Developer Account which is no longer supported by Apple, you have two options: 
-  1) Upgrade to a paid Apple Developer account. 
-  2) Use a different Apple ID that is not an expired and deprecated Safari Developer account.
+  1) Upgrade to a _<u>paid</u> [Apple Developer][apple-developer-account] account. 
+  2) Use a different Apple ID that _<u>is not</u>_ an expired and deprecated Safari Developer account.
 
  
 ### Can't install after changing fork / pulling…
