@@ -54,7 +54,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 <sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Importing ROMs, and read [Issues Usage][issues-usage] _before_ posting a new one.</sup><br>
 
 
-<br> Uploading
+<br>Uploading
 -------------
 
 1. Make sure your device's WiFi is turned on and connected to the _same network as your computer._
@@ -98,7 +98,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
     - `Imports` <sub>1.5+</sub>
 
 <br>Downloading
------------
+---------------
 
 1. Open a Mobile Browser (Safari, Chrome, etc)…
 2. Navigate to your preferred ROM host site, find your ROM and download it.
@@ -126,7 +126,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 
 
 <br>Injecting
----------
+-------------
 
 ### ~iTunes~
 
