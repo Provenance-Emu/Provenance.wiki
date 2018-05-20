@@ -60,7 +60,7 @@ Side-Loading
 ================
 Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/). ([Instructions][cydia-impactor-tutorial])
 
-<sub>♿️&nbsp; _<u>Free</u>_ [Apple iOS Developer][apple-developer-account] account is still required at a minimum.</sub><br>
+<sub>♿️&nbsp; _<u>Free</u>_ [Apple iOS Developer][apple-developer-account] account is still _**required**_ at a minimum.</sub><br>
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not supported***.</sub><br> 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
