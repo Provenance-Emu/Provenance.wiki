@@ -72,7 +72,7 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 ### Build from Source:
 1. **[Get Source](#get-source)**
 2. **[Build Source](#build-source)** to device (Xcode)
-3. (Optional) **[Enable Advanced Features](#advanced-features)**
+3. *(Optional)* **[Enable Advanced Features](#advanced-features)**
 
 #### <a id="building-requirements-footnote"></a>Requirements:
 
@@ -109,7 +109,7 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 #### Terminal
 The Terminal app can be found in: */Applications/Utilities*
 
-1. (Optional) Choose an install directory with `cd [path]`<br> 
+1. *(Optional)* Choose an install directory with `cd [path]`<br> 
   <sup>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sup><br> 
 2. Download source with `git clone https://github.com/Provenance-Emu/Provenance.git`
 4. Navigate to the directory with `cd Provenance`
@@ -315,7 +315,7 @@ If you are having trouble building or side-loading the app, check for your issue
 - You have made too many Bundle IDs (App IDs) in one week on a free Apple developer account. Stop making new Bundle IDs and revert to one you already made. You are chasing the wrong problem. If all else fails, use a different Apple ID, and make only one new, unique Bundle ID with it (and save it for later when you need to re-sign in 7 days).
 
 #### `something something …Mupen` build error
-- You are missing submodules and **do not** download .zip from GitHub. You need to use Terminal. Go back to [Get Source](#get-source) and **do not** skip any steps. 
+- You are missing submodules. **do not** download .zip from GitHub. Use Terminal. Go back to [Get Source](#get-source) and **do not** skip any steps. 
 
 ### Unsupported arch
 - You are probably trying to build for a 32-bit device. Provenance only support 64bit devices at this time.  as only mupen64plus requires 64-bit at this time, try this as a **workaround**: Remove the mupen64plus framework from the apps `Embed` and `Link` stages and from the `Build → Targets` list in the `Edit Scheme…` settings.
