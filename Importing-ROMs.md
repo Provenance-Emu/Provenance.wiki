@@ -29,19 +29,20 @@
 <!------------------------------>
 
 
-Provenance supports multiple ways to import ROMs, including _single-drop_ mass-uploading:[°](#contents-footnote)
-- ⬆️&nbsp; **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server) · for iOS & tvOS
+Provenance supports multiple ways to import ROMs, including _single-drop_ mass-uploading:[¹](#contents-footnote)
+- ⬆️&nbsp; **<a id="contents-footnote"></a>[Uploading](#uploading)** (via built-in Web Server)<sup><sub>⏬</sub></sup> · for iOS & tvOS
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
 - ⬇️&nbsp; **[Downloading](#downloading)** (from Mobile Browsers) · for iOS _only_
 - ➡️&nbsp; **[Copying](#copying)** · for iOS _only_
   - [Mobile Apps](#copying)
-  - [AirDrop](#airdrop) · macOS → iOS *or* OS → iOS
-- ⤵️&nbsp; **[Injecting](#injecting)** (with Desktop Apps) · for iOS and ATV4 _only_
+  - [AirDrop](#airdrop) <sup><sub>⏬</sub></sup> · macOS → iOS *or* iOS → iOS
+- ⤵️&nbsp; **[Injecting](#injecting)</sub>** (with Desktop Apps) · for iOS and ATV4 _only_
   - ~iTunes~
   - [Other Tools](#other-tools)
 
-<sub>° [Mass-uploading](#mass-uploading) ROM libraries or uploading multiple ROMs simultaneously is supported via [Uploading](#uploading) (works better with [WebUI](web-server-ui) than WebDav, generally) and [Airdrop](#airdrop) _only_. Avoid mass-uploading multi-disc ROMs.</sub><br>
+<sup>⏬&nbsp; Mass-uploading ROM libraries or uploading multiple ROMs simultaneously is supported.</sup><br>
+<sup>⚠️&nbsp; Avoid mass-uploading multi-disc ROMs.</sup><br>
 
 #### <a id="requirements-footnote"></a>Requirements:
 - 🛑 _All_ ROMs ***must*** be [formatted correctly][formatting-roms] before importing. ([Formatting ROMs][formatting-roms])
@@ -87,9 +88,9 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 
 <sup>¹ [Restoring][restoring-files] files (ROMs, BIOS, Saves, Cover Art) is also supported in both of the above methods.</sup><br>
 
-#### <a id="mass-uploading-requirements-footnote"></a>Mass Uploading
+#### <a id="mass-uploading-requirements-footnote-uploading"></a>Mass Uploading
 
-1. On Computer, store all your favorite ROMs in _one folder._[²](#mass-uploading-requirements-footnote)
+1. On Computer, store all your favorite ROMs in _one folder._[²](#mass-uploading-requirements-footnote-uploading)
 2. Import all ROMs or Custom Art all in one single drop into…
     - `roms` and `Cover Art` <sub>v1.4, previous</sub>
     - `Imports` <sub>1.5+</sub>
@@ -118,10 +119,12 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 
 ### AirDrop
 1. Open AirDrop window via macOS Finder.
-2. Drag & Drop files onto yourself/your device.
+2. Drag & Drop files¹ onto yourself/your device.
 3. Locate and tap `Copy to Provenance` option. Done.
 
 <sub>👤&nbsp; If you don't see yourself in AirDrop, try setting to `Contacts Only` or `Everyone` on both devices.</sub><br>
+<sub>⏬ Mass-uploading is supported, just drag & drop multiple files. Requires all the [requirements](#requirements) be met _before_ [uploading](#uploading).</sub><br>
+
 
 <br>Injecting
 ---------
