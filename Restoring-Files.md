@@ -5,7 +5,7 @@ If you are moving from v1.4 to v1.5b (beta, changing your Bundle ID, or upgradin
 
 At the moment exporting or restoring files such can only be done manually…
 
-<sub>⚠️ DO NOT rely on the beta as your main playing build - to install the beta beside a stable release at the same time, use a different BundleID.</sub><br>
+<sub>⚠️ DO NOT rely on the beta as your main playing build - to install the beta "side-car" or alongside a stable release at the same time, use a different Bundle ID.</sub><br>
 
 
 ## Exporting & Restoring Files
