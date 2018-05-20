@@ -60,7 +60,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 1. Make sure your device's WiFi is turned on and connected to the _same network as your computer._
 2. In Provenance: Turn on the Web Server:
     - Select the `+` button in the Game Library, or…
-    - In Settings, select the `Import/Export` option.[¹](#importing-footnote)
+    - In Settings, select the `Import/Export` option.)
 3. Web Server Active. Make note of the `[device-ip]` 
     - Web UI: `http://[device-ip]`
     - WebDav: `http://[device-ip]:81`
