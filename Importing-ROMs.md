@@ -130,7 +130,7 @@ Provenance supports multiple ways to import ROMs, including _single-drop_ mass-u
 
 ### ~iTunes~
 
-<sub>⚠️&nbsp; iTunes File Sharing support is currently broken… (until resolved, refer to [Other Tools](#other-tools))</sub><br>
+<sub>⚠️&nbsp; iTunes File Sharing support is currently unsupported…
 
 ### <a id="other-tools-footnote"></a>Other Tools
 
