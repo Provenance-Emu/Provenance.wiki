@@ -293,7 +293,7 @@ If you are having trouble building or side-loading the app, check for your issue
 - Change the Bundle IDs of the app targets and extensions, as described in [Build Source](#build-source) steps.
 - If you are using a free Apple developer account, you can only install a total of 3 apps per Apple ID at a time. You must use delete some apps you are signing, or install with different Apple ID and Bundle IDs.
 - If you used to have a free Safari Developer Account which is no longer supported by Apple, you have two options: 
-  1) Upgrade to a _<u>paid</u> [Apple Developer][apple-developer-account] account. 
+  1) Upgrade to a _<u>paid</u>_ [Apple Developer][apple-developer-account] account. 
   2) Use a different Apple ID that _<u>is not</u>_ an expired and deprecated Safari Developer account.
 
  
