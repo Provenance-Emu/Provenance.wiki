@@ -263,7 +263,7 @@ git stash pop
 git submodule update --init --recursive
 ```
 
-<sub>° If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
+<sub>⁉️&nbsp; If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
 
 <!---
 
