@@ -298,8 +298,8 @@ If you are having trouble building or side-loading the app, check for your issue
 
  
 ### Can't install after changing fork / pulling…
-- Check the Bundle IDs haven't been reset to the projects defaults.
-- If not, select your team drop down and reselect your team / name. Sometimes Xcode gets out of sync with the identity being used after a merge / pull / branch change, especially in the extension targets.
+1. Check the Bundle IDs haven't been reset to the projects defaults.
+2. If not, select your team drop down and reselect your team / name. Sometimes Xcode gets out of sync with the identity being used after a merge / pull / branch change, especially in the extension targets.
 
 ### Stuttering sound or lag
 - This probably means you built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, Re-build using `Provenance-Release` (iOS) or `ProvenanceTV-Release` (tvOS) option in Xcode.
