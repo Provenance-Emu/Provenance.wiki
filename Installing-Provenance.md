@@ -240,29 +240,25 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 
 #### Update with Terminal
-1. Run the following command from within the Provenance source folder.<br>
+1. Navigate to the Provenance directory with `cd [path]`<br>
+  <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
+2. Run the following command from within the Provenance source folder.<br>
   <sub>Replace 'deveop' with the branch you are building from: ie. 'master'.</sub><br>
-
 ```
 git pull origin develop
 ```
-
-2. If you've made changes, git will tell you that you your changes would be overwritten by the merge. The easiest way around this is to reset the repo and pull, and then make your changes again (since the only change you should be making is to the Bundle IDs and appgroups…this shouldn't be an issue).<br>
+3. If you've made changes, git will tell you that you your changes would be overwritten by the merge. The easiest way around this is to reset the repo and pull, and then make your changes again (since the only change you should be making is to the Bundle IDs and appgroups…this shouldn't be an issue).<br>
   <sub>Replace 'master' with the branch you are building from: ie. 'develop'.</sub><br>
-
 ```
 git stash
 git reset --hard HEAD
 git pull origin develop
 git stash pop
 ```
-
-3. (Provenance 1.5+) Update submodules: 
-
+4. (Provenance 1.5+) Update submodules: 
 ```
 git submodule update --init --recursive
 ```
-
 <sub>⁉️&nbsp; If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
 
 <!---
