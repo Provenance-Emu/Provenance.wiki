@@ -242,7 +242,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 #### Update with Terminal
 1. Navigate to the Provenance directory with `cd [path]`<br>
   <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
-2. Run the following command from within the Provenance source folder.<br>
+2. Run the following command:<br>
   <sub>Replace 'deveop' with the branch you are building from: ie. 'master'.</sub><br>
 ```
 git pull origin develop
