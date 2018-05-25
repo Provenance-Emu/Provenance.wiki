@@ -70,8 +70,9 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 
 ### Build from Source:
 1. **[Get Source](#get-source)**
-2. **[Build Source](#build-source)** to device (Xcode)
-3. *(Optional)* **[Enable Advanced Features](#advanced-features)**
+2. **[Install / Build Carthage](#install-carthage)**
+3. **[Build Source](#build-source)** to device (Xcode)
+4. *(Optional)* **[Enable Advanced Features](#advanced-features)**
 
 #### <a id="building-requirements-footnote"></a>Requirements:
 
@@ -152,6 +153,15 @@ The simplest way to get the source is to download the .zip directly to your comp
 <sub>&nbsp; ⚠️&nbsp; If building from a dev (beta or feature) branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
 <sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
 
+<br>Install Carthage
+----------------
+1. Beginner way: Install via PKG [Carthage's Releases](https://github.com/Carthage/Carthage/releases)
+2. Developer way: 
+    1. Install HomeBrew if you don't have it. <br>Terminal: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+`
+    2. Install Carthage from HomeBrew. <br>Terminal: `brew install carthage`
+
+Once Carthage is installed, our XCode project will handle automatically compiling any dependencies.
 
 <br>Build Source
 ----------------
