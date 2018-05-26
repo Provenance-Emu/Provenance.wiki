@@ -159,7 +159,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 --------------------
 
 #### Carthage Options
-- .pkg via [Carthage Releases][carthage-releases] or…
+- Download `.pkg` via [Carthage Releases][carthage-releases] or…
 - Terminal via Homebrew *(recommended)*
   1. Install [Homebrew][homebrew] (if you don't have it)<br>
   Terminal: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
