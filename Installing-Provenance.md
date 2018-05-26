@@ -164,7 +164,7 @@ The simplest way to get the source is to download the .zip directly to your comp
   1. Install [Homebrew][homebrew] (if you don't have it)<br>
   Terminal: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 `
-  2. Install Carthage from Homebrew. <br>
+  2. Install Carthage via Homebrew.<br>
   Terminal: `brew install carthage`
 
 Once Carthage is installed, the Provenance Xcode project will automatically handle compiling any dependencies.
