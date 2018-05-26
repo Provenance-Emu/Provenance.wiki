@@ -24,6 +24,8 @@
 [master-zip]: https://github.com/Provenance-Emu/Provenance/archive/master.zip
 [dev-branch]: https://github.com/Provenance-Emu/Provenance/tree/develop
 [branches]: https://github.com/Provenance-Emu/Provenance/branches
+[carthage-releases]: https://github.com/Carthage/Carthage/releases
+[homebrew]: https://brew.sh/
 
 <!------------------------------>
 
@@ -154,14 +156,20 @@ The simplest way to get the source is to download the .zip directly to your comp
 <sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
 
 <br>Install Carthage
-----------------
-1. Beginner way: Install via PKG [Carthage's Releases](https://github.com/Carthage/Carthage/releases)
-2. Developer way: 
-    1. Install HomeBrew if you don't have it. <br>Terminal: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-`
-    2. Install Carthage from HomeBrew. <br>Terminal: `brew install carthage`
+--------------------
 
-Once Carthage is installed, our XCode project will handle automatically compiling any dependencies.
+#### Installation Options
+- Carthage [Releases][carthage-releases] or…
+- Homebrew (recommended)
+  1. Install [Homebrew][homebrew] (If you don't have it) <br>Terminal: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+`
+  2. Install Carthage from Homebrew. <br>Terminal: `brew install carthage`
+
+Once Carthage is installed, our Xcode project will automatically handle compiling any dependencies.
+
+<sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
+
+
 
 <br>Build Source
 ----------------
@@ -327,6 +335,12 @@ If you are having trouble building or side-loading the app, check for your issue
 
 ### Duplicate app
 - If app installs or updates as a duplicate app instead of updating existing installation, you need delete it and  use the _same_ Bundle ID as your original build or you'll end up with a double installation…
+
+#### `Linking…carthage/…Error: Permission denied @ dir_s_mkdir - /usr/local/Frameworks…`
+- Just a permissions error with the directory, it can be fixed with:<br>
+`sudo mkdir /usr/local/Frameworks`<br>
+`sudo chown $(whoami):admin /usr/local/Frameworks`<br>
+`brew link carthage`
 
 <br>
 
