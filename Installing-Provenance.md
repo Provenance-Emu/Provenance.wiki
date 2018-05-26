@@ -72,7 +72,7 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 
 ### Build from Source:
 1. **[Get Source](#get-source)**
-2. **[Install / Build Carthage](#install-carthage)**
+2. **[Install Carthage](#install-carthage)**
 3. **[Build Source](#build-source)** to device (Xcode)
 4. *(Optional)* **[Enable Advanced Features](#advanced-features)**
 
@@ -158,16 +158,18 @@ The simplest way to get the source is to download the .zip directly to your comp
 <br>Install Carthage
 --------------------
 
-#### Installation Options
-- Carthage [Releases][carthage-releases] or…
-- Homebrew (recommended)
-  1. Install [Homebrew][homebrew] (If you don't have it) <br>Terminal: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+#### Carthage Options
+- .pkg via [Carthage Releases][carthage-releases] or…
+- Terminal via Homebrew *(recommended)*
+  1. Install [Homebrew][homebrew] (if you don't have it)<br>
+  Terminal: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 `
-  2. Install Carthage from Homebrew. <br>Terminal: `brew install carthage`
+  2. Install Carthage from Homebrew. <br>
+  Terminal: `brew install carthage`
 
-Once Carthage is installed, our Xcode project will automatically handle compiling any dependencies.
+Once Carthage is installed, the Provenance Xcode project will automatically handle compiling any dependencies.
 
-<sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
+<sub>💢&nbsp; If you get stuck or run into any errors, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 
 
