@@ -159,16 +159,24 @@ The simplest way to get the source is to download the .zip directly to your comp
 --------------------
 
 #### Carthage Options
-- Download `.pkg` via [Carthage Releases][carthage-releases] or…
-- Terminal via Homebrew *(recommended)*
-  1. Install [Homebrew][homebrew] (if you don't have it)<br>
-  Terminal: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-`
-  2. Install Carthage via Homebrew.<br>
-  Terminal: `brew install carthage`
+- [Installer](#carthage-installer) or…
+- [Homebrew](#carthage-homebrew) *(recommended)*
 
-Once Carthage is installed, the Provenance Xcode project will automatically handle compiling any dependencies.
+### <a id="carthage-installer"></a>Installer
+1. Download the `.pkg` from [Carthage Releases][carthage-releases].
+2. Open it and install. 
+3. [Continue…](#build-source)
 
+### <a id="carthage-homebrew"></a>Homebrew
+
+1. Install [Homebrew][homebrew] *(if you don't have it)* in Terminal¹ with:<br>
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+2. Install Carthage via Homebrew with: `brew install carthage` ²
+3. [Continue…](#build-source)
+
+
+<sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
+<sub>² Once Carthage is installed, the Provenance Xcode project will automatically handle compiling any dependencies.</sub><br>
 <sub>💢&nbsp; If you get stuck or run into any errors, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 
