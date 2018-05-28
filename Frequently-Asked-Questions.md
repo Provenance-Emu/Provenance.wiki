@@ -16,6 +16,8 @@
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
 
+[controls]: https://bit.ly/2LDZNzI
+
 [issues]: https://github.com/Provenance-Emu/Provenance/issues
 [issues-crash]: https://github.com/Provenance-Emu/Provenance/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Acrash
 [pulls]: https://github.com/Provenance-Emu/Provenance/pulls
@@ -40,6 +42,9 @@ Make sure you follow _each_ and _every_ step when [Installing][installing]. **Do
 
 ## What systems are supported?
 A full list of currently supported systems can be found on the [Supported Systems][supported-systems] wiki.
+
+## What are the controls / controller mapping?
+Mapped controls to both Standard and Extended MFi Gamepad profiles for all systems can be found in [MFi Controls][controls]
 
 ## Where can I get ROMs, or BIOS?
 Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Anything outside of this, you are on your own. 
