@@ -43,8 +43,11 @@ Make sure you follow _each_ and _every_ step when [Installing][installing]. **Do
 ## What systems are supported?
 A full list of currently supported systems can be found on the [Supported Systems][supported-systems] wiki.
 
-## What are the controls / controller mapping?
-Mapped controls to both Standard and Extended MFi Gamepad profiles for all systems can be found in [MFi Controls][controls]
+## Can I use a controller?
+Yes. Controllers using Apple's standard MFi format are 100% supported. Some non-standard iCade-type controllers.
+
+## What are the controls?
+Mapped controls for both Standard and Extended MFi profiles for all systems can be found in [MFi Controls][controls]
 
 ## Where can I get ROMs, or BIOS?
 Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Anything outside of this, you are on your own. 
