@@ -166,19 +166,18 @@ Converting Formats
 
 ### UnECM
 
-## <a id="batching-mac"></a>Mac
+#### <a id="batching-mac"></a>Mac
 1. Install [Homebrew][homebrew] *(if you don't have it)* in Terminal¹ with:<br>
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-2. Install via Homebrew with: `brew install ecm` ²
-3. Use `unecem [path to .ecm file]` to restore the original format. 
+2. Install ecm/unecm via Homebrew with: `brew install ecm`
+3. Use `unecm [path to .ecm file]` to restore the original format. 
 
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
-<sub>² Once Carthage is installed, the Provenance Xcode project will automatically handle compiling any dependencies.</sub><br>
 <sub>💢&nbsp; If you get stuck or run into any errors, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 
-## Windows
+#### Windows
 *(coming later…)*
 
 ----
