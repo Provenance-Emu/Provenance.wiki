@@ -46,24 +46,25 @@ In Provenance, certain emulator cores require BIOS files in order to play.
 |              | WonderSwan Color                                    |      |
 | NEC          | PC Engine / TurboGrafx-16                           |      |
 |              |[PC Engine Super CD-ROM² System / TurboGrafx-CD](#nec-pc-engine-cd-rom-system--turbografx-cd)| ✅   |
+|              | PC Engine SuperGrafx                                |      |
 |              |[PC-FX](#nec-pc-fx)                                  | ✅   |
 | NGK          | Neo Geo Pocket                                      |      |
 |              | Neo Geo Pocket Color                                |      |
 | Nintendo     | Nintendo Entertainment System / Famicom             |      |
 |              |[Famicom Disk System](#nintendo-famicom-disk-system) | ✅   |
 |              | Game Boy                                            |      |
-|              | Game Boy Color                                      |      |
 |              | Super Nintendo Entertainment System / Super Famicom |      |
+|              | Game Boy Color                                      |      |
 |              | Virtual Boy                                         |      |
 |              | Nintendo 64                                         |      |
 |              | Game Boy Advance                                    |      |
 |              | Pokemon mini                                        |      |
-| Sega         | Master System                                       |      | 
-|              | SG-1000                                             |      |
+| Sega         | SG-1000                                             |      | 
+|              | Master System                                       |      |
 |              | Genesis / Mega Drive                                |      |
 |              | Game Gear                                           |      |
-|              | 32X                                                 |      |
 |              |[Sega CD / Mega CD](#sega-cd--mega-cd)               | ✅×3 |
+|              | 32X                                                 |      |
 | Sony         |[PlayStation](#sony-playstation)                     | ✅×3 |
 
 ## Specifications
