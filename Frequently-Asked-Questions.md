@@ -7,6 +7,8 @@
 [formatting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs
 [formatting-multi-file-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#multi-file-roms
 [formatting-multi-disc-games]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#multi-disc-games
+[supported-formats]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#supported-formats
+[converting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#converting-roms
 [importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 [bios-requirements]: https://github.com/Provenance-Emu/Provenance/wiki/BIOS-Requirements
@@ -89,7 +91,10 @@ Could be any number of the following reasons:
 File format and/or filename requirements are specified in [Formatting ROMs][formatting-roms].
 
 ## How do I convert ROM formats?
-Some formats like `.bin` vs `.md` are really just different filename extensions for the same `.bin` format, to simplify identifying shared formats across systems and avoid conflicts.
+- Cartridge-based ROMs generally do not need converting. Formats like `.bin` vs `.md` or `gen` (Sega Genesis) or `.sfc` vs `.smc` (Super Nintendo) are generally just different filename extensions for the same format to simplify identifying shared formats across systems and avoid conflicts. They are basically interchangeable and you can simply rename them to a [supported extension][supported-formats].
+- For CD-based ROMs, there are *only* certain [supported formats][supported-formats]
+  - If supported, you may just be missing an additional file like a .cue file for a [multi-file rom][formatting-multi-file-roms]. If so, you may want to check out the archives at [redump.org][redump] in order to restore it properly.
+  - If your filetypes are not supported (`.iso`, `.mds`, .nrg`, etc…) or have been restructured via ECM (ie. `.bin.ecm`) you may need to convert them. Instructions can be found in Formatting ROMs: [Converting Formats][converting-roms].
 
 ## Why is the app running slow or stuttering?
 - You might have built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, [Re-build][installing-building] using `Provenance-Release` (iOS) or `ProvenanceTV-Release` (tvOS) in Xcode.
