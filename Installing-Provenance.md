@@ -24,6 +24,7 @@
 [master-zip]: https://github.com/Provenance-Emu/Provenance/archive/master.zip
 [dev-branch]: https://github.com/Provenance-Emu/Provenance/tree/develop
 [branches]: https://github.com/Provenance-Emu/Provenance/branches
+[carthage]: https://github.com/Carthage/Carthage/
 [carthage-releases]: https://github.com/Carthage/Carthage/releases
 [homebrew]: https://brew.sh/
 
@@ -82,11 +83,12 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
   - on a Mac, Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos])
 - [Xcode][apple-xcode] 9.3+
 - iOS 10+ / tvOS 10+ SDKs
-- Free [Apple Developer Account](http://developer.apple.com)
+- <u>Free</u> [Apple Developer Account][apple-developer-account] (at a minimum)
+- [Carthage][carthage] (see Build Source: [Step 2](#install-carthage))
 - Connections:
-  - iPhone / iPad: Lightning → USB-A / USB-C cable¹
-  - Apple TV 4: USB-C → USB-C / USB-C cable¹
-  - Apple TV 4K: WiFi² ([Instructions][atv4k-xcode])
+  - iPhone / iPad: &nbsp; `Lightning` → `USB-A / USB-C` cable¹
+  - Apple TV 4: &nbsp;&nbsp;&nbsp;&nbsp; `USB-C` → `USB-C / USB-C` cable¹
+  - Apple TV 4K: &nbsp;&nbsp; `WiFi`² ([Instructions][atv4k-xcode])
 
 <sub>¹ Depends on which [ports][apple-ports] you have.</sub><br>
 <sup>² USB ports have been discontinued on Apple TV 4K+, and will have to be [paired to Xcode over WiFi][atv4k-xcode].</sup><br>
