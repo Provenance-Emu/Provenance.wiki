@@ -74,6 +74,12 @@ This is usually due to one of the following reasons…
 
 ⚠️ If using beta this could be a bug… check the open [Issues][issues], specifically labelled: [`crash`][issues-crash]
 
+## Why is [insert game here] crashing?
+Could be any number of multiple reasons:
+1. You could have a bad ROM. Replace it.
+2. Your BIOS files might be wrong, even if named correctly. Check md5 hashes of your BIOS files as compared to what is listed in [BIOS Requirements][bios-requirements] to be certain.
+3. Unfortunately, not all emulator cores feature 100% compatibility with all games. If the system has more than one core option [which is shown at launch [ie. Game Boy: `Gambatte` vs `mednafen`], try the alternate core for that game specifically.
+
 ## Why is the app running slow or stuttering?
 - You might have built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, [Re-build][installing-building] using `Provenance-Release` (iOS) or `ProvenanceTV-Release` (tvOS) in Xcode.
 - On older devices, to speed up N64, change `#define FORCE_RICE_VIDEO 0` to `#define FORCE_RICE_VIDEO 1` in [MupenGameCore.m][mupen-core-line34]
