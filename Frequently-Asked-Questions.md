@@ -8,7 +8,7 @@
 [formatting-multi-file-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#multi-file-roms
 [formatting-multi-disc-games]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#multi-disc-games
 [supported-formats]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#supported-formats
-[converting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#converting-roms
+[converting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#converting-formats
 [importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 [bios-requirements]: https://github.com/Provenance-Emu/Provenance/wiki/BIOS-Requirements
