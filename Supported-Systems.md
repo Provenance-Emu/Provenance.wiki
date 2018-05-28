@@ -23,6 +23,7 @@
 |              | WonderSwan Color                                    |
 | NEC          | PC Engine / TurboGrafx-16                           |
 |              | PC Engine Super CD-ROM² System / TurboGrafx-CD      |
+|              | SuperGrafx                                          |
 |              | PC-FX                                               |
 | NGK          | Neo Geo Pocket                                      |
 |              | Neo Geo Pocket Color                                | 
