@@ -169,7 +169,7 @@ Converting Formats
 #### <a id="batching-mac"></a>Mac
 1. Install [Homebrew][homebrew] *(if you don't have it)* in Terminal¹ with:<br>
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-2. Install ecm/unecm via Homebrew with: `brew install ecm`
+2. Install via Homebrew with: `brew install ecm`
 3. Use `unecm [path to .ecm file]` to restore the original format. 
 
 
