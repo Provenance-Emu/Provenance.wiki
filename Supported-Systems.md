@@ -25,8 +25,6 @@
 |              | PC Engine Super CD-ROM² System / TurboGrafx-CD      | 12/4 · 1988|
 |              | PC Engine SuperGrafx                                | 12/8 · 1989|
 |              | PC-FX                                               | 12/23 · 1994|
-| NGK          | Neo Geo Pocket                                      | 10/28 · 1998|
-|              | Neo Geo Pocket Color                                | 3/16 · 1999|
 | Nintendo     | Nintendo Entertainment System / Famicom             | 7/15 · 1983|
 |              | Famicom Disk System                                 | 2/21 · 1986|
 |              | Game Boy                                            | 4/21 · 1989|
@@ -42,6 +40,8 @@
 |              | Game Gear                                           | 10/6 · 1990|
 |              | Sega CD / Mega CD                                   | 12/12 · 1991|
 |              | 32X                                                 | 11/21 · 1994 |
+| SNK          | Neo Geo Pocket                                      | 10/28 · 1998|
+|              | Neo Geo Pocket Color                                | 3/16 · 1999|
 | Sony         | PlayStation                                         | 12/3 · 1994|
 
 For system requirements, refer to [BIOS Requirements][bios-requirements].<br>
