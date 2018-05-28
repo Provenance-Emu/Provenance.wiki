@@ -48,24 +48,25 @@ Supported Formats
 |              | WonderSwan Color                                   | `.wsc`                                  |
 | NEC          | PC Engine / TurboGrafx-16                          | `.pce `                                 |
 || PC Engine CD-ROM² System / TurboGrafx-CD | `.cue + .bin/iso`, <br>`.ccd + .img + .sub` <br><sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>|
+|              | PC Engine SuperGrafx                               ||
 |      | PC-FX             | `.cue + .bin/iso`, <br>`.ccd + .img + .sub` <br><sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>|
 | NGK          | Neo Geo Pocket                                     | `.ngp `                                 |
 |              | Neo Geo Pocket Color                               | `.ngc`, `.ngpc`, `.npc`               |
 | Nintendo     | Nintendo Entertainment System / Famicom            | `.nes`                                 |
 |              | Famicom Disk System                                | `.fds`                                  |
 |              | Game Boy                                           | `.gb `                                |
-|              | Game Boy Color                                     | `.gbc`, `.sgb`                        |
 |              | Super Nintendo Entertainment System / Super Famicom | `.snes`, `.smc`, `.sfc`, `.fig`       |
+|              | Game Boy Color                                     | `.gbc`, `.sgb`                        |
 |              | Virtual Boy                                        | `.vb`                                 |
 |              | Nintendo 64                                        | `.n64`, `.z64  `                          |
 |              | Game Boy Advance                                   | `.gba`                                  |
 |              | Pokemon mini                                       | `.min`                                  |
-| Sega         | Master System                                      | `.sms `                                 | 
-|              | SG-1000                                            | `.sg`                                   |
+| Sega         | SG-1000                                            | `.sg`                                   |
+|              | Master System                                      | `.sms `                                 | 
 |              | Genesis / Mega Drive                       | `.md`, `.smd`, `.gen` <sub><sup>*(.bin)*</sup></sub>|
 |              | Game Gear                                          | `.gg`                                   |
-|              | 32X                                                | `.32X`, `.32x`                            |
 |              | Sega CD / Mega CD | `.cue + .bin` <sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>   |
+|              | 32X                                                | `.32X`, `.32x`                            |
 | Sony         | Playstation       | `.cue + .bin` <sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>   |
 
 - Unsupported extension (.ext)? Try renaming it to a supported one, listed above.
