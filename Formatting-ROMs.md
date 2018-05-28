@@ -23,10 +23,14 @@ To avoid any issues with [Importing ROMs][importing-roms], check to make sure yo
   - [ROM Archives](#rom-archives)
   - [Multi-file ROMs](#multi-file-roms)
   - [Multi-disc Games](#multi-disc-games)
-- 📦&nbsp; **[Archiving](#archiving)**
+- 🔀&nbsp; **[Converting Formats][#converting-formats]**
+  - [UnECM](#unecm) · restore original format from `.ecm` files
+- 🔽&nbsp; **[Archiving](#archiving)**
 - ⏩&nbsp; **[Batching](#batching)** · *batch renaming and (re)archiving*
-  - [Mac](#mac)
-  - [Windows](#windows)
+
+
+
+
 
 ----
 
@@ -153,18 +157,44 @@ All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z`
 
 ----
 
+Converting Formats
+------------------
+- Cartridge-based ROMs generally do not need converting. Formats like `.bin` vs `.md` or `gen` (Sega Genesis) or `.sfc` vs `.smc` (Super Nintendo) are generally just different filename extensions for the same format to simplify identifying shared formats across systems and avoid conflicts. They are basically interchangeable and you can simply rename them to a [supported extension][supported-formats].
+- For CD-based ROMs, there are *only* certain [supported formats][supported-formats]…
+  - If supported, you may just be missing an additional file like a .cue file for a [multi-file rom][formatting-multi-file-roms]. If so, you may want to check out the archives at [redump.org][redump] in order to restore it properly.
+  - If your filetypes are not supported (`.iso`, `.mds`, `.nrg`, etc…) or have been restructured via `ecm` (ie. `.bin.ecm`) you may need to convert them. Instructions can be found in Formatting ROMs: [Converting Formats][converting-roms].
+
+### UnECM
+
+## <a id="batching-mac"></a>Mac
+1. Install [Homebrew][homebrew] *(if you don't have it)* in Terminal¹ with:<br>
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+2. Install via Homebrew with: `brew install ecm` ²
+3. Use `unecem [path to .ecm file]` to restore the original format. 
+
+
+<sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
+<sub>² Once Carthage is installed, the Provenance Xcode project will automatically handle compiling any dependencies.</sub><br>
+<sub>💢&nbsp; If you get stuck or run into any errors, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
+
+
+## Windows
+*(coming later…)*
+
+----
+
 Archiving
--------------
+---------
 
-### Mac
+### <a id="archiving-mac"></a>Mac
 
-#### <a id="mac-batching-requirements"></a>Requirements:
+#### <a id="archiving-mac-requirements"></a>Requirements:
 - [The Unarchiver][unarchiver]
 - [Keka][archiver]
 
 #
 
-#### Setup
+#### <a id="archiving-mac-setup"></a>Setup
 1. Set your default app unarchiving (`.zip`, `.7z`, `.rar`, etc…) to The Unarchiver:
    1. Select a single archive per filetype and File→Get Info (`⌘I`)
    2. Change `Open with:` to The Unarchiver and hit `Change All…`.
@@ -172,23 +202,24 @@ Archiving
    - [x] Solid archive  
    - [x] Exclude Mac resource forks
    - [x] Delete file(s) after compression
-#### Archive
+
+#### <a id="archiving-mac-archive"></a>Archive
 1. Drag & Drop ROM file (or files if multi-file ROM, such as `.bin/.cue`) onto Keka. Done.
 
 <sup>⚠️&nbsp; Loose files *only*. DO NOT contain folder(s) within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
 
-### Windows
-*(coming soon…)*
+### <a id="archiving-windows"></a>Windows
+*(coming later…)*
 
 <sup>⚠️&nbsp; Loose files *only*. DO NOT contain folder(s) within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
 
 ----
 
 Batching
--------------
+--------
 ⚠️ This only applies to single file ROMs. DO NOT batch process multi-file ROMs.
 
-### Mac
+### <a id="batching-mac"></a>Mac
 
 1. Setup and Requirements from [Archiving](#archiving).
 
@@ -207,7 +238,7 @@ Batching
 
 #
 
-### Windows
+### <a id="batching-windows"></a>Windows
 
 **If Renaming files…** 
 1. Open the Command Prompt with `⊞R` and type `cmd`
@@ -216,8 +247,7 @@ Batching
 3. *Example:* `rename *.bin *.md`
 
 
-&nbsp;
-----
+#
 
 #### <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
 - Folders within an archive will result in crash. Archive loose files *only.*
