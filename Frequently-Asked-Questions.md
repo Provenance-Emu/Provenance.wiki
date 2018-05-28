@@ -27,6 +27,7 @@
 [pulls]: https://github.com/Provenance-Emu/Provenance/pulls
 [commits]: https://github.com/Provenance-Emu/Provenance/commits/develop
 
+[redump]: http://redump.org
 [mupen-core-line34]: https://github.com/Provenance-Emu/Provenance/blob/574f6834573392b57d9b6c5b58d84620844700a8/PVMupen64Plus/MupenGameCore.m#L34
 
 [discord-general]: https://discord.gg/4TK7PU5
