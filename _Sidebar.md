@@ -16,6 +16,8 @@
 - [N64: High-Res Textures](https://github.com/jasarien/Provenance/wiki/Instructions:-N64:-High-Resolution-Textures)
 #
 
+
 **[Frequently Asked Questions](https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions)**<br>
+**[Controls](https://bit.ly/2LDZNzI)**<br>
 **[Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)**<br>
-**[Release Roadmap](https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open)**
+**[Release Roadmap](https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open)**<br>
