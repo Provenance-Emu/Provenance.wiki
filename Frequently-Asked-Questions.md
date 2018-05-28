@@ -42,7 +42,28 @@ _Before_ posting new issues or asking the team or community, please check these 
 
 🗯 If you still cannot find the answers you're looking for… you may ask for [help][discord-help] on our Discord.
 
-## Why does Provenance not install?
+
+## <br>Why— 
+🛑 **STOP!** *Before you continue…*
+
+> ### Where did you install the app from?
+
+- **Official Provenance GitHub**: 👍<br>
+- **Elsewhere**: 👎 *read below…*
+
+🚫 3rd-party builds are NOT supported nor approved. They are: not current, probably buggy and generally unsafe *(unapproved modifications, malware, adware and may require backdoor profiles).* We recommend you…
+1. Delete the 3rd-party app and any profiles they may have installed.
+2. Boycott them *(stop using, sharing, or supporting their sites).*
+3. Re-install from the *official* source *only*: [Installing Provenance][installing]
+
+—or we cannot help you.
+
+<sub>The 3rd-parties ***do not*** help this community *whatsoever,* causing us wasted time with limited resources.</sub><br>
+<sup>…they also unrightly profit off of the work of this open source team that for <u>free</u>.</sup><br>
+
+-----
+
+## <br>Why does Provenance not install?
 Make sure you follow _each_ and _every_ step when [Installing][installing]. **Do not** skip anything or make any assumptions. If stuck, refer to [Troubleshooting][installing-troubleshooting]. If still stuck…ask for [help][discord-help] on our Discord.
 
 ## What systems are supported?
