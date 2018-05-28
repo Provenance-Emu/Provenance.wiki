@@ -44,10 +44,10 @@ Make sure you follow _each_ and _every_ step when [Installing][installing]. **Do
 A full list of currently supported systems can be found on the [Supported Systems][supported-systems] wiki.
 
 ## Can I use a controller?
-Yes. Controllers using Apple's standard MFi format are 100% supported. Provenance also supports some non-standard iCade-type controllers (8bitdo, etc…).
+Yes. Controllers using Apple's standard MFi format are 100% supported. Provenance also supports some non-standard iCade-type controllers (8bitdo, etc).
 
 ## What are the controls?
-Mapped controls for both Standard and Extended MFi profiles for all systems can be found in [MFi Controls][controls]
+Mapped controls for both Standard and Extended MFi gamepad profiles for all systems can be found in [MFi Controls][controls]
 
 ## Where can I get ROMs, or BIOS?
 Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Anything outside of this, you are on your own. 
