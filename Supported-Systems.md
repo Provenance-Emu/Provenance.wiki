@@ -16,12 +16,12 @@
 | Manufacturer | System                                              | Released  |
 |--------------|-----------------------------------------------------|-----------|
 | Atari        | 2600                                                | 9/11 · 1977|
-|              | 5200                                                | 11 · 1982|
-|              | 7800                                                | 5 · 1986|
-|              | Lynx                                                ||
-| Bandai       | WonderSwan                                          ||
-|              | WonderSwan Color                                    ||
-| NEC          | PC Engine / TurboGrafx-16                           ||
+|              | 5200                                                | 11/? · 1982|
+|              | 7800                                                | 5/? · 1986|
+|              | Lynx                                                | 9/1 · 1989|
+| Bandai       | WonderSwan                                          | March 4, 1999|
+|              | WonderSwan Color                                    | December 9, 2000|
+| NEC          | PC Engine / TurboGrafx-16                           | |
 |              | PC Engine Super CD-ROM² System / TurboGrafx-CD      ||
 |              | PC Engine SuperGrafx                                | 12/8 · 1989|
 |              | PC-FX                                               ||
