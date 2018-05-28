@@ -5,6 +5,7 @@
 [installing-building]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance/#building
 [installing-troubleshooting]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance/#troubleshooting-alt
 [formatting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs
+[formatting-multi-disc-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#multi-file-roms
 [importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 [bios-requirements]: https://github.com/Provenance-Emu/Provenance/wiki/BIOS-Requirements
@@ -74,11 +75,19 @@ This is usually due to one of the following reasons…
 
 ⚠️ If using beta this could be a bug… check the open [Issues][issues], specifically labelled: [`crash`][issues-crash]
 
-## Why is [insert game here] crashing?
+## Why does [insert game here] not work or crash?
 Could be any number of multiple reasons:
-1. You could have a bad ROM. Replace it.
-2. Your BIOS files might be wrong, even if named correctly. Check md5 hashes of your BIOS files as compared to what is listed in [BIOS Requirements][bios-requirements] to be certain.
-3. Unfortunately, not all emulator cores feature 100% compatibility with all games. If the system has more than one core option [which is shown at launch [ie. Game Boy: `Gambatte` vs `mednafen`], try the alternate core for that game specifically.
+1. You could have a *bad* ROM. Replace it.
+2. Your ROMs might be not be using a supported extension or file format. Refer to [Formatting ROMs][formatting-roms].
+2. If multi-file ROM (ie. `.cue + .bin`), check if the filenames match the .cue file contents. Refer to Formatting ROMs: [Multi-Disc ROMs][formatting-multi-disc-roms].
+3. Your BIOS files might be wrong, even if named correctly. Check md5 hashes of your BIOS files as compared to what is listed in [BIOS Requirements][bios-requirements] to be certain.
+4. Unfortunately, not all emulator cores feature 100% compatibility with all ROMs. If the system has more than one core option [which is shown at launch (ie. NES: `FCEUX` vs `mednafen`), unless you've specified a preferred core for that particular ROM or system], try the alternate core for that game specifically.
+
+## What format do ROMs need to be?
+File format and/or filename requirements are specified in [Formatting ROMs][formatting-roms].
+
+## How do I convert ROM formats?
+Some formats like `.bin` vs `.md` are really just different filename extensions for the same `.bin` format, to simplify identifying shared formats across systems and avoid conflicts.
 
 ## Why is the app running slow or stuttering?
 - You might have built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, [Re-build][installing-building] using `Provenance-Release` (iOS) or `ProvenanceTV-Release` (tvOS) in Xcode.
