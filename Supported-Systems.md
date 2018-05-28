@@ -25,24 +25,24 @@
 |              | PC Engine Super CD-ROM² System / TurboGrafx-CD      | 12/4 · 1988|
 |              | PC Engine SuperGrafx                                | 12/8 · 1989|
 |              | PC-FX                                               | 12/23 · 1994|
-| NGK          | Neo Geo Pocket                                      | |
-|              | Neo Geo Pocket Color                                | |
-| Nintendo     | Nintendo Entertainment System / Famicom             | |
-|              | Famicom Disk System                                 | |
-|              | Game Boy                                            | |
-|              | Game Boy Color                                      | |
-|              | Super Nintendo Entertainment System / Super Famicom | |
-|              | Virtual Boy                                         | |
-|              | Nintendo 64 <sup><sub>**v1.5+ *only***</sub></sup>  | |
-|              | Game Boy Advance                                    | |
-|              | Pokemon mini                                        | |
-| Sega         | Master System                                       | |
-|              | SG-1000                                             | |
-|              | Genesis / Mega Drive                                | |
-|              | Game Gear                                           | |
-|              | Sega CD / Mega CD                                   | |
-|              | 32X                                                 | 1994 |
-| Sony         | PlayStation                                         | |
+| NGK          | Neo Geo Pocket                                      | 10/28 · 1998|
+|              | Neo Geo Pocket Color                                | 3/16 · 1999|
+| Nintendo     | Nintendo Entertainment System / Famicom             | 7/15 · 1983|
+|              | Famicom Disk System                                 | 2/21 · 1986|
+|              | Game Boy                                            | 4/21 · 1989|
+|              | Super Nintendo Entertainment System / Super Famicom | 11/21 · 1990|
+|              | Game Boy Color                                      | 10/21 · 1998|
+|              | Virtual Boy                                         | 7/21 · 1995|
+|              | Nintendo 64 <sup><sub>**v1.5+ *only***</sub></sup>  | 6/23 · 1996|
+|              | Game Boy Advance                                    | 3/21 · 2001|
+|              | Pokemon mini                                        | 11/16 · 2001|
+| Sega         | SG-1000                                             | 7/15 · 1983|
+|              | Master System                                       | 10/20 · 1985|
+|              | Genesis / Mega Drive                                | 10/29 · 1988|
+|              | Game Gear                                           | 10/6 · 1990|
+|              | Sega CD / Mega CD                                   | 12/12 · 1991|
+|              | 32X                                                 | 11/21 · 1994 |
+| Sony         | PlayStation                                         | 12/3 · 1994|
 
 For system requirements, refer to [BIOS Requirements][bios-requirements].<br>
 For supported file formats, refer to [Formatting ROMs][formatting-roms].
