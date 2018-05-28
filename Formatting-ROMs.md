@@ -50,8 +50,6 @@ Supported Formats
 || PC Engine Super CD-ROM² System / TurboGrafx-CD | `.cue + .bin/iso`, <br>`.ccd + .img + .sub` <br><sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>|
 |              | PC Engine SuperGrafx                               ||
 |      | PC-FX             | `.cue + .bin/iso`, <br>`.ccd + .img + .sub` <br><sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>|
-| NGK          | Neo Geo Pocket                                     | `.ngp `                                 |
-|              | Neo Geo Pocket Color                               | `.ngc`, `.ngpc`, `.npc`               |
 | Nintendo     | Nintendo Entertainment System / Famicom            | `.nes`                                 |
 |              | Famicom Disk System                                | `.fds`                                  |
 |              | Game Boy                                           | `.gb `                                |
@@ -67,6 +65,8 @@ Supported Formats
 |              | Game Gear                                          | `.gg`                                   |
 |              | Sega CD / Mega CD | `.cue + .bin` <sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>   |
 |              | 32X                                                | `.32X`, `.32x`                            |
+| SNK          | Neo Geo Pocket                                     | `.ngp `                                 |
+|              | Neo Geo Pocket Color                               | `.ngc`, `.ngpc`, `.npc`               |
 | Sony         | Playstation       | `.cue + .bin` <sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>   |
 
 - Unsupported extension (.ext)? Try renaming it to a supported one, listed above.
