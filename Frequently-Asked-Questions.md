@@ -5,7 +5,8 @@
 [installing-building]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance/#building
 [installing-troubleshooting]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance/#troubleshooting-alt
 [formatting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs
-[formatting-multi-disc-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#multi-file-roms
+[formatting-multi-file-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#multi-file-roms
+[formatting-multi-disc-games]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#multi-disc-games
 [importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 [bios-requirements]: https://github.com/Provenance-Emu/Provenance/wiki/BIOS-Requirements
@@ -48,7 +49,7 @@ A full list of currently supported systems can be found on the [Supported System
 Yes. Controllers using Apple's standard MFi format are 100% supported. Provenance also supports some non-standard iCade-type controllers (8bitdo, etc).
 
 ## What are the controls?
-Mapped controls for both Standard and Extended MFi gamepad profiles for all systems can be found in [MFi Controls][controls]
+A full list of mapped controls for both Standard and Extended MFi gamepad profiles for all systems can be found in [MFi Controls][controls].
 
 ## Where can I get ROMs, or BIOS?
 Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Anything outside of this, you are on your own. 
@@ -75,13 +76,14 @@ This is usually due to one of the following reasons…
 
 ⚠️ If using beta this could be a bug… check the open [Issues][issues], specifically labelled: [`crash`][issues-crash]
 
-## Why does [insert game here] not work or crash?
-Could be any number of multiple reasons:
+## Why does *[insert game here]* not work or crash?
+Could be any number of the following reasons:
 1. You could have a *bad* ROM. Replace it.
 2. Your ROMs might be not be using a supported extension or file format. Refer to [Formatting ROMs][formatting-roms].
-2. If multi-file ROM (ie. `.cue + .bin`), check if the filenames match the .cue file contents. Refer to Formatting ROMs: [Multi-Disc ROMs][formatting-multi-disc-roms].
-3. Your BIOS files might be wrong, even if named correctly. Check md5 hashes of your BIOS files as compared to what is listed in [BIOS Requirements][bios-requirements] to be certain.
-4. Unfortunately, not all emulator cores feature 100% compatibility with all ROMs. If the system has more than one core option [which is shown at launch (ie. NES: `FCEUX` vs `mednafen`), unless you've specified a preferred core for that particular ROM or system], try the alternate core for that game specifically.
+3. If multi-file ROM (ie. `.cue + .bin`), check if the filenames match the .cue file contents. Refer to Formatting ROMs: [Multi-File ROMs][formatting-multi-disc-roms].
+5. Multi-disc Games require an `.m3u` file in order to swap discs. Refer to Formatting ROMs: [Multi-Disc Games][formatting-multi-disc-games].
+4. Your BIOS files might be wrong, even if named correctly. Check md5 hashes of your BIOS files as compared to what is listed in [BIOS Requirements][bios-requirements] to be certain.
+5. Unfortunately, not all emulator cores feature 100% compatibility with all ROMs. If the system has more than one core option [which is shown at launch (ie. NES: `FCEUX` vs `mednafen`), unless you've specified a preferred core for that particular ROM or system], try the alternate core for that game specifically.
 
 ## What format do ROMs need to be?
 File format and/or filename requirements are specified in [Formatting ROMs][formatting-roms].
