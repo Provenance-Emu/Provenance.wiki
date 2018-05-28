@@ -48,8 +48,6 @@ In Provenance, certain emulator cores require BIOS files in order to play.
 |              |[PC Engine Super CD-ROM² System / TurboGrafx-CD](#nec-pc-engine-cd-rom-system--turbografx-cd)| ✅   |
 |              | PC Engine SuperGrafx                                |      |
 |              |[PC-FX](#nec-pc-fx)                                  | ✅   |
-| NGK          | Neo Geo Pocket                                      |      |
-|              | Neo Geo Pocket Color                                |      |
 | Nintendo     | Nintendo Entertainment System / Famicom             |      |
 |              |[Famicom Disk System](#nintendo-famicom-disk-system) | ✅   |
 |              | Game Boy                                            |      |
@@ -65,6 +63,8 @@ In Provenance, certain emulator cores require BIOS files in order to play.
 |              | Game Gear                                           |      |
 |              |[Sega CD / Mega CD](#sega-cd--mega-cd)               | ✅×3 |
 |              | 32X                                                 |      |
+| SNK          | Neo Geo Pocket                                      |      |
+|              | Neo Geo Pocket Color                                |      |
 | Sony         |[PlayStation](#sony-playstation)                     | ✅×3 |
 
 ## Specifications
