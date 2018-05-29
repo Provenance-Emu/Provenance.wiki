@@ -292,6 +292,8 @@ git stash pop
 6. Navigate to the 'PVSupport' directory with `cd PVSupport`<br>
    <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
 7. Update Carthage submodules: `carthage update`
+8. Hit the `▶︎` (Run) button.
+9. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
 <sub>⁉️&nbsp; If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
 
