@@ -77,7 +77,7 @@ Yes. Controllers using Apple's standard MFi format are 100% supported. Provenanc
 A full list of mapped controls for Standard and Extended MFi gamepad profiles per system can be found in [MFi Controls][controls].
 
 ## What controller(s) do you recommend?
-A list of recommended controllers can be found in [Controllers][controllers].
+An ongoing list of supported and recommended controllers and reviews can be found in [Controllers][controllers].
 
 ## Where can I get ROMs, or BIOS?
 Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Anything outside of this, you are on your own. 
