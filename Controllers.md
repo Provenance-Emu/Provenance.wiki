@@ -2,8 +2,26 @@
 ROUGH DRAFT : WIP
 ```
 
-- **Supported Controllers**
+- **[Supported Controllers](#supported-controllers)**
   - MFi Controllers
   - iCade Controllers
-- **Recommended Controllers**
+- **[Recommended Controllers](#recommended-controllers)**
+ - iOS (iPhone, iPad)
+ - tvOS (Apple TV 4+)
 - **Controls**
+
+Supported Controllers
+---------------------
+*coming later…*
+
+
+Recommended Controllers
+-----------------------
+
+### iOS
+GameVice
+
+### tvOS
+SteelSeries Nimbus
+
+—later adding specific pros cons, retro nostalgia recommendations (8bitdo, etc)…
