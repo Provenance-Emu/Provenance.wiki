@@ -8,13 +8,15 @@
 ROUGH DRAFT : WIP
 ```
 
-- **[Supported Controllers](#supported-controllers)**
+- **🎮 [ ✔︎ Supported Controllers](#supported-controllers)**
   - MFi Controllers
   - iCade Controllers
-- **[Recommended Controllers](#recommended-controllers)**
+- **🎮 [ ★ Recommended Controllers](#recommended-controllers)**
   - iOS (iPhone, iPad)
   - tvOS (Apple TV 4+)
-- **Controls**
+- **[Controls](#controls)**
+  - [MFi Controls](#controls)
+  - iCade Controls  ·  *(coming later…)*
 
 Supported Controllers
 ---------------------
