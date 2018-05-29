@@ -20,6 +20,7 @@
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
 
+[controllers]: https://github.com/Provenance-Emu/Provenance/wiki/Controllers
 [controls]: https://bit.ly/2LDZNzI
 
 [issues]: https://github.com/Provenance-Emu/Provenance/issues
@@ -74,6 +75,9 @@ Yes. Controllers using Apple's standard MFi format are 100% supported. Provenanc
 
 ## What are the controls?
 A full list of mapped controls for Standard and Extended MFi gamepad profiles per system can be found in [MFi Controls][controls].
+
+## What controller(s) do you recommend?
+A list of recommended controllers can be found in [Controllers][controllers].
 
 ## Where can I get ROMs, or BIOS?
 Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Anything outside of this, you are on your own. 
