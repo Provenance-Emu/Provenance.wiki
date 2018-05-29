@@ -6,8 +6,8 @@ ROUGH DRAFT : WIP
   - MFi Controllers
   - iCade Controllers
 - **[Recommended Controllers](#recommended-controllers)**
- - iOS (iPhone, iPad)
- - tvOS (Apple TV 4+)
+  - iOS (iPhone, iPad)
+  - tvOS (Apple TV 4+)
 - **Controls**
 
 Supported Controllers
