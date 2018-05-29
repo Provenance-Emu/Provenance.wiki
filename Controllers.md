@@ -25,3 +25,7 @@ GameVice
 SteelSeries Nimbus
 
 —later adding specific pros cons, retro nostalgia recommendations (8bitdo, etc)…
+
+Controls
+--------
+A full list of mapped controls for Standard and Extended MFi gamepad profiles per system can be found in [MFi Controls][controls]. *iCade control maps coming later…*
