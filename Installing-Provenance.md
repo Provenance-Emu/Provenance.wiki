@@ -281,18 +281,16 @@ git reset --hard HEAD
 git pull origin develop
 git stash pop
 ```
-*Continue for Provenance 1.5+*:
+*Continue for Provenance 1.5+*…
 
-4. Update submodules: `git submodule update --init --recursive`
-5. Update Carthage *(Options):*
+4. Update Carthage *(Options):*
     - Download the latest [Installer](#carthage-installer) or…
     - [Homebrew](#carthage-homebrew) via Terminal:
       <br> 1. `brew update`
       <br> 2. `brew upgrade`
-6. Navigate to the 'PVSupport' directory with `cd PVSupport`<br>
-7. Update Carthage submodules: `carthage update`
-8. Hit the `▶︎` (Run) button.
-9. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
+5. Update submodules: `git submodule update --init --recursive`
+6. Hit the `▶︎` (Run) button.
+7. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
 <sub>⁉️&nbsp; If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
 
