@@ -122,6 +122,9 @@ File format and/or filename requirements are specified in [Formatting ROMs][form
   - If supported, you may just be missing an additional file like a .cue file for a [multi-file rom][formatting-multi-file-roms]. If so, you may want to check out the archives at [redump.org][redump] in order to restore it properly.
   - If your filetypes are not supported (`.iso`, `.mds`, `.nrg`, etc…) or have been restructured via `ecm` (ie. `.bin.ecm`) you may need to convert them. Refer to Formatting ROMs: [Converting Formats][converting-roms].
 
+## How do I enable dark mode on Apple TV?
+Provenance supports the system-wide Dark mode of tvOS. To enable it go to tvOS `Settings` → `General` → `Appearance` → `Dark ✓`
+
 ## Why is the app running slow or stuttering?
 - You might have built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, [Re-build][installing-building] using `Provenance-Release` (iOS) or `ProvenanceTV-Release` (tvOS) in Xcode.
 - On older devices, to speed up N64, change `#define FORCE_RICE_VIDEO 0` to `#define FORCE_RICE_VIDEO 1` in [MupenGameCore.m][mupen-core-line34]
