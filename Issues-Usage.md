@@ -31,7 +31,7 @@ Issues Usage
 
 **ACCEPTABLE ISSUES**:
 - **Bug Reports**<br>
-Before posting a bug, please try to isolate the issue by testing and narrowing down variables involved if you can and definitely explain more detail about what you did when the bug was experienced, providing the steps so we can try to reproduce it. This will save us a lot time wasted replying with the generally same set of first questions…
+Before posting a bug, please try to isolate the issue by testing and narrowing down variables involved if you can and definitely explain more detail about what you did when the bug was experienced, providing the steps so we can try to reproduce it. This will save us a lot time wasted replying with the same general set of initial questions…
 - **Feature Suggestions/Requests/Proposals**<br>
 New features are exciting for sure, but before jumping the gun, _please_ check thoroughly that there isn't an existing ticket for your feature or a similar one (try searching multiple ways and keywords) before posting.
 - ***Planned Features/Actionable Tasks***<br>
