@@ -122,4 +122,4 @@ In Provenance, certain emulator cores require BIOS files in order to play.
 ## Importing
 BIOS files are imported exactly the same as ROMs: [Importing ROMs][importing-roms]
 
-<sub>Alternatively, BIOS files can be force [uploaded][importing-roms-uploading] manually into `/BIOS/com.provenance.[system]` via [WebUI][importing-roms-webui] or [WebDav][importing-roms-webdav].</sub><br>
+<sub>Alternatively, BIOS files can be force [uploaded][importing-roms-uploading] manually into `/BIOS/com.provenance.[system]` via [WebUI][importing-roms-webui] or [WebDav][importing-roms-webdav], and via Apple Files app(iOS only).</sub><br>
