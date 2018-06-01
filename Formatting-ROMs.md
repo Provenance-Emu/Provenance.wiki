@@ -10,10 +10,11 @@
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
 [twitter]: https://twitter.com/provenanceapp
-[redump]: http://redump.org
 
 [unarchiver]: https://theunarchiver.com
 [archiver]: http://www.kekaosx.com
+[redump]: http://redump.org
+[homebrew]: https://brew.sh/
 
 <!------------------------------>
 
