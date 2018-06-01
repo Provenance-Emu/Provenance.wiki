@@ -119,25 +119,25 @@ The Terminal app can be found in: */Applications/Utilities*
 2. Download source with `git clone https://github.com/Provenance-Emu/Provenance.git`
 4. Navigate to the directory with `cd Provenance`
 4. (Provenance 1.5+) Install Submodules with `git submodule update --init`
-5. [Continue…](#build-source)
+5. [Continue…](#install-carthage)
 
 <!----
 #
 
 #### GitHub Desktop
 1. _(Walkthrough coming soon…)_
-2. [Continue…](#build-source)
+2. [Continue…](#install-carthage)
 #
 
 #### Xcode
 1. _(Walkthrough coming soon…)_
-2. [Continue…](#build-source)
+2. [Continue…](#install-carthage)
 
 #
 
 #### Tower
 1. _(Walkthrough coming soon…)_
-2. [Continue…](#build-source)
+2. [Continue…](#install-carthage)
 
 #
 
@@ -148,7 +148,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 ![github-download]
 1. [⬇️][master-zip]&nbsp; Download .zip ([master.zip][master-zip])
-2. [Continue…](#build-source)
+2. [Continue…](#install-carthage)
 
 --->
 <!---
