@@ -159,10 +159,10 @@ All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z`
 
 Converting Formats
 ------------------
-- Cartridge-based ROMs generally do not need converting. Formats like `.bin` vs `.md` or `gen` (Sega Genesis) or `.sfc` vs `.smc` (Super Nintendo) are generally just different filename extensions for the same format to simplify identifying shared formats across systems and avoid conflicts. They are basically interchangeable and you can simply rename them to a [supported extension][supported-formats].
-- For CD-based ROMs, there are *only* certain [supported formats][supported-formats]…
+- Cartridge-based ROMs generally do not need converting. Formats like `.bin` vs `.md` or `gen` (Sega Genesis) or `.sfc` vs `.smc` (Super Nintendo) are generally just different filename extensions for the same format to simplify identifying shared formats across systems and avoid conflicts. They are basically interchangeable and you can simply rename them to a [supported extension](#supported-formats).
+- For CD-based ROMs, there are *only* certain [supported formats](#supported-formats)…
   - If supported, you may just be missing an additional file like a .cue file for a [multi-file rom][formatting-multi-file-roms]. If so, you may want to check out the archives at [redump.org][redump] in order to restore it properly.
-  - If your filetypes are not supported (`.iso`, `.mds`, `.nrg`, etc…) or have been restructured via `ecm` (ie. `.bin.ecm`) you may need to convert them. Instructions can be found in Formatting ROMs: [Converting Formats][converting-roms].
+  - If your filetypes are not supported (`.iso`, `.mds`, `.nrg`, etc…) or have been restructured via `ecm` (ie. `.bin.ecm`) you may need to convert them.
 
 ### UnECM
 
