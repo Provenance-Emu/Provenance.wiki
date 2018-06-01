@@ -15,6 +15,7 @@
 [discord-help]: https://discord.gg/NhzgrXh
 
 [apple-developer-account]: https://developer.apple.com/programs/
+[free-apple-developer-account]: https://9to5mac.com/2016/03/27/how-to-create-free-apple-developer-account-sideload-apps/
 [apple-id]: https://appleid.apple.com/
 [cydia-impactor-tutorial]: https://goo.gl/XYmnuP
 [apple-xcode]: https://itunes.apple.com/us/app/xcode/id497799835
@@ -63,7 +64,7 @@ Side-Loading
 ================
 Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/). ([Instructions][cydia-impactor-tutorial])
 
-<sub>♿️&nbsp; _<u>Free</u>_ [Apple iOS Developer][apple-developer-account] account is still _**required**_ at a minimum.</sub><br>
+<sub>♿️&nbsp; _<u>Free</u>_ [Apple iOS Developer][free-apple-developer-account] account is still _**required**_ at a minimum.</sub><br>
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not supported***.</sub><br> 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
@@ -83,7 +84,7 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
   - on a Mac, Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos])
 - [Xcode][apple-xcode] 9.3+
 - iOS 10+ / tvOS 10+ SDKs
-- <u>Free</u> [Apple Developer Account][apple-developer-account] (at a minimum)
+- <u>Free</u> [Apple Developer Account][free-apple-developer-account] (at a minimum)
 - [Carthage][carthage] (see Build Source: [Step 2](#install-carthage))
 - Connections:
   - iPhone / iPad: &nbsp; `Lightning` → `USB-A / USB-C` cable¹
