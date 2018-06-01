@@ -16,8 +16,6 @@
 [discord-help]: https://discord.gg/NhzgrXh
 [twitter]: https://twitter.com/provenanceapp
 
-[homebrew]: https://brew.sh/
-
 <!------------------------------>
 
 
