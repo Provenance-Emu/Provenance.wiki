@@ -49,7 +49,7 @@ Installing
 - [▶️](#building)&nbsp; **[Building](#building)** · from source, Xcode (releases and betas)
 
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not*** supported.</sub><br> 
-<sub><a id="requirements-footnote"></a>♿️&nbsp; **Requires** _<u>free</u>_ [Apple Developer][apple-developer-account] account, but code-signing provisioning expires _every 7 days_.</sub><br> 
+<sub><a id="requirements-footnote"></a>♿️&nbsp; **Requires** _<u>free</u>_ [Apple Developer][free-apple-developer-account] account, but code-signing provisioning expires _every 7 days_.</sub><br> 
 <sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; …You will have to re-sign/re-build.</sup>
 
 #
@@ -64,7 +64,7 @@ Side-Loading
 ================
 Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/). ([Instructions][cydia-impactor-tutorial])
 
-<sub>♿️&nbsp; _<u>Free</u>_ [Apple iOS Developer][free-apple-developer-account] account is still _**required**_ at a minimum.</sub><br>
+<sub>♿️&nbsp; _<u>Free</u>_ [Apple Developer][free-apple-developer-account] account is still _**required**_ at a minimum.</sub><br>
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not supported***.</sub><br> 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
