@@ -272,6 +272,16 @@ An easy to use UITableViewCell subclass that allows to display swippable buttons
 https://github.com/MortimerGoro/MGSwipeTableCell
 <img src="https://raw.githubusercontent.com/MortimerGoro/MGSwipeTableCell/master/readme-assets/border.gif">
 
+### SwipyCell
+Easy to use UITableViewCell implementing swiping to trigger actions (known from the Mailbox App)
+https://github.com/moritzsternemann/SwipyCell
+<img src="https://raw.githubusercontent.com/moritzsternemann/SwipyCell/master/github-assets/swipycell-switch.gif?raw=true">
+
+###
+A Material Design drop down for iOS
+https://github.com/AssistoLab/DropDown
+<img src="https://github.com/AssistoLab/DropDown/raw/master/Screenshots/2.png">
+
 ### Layout
 XML replacement for storyboards with live editing / viewing
 https://github.com/schibsted/layout
@@ -291,6 +301,31 @@ UITextField subclass with autocompletion suggestions list<br/>
 https://github.com/apasccon/SearchTextField<br/>
 <img src="https://raw.githubusercontent.com/apasccon/SearchTextField/master/Example/SearchTextField/SearchTextField_Demo.gif"  width="40%" height="40%">
 
+## Streaming
+
+### Live
+https://github.com/ltebean/Live
+<img src="https://cloud.githubusercontent.com/assets/1646564/16943747/de7a0c36-4dcf-11e6-913f-103301ef8fda.png">
+
+## Bluetooth
+
+### RxBluetoothKit
+https://github.com/polidea/RxBluetoothKit
+
+### SwiftyBluetooth
+https://github.com/jordanebelanger/SwiftyBluetooth
+
+### BlueCap
+https://github.com/troystribling/BlueCap
+
+### BlueJay
+https://github.com/steamclock/bluejay
+
+### BluetoothKit
+https://github.com/rhummelmose/BluetoothKit
+
+## List of other projects
+https://getawesomeness.herokuapp.com/get/swift
 
 ## GitHub Templates
 https://github.com/devspace/awesome-github-templates
