@@ -17,6 +17,8 @@ https://github.com/mentrena/SyncKit
 ### VirtualGameController
 https://github.com/robreuss/VirtualGameController
 
+### File Browser
+https://github.com/marmelroy/FileBrowser
 
 ## P2P Networking
 
