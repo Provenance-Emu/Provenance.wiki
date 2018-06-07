@@ -114,12 +114,17 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 #### Terminal
 The Terminal app can be found in: */Applications/Utilities*
 
-1. *(Optional)* Choose an install directory with `cd [path]`<br> 
+1. _Make sure you have the latest version of the Xcode command line tools installed:_<br> 
+`xcode-select --install`
+2. *(Optional)* Install **fastlane**<br>
+`[sudo] gem install fastlane -NV`<br>
+or alternatively using `brew cask install fastlane` if you've already installed [Homebrew][homebrew]<br>
+3. *(Optional)* Choose an install directory with `cd [path]`<br> 
   <sup>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sup><br> 
-2. Download source with `git clone https://github.com/Provenance-Emu/Provenance.git`
-4. Navigate to the directory with `cd Provenance`
-4. (Provenance 1.5+) Install Submodules with `git submodule update --init`
-5. [Continue…](#install-carthage)
+4. Download source with `git clone https://github.com/Provenance-Emu/Provenance.git`
+5. Navigate to the directory with `cd Provenance`
+6. (Provenance 1.5+) Install Submodules with `git submodule update --init`
+7. [Continue…](#install-carthage)
 
 <!----
 #
