@@ -179,7 +179,7 @@ Converting Formats
 
 
 #### Windows
-*(coming later…)*
+Use these [Instructions](https://www.lifewire.com/ecm-file-2620956), for now.
 
 ----
 
