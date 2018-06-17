@@ -105,6 +105,11 @@ Examples of [game].7z contents:
     [game].bin
     [game].cue
 ```
+```
+    [game] (Track 1).bin
+    [game] (Track 2).bin
+    [game].cue
+```
 ``` 
     [game].ccd
     [game].img
