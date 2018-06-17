@@ -72,7 +72,7 @@ Supported Formats
 |              | 32X                                                | `.32X`, `.32x`                            |
 | SNK          | Neo Geo Pocket                                     | `.ngp `                                 |
 |              | Neo Geo Pocket Color                               | `.ngc`, `.ngpc`, `.npc`               |
-| Sony         | Playstation       | `.cue + .bin`, <br>`.ccd + .img + .sub` <br><sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>   |
+| Sony         | Playstation       | `.cue + .bin/img/iso`, <br>`.ccd + .img + .sub` <br><sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>   |
 
 - Unsupported extension (.ext)? Try renaming it to a supported one, listed above.
   <br><sub> …to batch process an entire library (ie. change `.bin` → `.md` and re-archive all), see [Batching](#batching).</sub><br>
@@ -163,7 +163,7 @@ Converting Formats
 - Cartridge-based ROMs generally do not need converting. Formats like `.bin` vs `.md` or `gen` (Sega Genesis) or `.sfc` vs `.smc` (Super Nintendo) are generally just different filename extensions for the same format to simplify identifying shared formats across systems and avoid conflicts. They are basically interchangeable and you can simply rename them to a [supported extension](#supported-formats).
 - For CD-based ROMs, there are *only* certain [supported formats](#supported-formats)…
   - If supported, you may just be missing an additional file like a .cue file for a [multi-file rom][formatting-multi-file-roms]. If so, you may want to check out the archives at [redump.org][redump] in order to restore it properly.
-  - If your filetypes are not supported (`.iso`, `.mds`, `.nrg`, etc…) or have been restructured via `ecm` (ie. `.bin.ecm`) you may need to convert them.
+  - If your filetypes are not supported (`.mds`, `.nrg`, etc…) or have been restructured via `ecm` (ie. `.bin.ecm`) you may need to convert them.
 
 ### UnECM
 
