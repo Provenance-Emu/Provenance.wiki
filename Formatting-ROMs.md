@@ -234,7 +234,7 @@ Batching
 
 **If Renaming files…** 
 1. In Finder, Select all (`⌘A`) ROMs and Right-Click to `Rename items…`
-    - Example: `Replace Text:` Find: `.bin` Replace with… `.md`
+    - *Example:* `Replace Text:` Find: `.bin` Replace with… `.md`
 
 **If Re-archiving…**
 1. In Keka, enable: 
