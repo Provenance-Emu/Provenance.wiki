@@ -49,7 +49,7 @@ _Before_ posting new issues or asking the team or community, please check these 
 
 > ### Where did you install the app from?
 
-- **Official Provenance GitHub**: 👍<br>
+- **Official Provenance GitHub**: 👍 *skip ahead* <br> 
 - **Elsewhere**: 👎 *read below…*
 
 🚫 3rd-party builds are NOT supported nor approved. They are… not current, probably buggy and generally unsafe *(unapproved modifications, malware, adware and may require backdoor profiles):*
