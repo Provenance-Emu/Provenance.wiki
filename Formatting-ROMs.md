@@ -72,7 +72,7 @@ Supported Formats
 |              | 32X                                                | `.32X`, `.32x`                            |
 | SNK          | Neo Geo Pocket                                     | `.ngp `                                 |
 |              | Neo Geo Pocket Color                               | `.ngc`, `.ngpc`, `.npc`               |
-| Sony         | Playstation       | `.cue + .bin` <sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>   |
+| Sony         | Playstation       | `.cue + .bin`, <br>`.ccd + .img + .sub` <br><sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>   |
 
 - Unsupported extension (.ext)? Try renaming it to a supported one, listed above.
   <br><sub> …to batch process an entire library (ie. change `.bin` → `.md` and re-archive all), see [Batching](#batching).</sub><br>
