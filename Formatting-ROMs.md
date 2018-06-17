@@ -209,7 +209,7 @@ Archiving
    - [x] Delete file(s) after compression
 
 #### <a id="archiving-mac-archive"></a>Archive
-1. Drag & Drop ROM file (or files if multi-file ROM, such as `.bin/.cue`) onto Keka. Done.
+1. Drag & Drop ROM file (or files if multi-file ROM, such as `.cue + .bin`) onto Keka. Done.
 
 <sup>⚠️&nbsp; Loose files *only*. DO NOT contain folder(s) within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
 
