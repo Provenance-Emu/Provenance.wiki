@@ -29,7 +29,7 @@
 <!------------------------------>
 
 
-Provenance supports multiple ways to import ROMs, including _single-drop_ mass-uploading:
+Provenance supports multiple ways to import ROMs and BIOSes, including _single-drop_ mass-uploading:
 - ⬆️&nbsp; **[Uploading](#uploading)** (via built-in Web Server)<sup><sub>⏬</sub></sup> · for iOS & tvOS
   - [Web Server UI](#web-server-ui)
   - [WebDav Clients](#webdav-clients)
