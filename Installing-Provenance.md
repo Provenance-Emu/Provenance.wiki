@@ -34,14 +34,14 @@
 Installing & Updating
 ---------------------
 
-- [⬇️](#installing)&nbsp; **[Installing](#installing)** · initial installation
+- [⬇️](#installing-alt)&nbsp; **[Installing](#installing-alt)** · initial installation
 - [🔄](#updating)&nbsp; **[Updating](#updating)** · update existing installation
 
 <sup>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sup><br>
 <sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Installation, and read [Issues Usage][issues-usage] before posting a new one.</sup><br>
 
 
-Installing
+<a id="installing-alt"></a>Installing
 ----------
 
 #### Installation Options:
