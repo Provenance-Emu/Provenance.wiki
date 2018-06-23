@@ -201,7 +201,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 2. Go to Preferences via Menubar: `Xcode` → `Preferences` or use `⌘,` shortcut.
     - Select Accounts tab.
     - Click `+`
-    - Sign in with an Apple ID that is a developer account.
+    - Sign in with Your AppleID. (You do not need to create a developer account. If you already own an AppleID, simply use it to Sign In in Xcode. If you don't have an Apple ID, create a normal one at https://appleid.apple.com)
 
 ![xcode-project-settings-general-gif]
 
