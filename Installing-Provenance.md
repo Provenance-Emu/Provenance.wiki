@@ -14,9 +14,10 @@
 [discord-general]: https://discord.gg/4TK7PU5
 [discord-help]: https://discord.gg/NhzgrXh
 
-[apple-developer-account]: https://developer.apple.com/programs/
+[apple-developer-program]: https://developer.apple.com/programs/
 [free-apple-developer-account]: https://9to5mac.com/2016/03/27/how-to-create-free-apple-developer-account-sideload-apps/
 [apple-id]: https://appleid.apple.com/
+[cydia-impactor]: http://www.cydiaimpactor.com/
 [cydia-impactor-tutorial]: https://goo.gl/XYmnuP
 [apple-xcode]: https://itunes.apple.com/us/app/xcode/id497799835
 [apple-ports]: https://support.apple.com/en-us/HT201736
@@ -57,11 +58,23 @@ There is two approved ways approved to install Provenance: The easiest—or novi
 - **[Enable Spotlight Searching](#advanced-features-full)** · for iOS
 - **[Enable TopShelf](#advanced-features-full)** · for tvOS
 
-<sub><a id="advanced-requirements-footnote"></a>🛂&nbsp; **Requires** _<u>paid</u>_ [Apple Developer][apple-developer-account] account</sub><br><br>
+<sub><a id="advanced-requirements-footnote"></a>🛂&nbsp; **Requires** _<u>paid</u>_ [Apple Developer][apple-developer-program] account</sub><br><br>
 
 Side-Loading
 ================
-Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor](http://www.cydiaimpactor.com/). ([Instructions][cydia-impactor-tutorial])
+Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor][cydia-impactor]. ([Instructions][cydia-impactor-tutorial])
+
+1. Download a prebuilt [release][releases].
+2. Drag & Drop `.ipa` file onto [Cydia Impactor][cydia-impactor].
+3. Enter your Apple ID.
+4. *If using 2-Factor Autehntication…*: 
+    1. *If you haven't done so already,* Login to your [Apple ID][apple-id] Settings online and Generate an App-Specific Password, under Security section:
+
+        ![appleid-2factor-generate]
+
+    2. Enter your Application Key in Cydia Impactor, verbatim.
+
+5. *Done.*
 
 <sub>♿️&nbsp; _<u>Free</u>_ [Apple Developer][free-apple-developer-account] account is still _**required**_ at a minimum.</sub><br>
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not supported***.</sub><br> 
@@ -198,14 +211,15 @@ The simplest way to get the source is to download the .zip directly to your comp
 1. Open the Provenance Xcode workspace: ![xcode-workspace-21x17] `Provenance.xcworkspace`<br>
 <sub>⚠️&nbsp; **Do not** use the .xcodeproj file or you will have build errors!</sub><br>
 
-  ![finder-xcworkspace-file]
+    ![finder-xcworkspace-file]
 
 2. Go to Preferences via Menubar: `Xcode` → `Preferences` or use `⌘,` shortcut.
     - Select Accounts tab.
     - Click `+`
-    - Sign in with Your AppleID. (You do not need to create a developer account. If you already own an AppleID, simply use it to Sign In in Xcode. If you don't have an Apple ID, create a normal one at https://appleid.apple.com. If you have a developer account, you can use that too.)
+    - Sign in with your personal or developer Apple ID. If you don't have one, click `Create Apple ID` or go to [appleid.apple.com][apple-id].<br>
+<sub>Sign up as a <u>*free*<u/> [Apple Developer][apple-dev] and do nothing more than agree to the terms. DO NOT click Enroll for the paid developer program or you will be locked into a *Pending* payment state and unable to use this account without for code-signing without contacting Apple to cancel the enrollment
 
-  ![xcode-prefs-sign-in-gif]
+    ![xcode-prefs-sign-in-gif]
 
 3. In Project Settings, edit all of the targets for your device:
     - iOS
@@ -216,17 +230,17 @@ The simplest way to get the source is to download the .zip directly to your comp
       - **TopShelf**
 4. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for all of your targets.
 
-  ![xcode-project-settings-general-gif]
+    ![xcode-project-settings-general-gif]
 
 5. Select your Development Team for your targets.
 
-![xcode-snippet-team]
+    ![xcode-snippet-team]
 
 6. Select profile from the Scheme Menu.
     - iOS: `Provenance-Release`
     - tvOS: `ProvenanceTV-Release`
 
-  ![xcode-snippet-release242x24]
+    ![xcode-snippet-release242x24]
 
 7. Connect your device(s) and select in the Device Menu.
 8. If you have…
@@ -242,9 +256,9 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 #### Enable TopShelf/Spotlight
 
-<sub>⚠️ Requires a _<u>paid</u>_ [Apple Developer][apple-developer-account] account.</sub><br>
+<sub>⚠️ Requires a _<u>paid</u>_ [Apple Developer][apple-developer-program] account.</sub><br>
 
-1. Add a new App Group ID: `group.[change-this].provenance` to your [Apple developer portal][apple-developer-account], or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
+1. Add a new App Group ID: `group.[change-this].provenance` to your [Apple Developer][apple-develope-program] portal, or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
 
 2. Enable App Groups on the target(s), and specify an App Group ID…
     - Spotlight (iOS)
@@ -254,11 +268,11 @@ The simplest way to get the source is to download the .zip directly to your comp
       - `Provenance Project → Provenance TV → Capabilities → App Groups`
       - `Provenance Project → TopShelf → Capabilities → App Groups`
 
-  ![xcode-build-settings-capabilities-appgroups-gif]
+    ![xcode-build-settings-capabilities-appgroups-gif]
 
 3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.
 
-  ![xcode-appconstants]
+    ![xcode-appconstants]
 
 4. Hit the `▶︎` (Run) button to [build](#build-source) to your device.
 5. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
@@ -335,7 +349,7 @@ If you are having trouble building or side-loading the app, check for your issue
 - Change the Bundle IDs of the app targets and extensions, as described in [Build Source](#build-source) steps.
 - If you are using a free Apple developer account, you can only install a total of 3 apps per Apple ID at a time. You must use delete some apps you are signing, or install with different Apple ID and Bundle IDs.
 - If you used to have a free Safari Developer Account which is no longer supported by Apple, you have two options: 
-  1) Upgrade to a _<u>paid</u>_ [Apple Developer][apple-developer-account] account. 
+  1) Upgrade to a _<u>paid</u>_ [Apple Developer][apple-developer-program] account. 
   2) Use a different Apple ID that _<u>is not</u>_ an expired and deprecated Safari Developer account.
 
  
@@ -403,3 +417,4 @@ If you are having trouble building or side-loading the app, check for your issue
 [xcode-prefs-sign-in-gif]: https://user-images.githubusercontent.com/3118097/40101778-4dbc3fae-589d-11e8-916a-062202283aa1.gif
 [xcode-project-settings-general-gif]: https://user-images.githubusercontent.com/3118097/40105626-5b7e9bc2-58a8-11e8-8c39-3b1d8119979a.gif
 [xcode-build-settings-capabilities-appgroups-gif]: https://user-images.githubusercontent.com/3118097/40277312-d8cb585a-5bd1-11e8-8292-29482e3b8fe6.gif
+[appleid-2factor-generate]: https://user-images.githubusercontent.com/3118097/41823021-93156632-77ad-11e8-9eee-4d5f74672b94.png
