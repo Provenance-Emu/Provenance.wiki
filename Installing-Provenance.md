@@ -217,7 +217,9 @@ The simplest way to get the source is to download the .zip directly to your comp
     - Select Accounts tab.
     - Click `+`
     - Sign in with your personal or developer Apple ID. If you don't have one, click `Create Apple ID` or go to [appleid.apple.com][apple-id].<br>
-<sub>Sign up as a <u>*free*<u/> [Apple Developer][free-apple-developer-account] and do nothing more than agree to the terms.</sub><sup>DO NOT click Enroll for the paid developer program or you will be locked into a *Pending* payment state and unable to use this account without for code-signing without contacting Apple to cancel the enrollment.</sup><br
+<sub>⚠️ Sign up as a <u>*free*</u> [Apple Developer][free-apple-developer-account] and do nothing more than agree to the terms.</sub><br>
+<sub>🚫 DO NOT Join the Developer Program or you will be locked into a *Pending* payment state.</sub><br>
+<sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; You will be unable to code-sign with this account without contacting Apple to cancel the enrollment .</sup><br>
 
     ![xcode-prefs-sign-in-gif]
 
