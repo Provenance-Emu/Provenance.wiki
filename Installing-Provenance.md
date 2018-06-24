@@ -62,19 +62,20 @@ There is two approved ways approved to install Provenance: The easiest—or novi
 
 Side-Loading
 ================
-Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor][cydia-impactor]. ([Instructions][cydia-impactor-tutorial])
+Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor][cydia-impactor].
 
-1. Download a prebuilt [release][releases].
-2. Drag & Drop `.ipa` file onto [Cydia Impactor][cydia-impactor].
-3. Enter your Apple ID.
-4. *If using 2-Factor Autehntication…*: 
-    1. *If you haven't done so already,* Login to your [Apple ID][apple-id] Settings online and Generate an App-Specific Password, under Security section:
-
+1. Download a [Release][releases] of Provenance.
+3. Download and launch [Cydia Impactor][cydia-impactor].
+4. Connect your device (you may need to launch iTunes and choose `Trust…` when it pops up).
+5. Select your device in Impactor.
+6. Drag & drop `.ipa` file onto Impactor.
+7. Enter your Apple ID.
+8. If *not* using 2-Factor Authentication, enter your account password, otherwise…
+    1. *(If you haven't yet),* login to your [Apple ID][apple-id] online and `Generate` an App-Specific Password, under Security section (and write it down somewhere for later use).
         ![appleid-2factor-generate]
-
-    2. Enter your Application Key in Cydia Impactor, verbatim.
-
-5. *Done.*
+    2. Enter your App-Specific Password in Cydia Impactor, verbatim.
+9. On device: Go to `Settings` → `General` → `Profiles & Device Management`, tap on your certificate and then `Trust`
+9. _Done._ (If using a free developer account, repeat from Step 5 after it expires in 7 days)
 
 <sub>♿️&nbsp; _<u>Free</u>_ [Apple Developer][free-apple-developer-account] account is still _**required**_ at a minimum.</sub><br>
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not supported***.</sub><br> 
