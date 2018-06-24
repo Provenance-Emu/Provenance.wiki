@@ -5,7 +5,7 @@
 
 #
 
-### [Saving Games](https://github.com/jasarien/Provenance/wiki/Saves)
+### [Game Saves](https://github.com/jasarien/Provenance/wiki/Saves)
 ### [Customizing ROMs](https://github.com/jasarien/Provenance/wiki/Customizing-ROMs)
 ### [Restoring Files](https://github.com/jasarien/Provenance/wiki/Restoring-Files)
 
