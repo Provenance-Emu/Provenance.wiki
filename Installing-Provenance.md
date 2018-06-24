@@ -193,9 +193,9 @@ The simplest way to get the source is to download the .zip directly to your comp
 ### <a id="carthage-homebrew"></a>Homebrew
 
 1. Install [Homebrew][homebrew] *(if you don't have it)* in Terminal¹ with:<br>
-```
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
+    ```
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    ```
 2. Install Carthage via Homebrew with: `brew install carthage` ²
 3. [Continue…](#build-source)
 
@@ -315,8 +315,10 @@ The simplest way to get the source is to download the .zip directly to your comp
 4. Update Carthage *(Options):*
     - Download the latest [Installer](#carthage-installer) or…
     - [Homebrew](#carthage-homebrew) via Terminal:
-      <br> 1. `brew update`
-      <br> 2. `brew upgrade`
+        ```
+        brew update
+        brew upgrade
+        ```
 5. Update submodules: `git submodule update --init --recursive`
 6. Hit the `▶︎` (Run) button.
 7. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
@@ -382,9 +384,11 @@ If you are having trouble building or side-loading the app, check for your issue
 
 #### `Linking…carthage/…Error: Permission denied @ dir_s_mkdir - /usr/local/Frameworks…`
 - Just a permissions error with the directory, it can be fixed with:<br>
-`sudo mkdir /usr/local/Frameworks`<br>
-`sudo chown $(whoami):admin /usr/local/Frameworks`<br>
-`brew link carthage`
+    ```
+    sudo mkdir /usr/local/Frameworks
+    sudo chown $(whoami):admin /usr/local/Frameworks
+    brew link carthage`
+    ```
 
 <br>
 
