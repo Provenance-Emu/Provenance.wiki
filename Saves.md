@@ -50,5 +50,5 @@ Since these files are created and managed by the game, you are able to move them
 
 <sub>&nbsp;⚠️ If the game does not show the save, make sure the file name is correct as described above. If it still does not show, then it's possible that the save was created with a different region, or version of a ROM that uses a different save format and will only be compatible with the ROM version/region it was created with.</sub><br>
 
-#Save States
+# Save States
 (details coming…)
