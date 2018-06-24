@@ -303,16 +303,16 @@ When there is a new release or recent commits to a source branch you have two op
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
 2. Update latest source *(Options)*:
     - Overwrite Changes: If you haven't yet made *any* changes to source files or don't mind overwriting them and reapplying your Bundle IDs, App Groups from the original installation:
-    ```
-    git pull origin develop
-    ```
+        ```
+        git pull origin develop
+        ```
     - Stash Changes: If want to reapply your changes to source files (especially any PRs you are working on or simply your Bundle IDs App Groups), you will need to stash and re-apply them with:
-    ```
-    git stash
-    git reset --hard HEAD
-    git pull origin develop
-    git stash pop
-    ```
+        ```
+        git stash
+        git reset --hard HEAD
+        git pull origin develop
+        git stash pop
+        ```
 4. Update Carthage *(Options):*
     - Download the latest [Installer](#carthage-installer) or…
     - [Homebrew](#carthage-homebrew) via Terminal:
