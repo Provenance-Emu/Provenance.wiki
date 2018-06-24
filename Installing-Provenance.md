@@ -301,9 +301,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
 2. Update latest source: `git pull origin develop`<br>
-<sub>Replace 'develop' with the branch you are building from: _ie._ 'master'.</sub><br>
-3. If you've made changes, git will tell you that you your changes would be overwritten by the merge. The easiest way around this is to reset the repo and pull, and then make your changes again (since the only change you should be making is to the Bundle IDs and appgroups…this shouldn't be an issue).<br>
-<sub>Replace 'develop' with the branch you are building from: _ie._ 'master'.</sub><br>
+3. If you've made changes, git will tell you that you your changes would be overwritten by the merge. The easiest way around this is to reset the repo and pull, and then make your changes again (since the only change you should be making is to the Bundle IDs and appgroups…this shouldn't be an issue).
 ```
 git stash
 git reset --hard HEAD
