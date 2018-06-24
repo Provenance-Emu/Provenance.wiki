@@ -18,7 +18,6 @@
 [free-apple-developer-account]: https://9to5mac.com/2016/03/27/how-to-create-free-apple-developer-account-sideload-apps/
 [apple-id]: https://appleid.apple.com/
 [cydia-impactor]: http://www.cydiaimpactor.com/
-[cydia-impactor-tutorial]: https://goo.gl/XYmnuP
 [apple-xcode]: https://itunes.apple.com/us/app/xcode/id497799835
 [apple-ports]: https://support.apple.com/en-us/HT201736
 [atv4k-xcode]: http://www.redmondpie.com/how-to-wirelessly-connect-apple-tv-4k-to-xcode-on-mac/
