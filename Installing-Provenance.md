@@ -300,14 +300,18 @@ The simplest way to get the source is to download the .zip directly to your comp
 #### Update with Terminal
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
-2. Update latest source: `git pull origin develop`<br>
-3. If you've made changes, (like Bundle IDs and App Groups) you will need to stash and re-apply them with:
-```
-git stash
-git reset --hard HEAD
-git pull origin develop
-git stash pop
-```
+2. Update latest source *(Options)*:
+    - If you haven't made changes (to Bundle IDs and App Groups) or don't mind overwriting them:
+    ```
+    git pull origin develop
+    ```
+    - If want to reapply your Bundle IDs (and App Groups) you will need to stash and re-apply them with:
+    ```
+    git stash
+    git reset --hard HEAD
+    git pull origin develop
+    git stash pop
+    ```
 4. Update Carthage *(Options):*
     - Download the latest [Installer](#carthage-installer) or…
     - [Homebrew](#carthage-homebrew) via Terminal:
