@@ -1,4 +1,6 @@
+<!--- Reference Links --------->
 [memcardrex]: https://github.com/ShendoXT/memcardrex
+<!------------------------------>
 
 ```
 ROUGHT DRAFT
@@ -38,15 +40,13 @@ Since these files are created and managed by the game, you are able to move them
 
 <sub>It makes things easier if you run the game at least once within Provenance so that it can create the required directories and filename structures.</sub><br>
 
-To import a save:
-
-1. Start the webserver in Provenance
+1. Start the web server in Provenance.
 2. Navigate to `Battery States/[ROM-Filename]/`
-3. Upload your save file into this folder
+3. Upload your save file into this folder.
 4. Make sure the save's filename is `[ROM-Filename].sav` (rename it to match if it is not).
-5. Stop the webserver
-6. Load the ROM
-7. Use the game's built-in loading functionality to load the game
+5. Stop the web server.
+6. Load the ROM.
+7. Use the game's native in-game loading to load the game.
 
 <sub>&nbsp;⚠️ If the game does not show the save, make sure the file name is correct as described above. If it still does not show, then it's possible that the save was created with a different region, or version of a ROM that uses a different save format and will only be compatible with the ROM version/region it was created with.</sub><br>
 
