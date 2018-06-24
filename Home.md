@@ -4,6 +4,7 @@
 [formatting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs
 [importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
+[saves]: https://github.com/Provenance-Emu/Provenance/wiki/Saves
 [open-url]: https://github.com/Provenance-Emu/Provenance/wiki/Open-ROMS-via-URL
 [bios-requirements]: https://github.com/Provenance-Emu/Provenance/wiki/BIOS-Requirements
 [customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
@@ -36,6 +37,7 @@ Before posting new issues, we ask you to please read up on [Issues Usage][issues
 
 ##
 
+### [Saving Games][saves]
 ### [Customizing ROMs][customizing-roms]
 ### [Restoring Files][restoring-files]
 ### [Open ROMS via URL][open-url]
