@@ -82,7 +82,11 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 
 <br>Building
 ============
-Follow each and every step. Make no assumptions. **Do not** skip anything.
+To get the very latest in-development beta, you will need to build from source with Xcode. There are no shortcuts. It is a large project with a lot of dependencies and submodules. Check that you meet the requirements. Follow each and every step. Make no assumptions. **Do not** skip *anything*.
+
+<sub>⚠️&nbsp; The beta is in active-development.</sub><br>
+<sub>🛑&nbsp; DO NOT use the beta in place of a release and expect to use it without issues, losing your saves, or experiencing bugs.</sub><br>
+<sub>🏍&nbsp; Alternatively, you can install a beta "sidecar" or alongside a previous install at the same time.</sub><br>
 
 ### Build from Source:
 1. **[Get Source](#get-source)**
@@ -209,20 +213,16 @@ The simplest way to get the source is to download the .zip directly to your comp
 <br>Build Source
 ----------------
 1. Open the Provenance Xcode workspace: ![xcode-workspace-21x17] `Provenance.xcworkspace`<br>
-<sub>⚠️&nbsp; **Do not** use the .xcodeproj file or you will have build errors!</sub><br>
-
+<sub>⚠️&nbsp; **Do not** use the .xcodeproj file or you will have build errors!</sub><br><br>
     ![finder-xcworkspace-file]
-
 2. Go to Preferences via Menubar: `Xcode` → `Preferences` or use `⌘,` shortcut.
     - Select Accounts tab.
     - Click `+`
     - Sign in with your personal or developer Apple ID. If you don't have one, click `Create Apple ID` or go to [appleid.apple.com][apple-id].<br>
 <sub>⚠️ Sign up as a <u>*free*</u> [Apple Developer][free-apple-developer-account] and do nothing more than agree to the terms.</sub><br>
-<sub>🚫 DO NOT enroll to join the Developer Program or you will be locked into a *Pending* payment state.</sub><br>
+<sub>🛑 DO NOT enroll to join the Developer Program or you will be locked into a *Pending* payment state.</sub><br>
 <sup>You will be unable to code-sign with this account without contacting Apple to cancel the enrollment.</sup><br>
-
     ![xcode-prefs-sign-in-gif]
-
 3. In Project Settings, edit all of the targets for your device:
     - iOS
       - **Provenance**
@@ -230,20 +230,14 @@ The simplest way to get the source is to download the .zip directly to your comp
     - tvOS
       - **ProvenanceTV**
       - **TopShelf**
-4. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for all of your targets.
-
+4. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for all of your targets and subsequent updates.<br>
+<sub>🏍&nbsp; To install "sidecar" or alongside a previous install, use another/different Bundle ID.</sub><br><br>
     ![xcode-project-settings-general-gif]
-
-5. Select your Development Team for your targets.
-
-    ![xcode-snippet-team]
-
-6. Select profile from the Scheme Menu.
-    - iOS: `Provenance-Release`
-    - tvOS: `ProvenanceTV-Release`
-
-    ![xcode-snippet-release242x24]
-
+5. Select your Development Team for your targets.<br><br>
+    ![xcode-snippet-team]<br><br>
+6. Select a `-Release` profile from the Scheme Menu:<br><br>
+    ![xcode-snippet-release-iOS]<br>
+    ![xcode-snippet-release-tvOS]<br><br>
 7. Connect your device(s) and select in the Device Menu.
 8. If you have…
     - Paid Apple Developer: [Continue to Enable Advanced Features…](#advanced-features-full)
@@ -260,22 +254,17 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 <sub>⚠️ Requires a _<u>paid</u>_ [Apple Developer][apple-developer-program] account.</sub><br>
 
-1. Add a new App Group ID: `group.[change-this].provenance` to your [Apple Developer][apple-develope-program] portal, or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
-
+1. Add a new App Group ID: `group.[change-this].provenance` to your [Apple Developer][apple-developer-program] portal, or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
 2. Enable App Groups on the target(s), and specify an App Group ID…
     - Spotlight (iOS)
       - `Provenance Project → Provenance → Capabilities → App Groups`
       - `Provenance Project → Spotlight → Capabilities → App Groups`
     - TopShelf (tvOS)
       - `Provenance Project → Provenance TV → Capabilities → App Groups`
-      - `Provenance Project → TopShelf → Capabilities → App Groups`
-
+      - `Provenance Project → TopShelf → Capabilities → App Groups`<br>
     ![xcode-build-settings-capabilities-appgroups-gif]
-
-3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.
-
+3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.<br>
     ![xcode-appconstants]
-
 4. Hit the `▶︎` (Run) button to [build](#build-source) to your device.
 5. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
@@ -417,8 +406,8 @@ If you are having trouble building or side-loading the app, check for your issue
 [github-download]: https://user-images.githubusercontent.com/3118097/37564285-dae899e4-2a4f-11e8-8c15-04147d66fb2c.png
 [xcode-project-settings]: https://user-images.githubusercontent.com/3118097/37565099-de051fac-2a5f-11e8-8e41-f96dfacf1a9c.png
 [xcode-appconstants]: https://user-images.githubusercontent.com/3118097/37565204-feb06084-2a61-11e8-980e-39f10f0d3a05.png
-[xcode-snippet-release242x24]: https://user-images.githubusercontent.com/3118097/37574115-b9ebf934-2adb-11e8-8f29-28f6d46891db.png
-[xcode-snippet-release171x17]: https://user-images.githubusercontent.com/3118097/37574118-bdb06302-2adb-11e8-8b17-96887147744d.png
+[xcode-snippet-release-iOS]: https://user-images.githubusercontent.com/3118097/41824506-165731fc-77c6-11e8-965d-ac56b65e560c.png
+[xcode-snippet-release-tvOS]: https://user-images.githubusercontent.com/3118097/41824642-6fc72e52-77c8-11e8-88ad-7d4a464974ef.png
 [xcode-snippet-team]: https://user-images.githubusercontent.com/3118097/40101989-0a73fa7e-589e-11e8-8f73-7f99195133a1.png
 [get-source-terminal-gif]: https://user-images.githubusercontent.com/3118097/40098973-dc3642e4-5892-11e8-8248-eb7861acea23.gif
 [xcode-prefs-sign-in-gif]: https://user-images.githubusercontent.com/3118097/40101778-4dbc3fae-589d-11e8-916a-062202283aa1.gif
