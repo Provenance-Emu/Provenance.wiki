@@ -37,7 +37,7 @@ Before posting new issues, we ask you to please read up on [Issues Usage][issues
 
 ##
 
-### [Saving Games][saves]
+### [Game Saves][saves]
 ### [Customizing ROMs][customizing-roms]
 ### [Restoring Files][restoring-files]
 ### [Open ROMS via URL][open-url]
