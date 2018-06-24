@@ -15,6 +15,7 @@
 [archiver]: http://www.kekaosx.com
 [redump]: http://redump.org
 [homebrew]: https://brew.sh/
+[memcardrex]: https://github.com/ShendoXT/memcardrex
 
 <!------------------------------>
 
@@ -169,6 +170,7 @@ Converting Formats
 - For CD-based ROMs, there are *only* certain [supported formats](#supported-formats)…
   - If supported, you may just be missing an additional file like a `.cue` file for a [multi-file rom](#multi-file-roms). If so, you may want to check out the archives at [redump.org][redump] in order to restore it properly.
   - If your filetypes are not supported (`.iso`, `.mds`, `.nrg`, etc…) or have been restructured via `ecm` (ie. `.bin.ecm`) you may need to convert them.
+- PSX memory card formats can be converted to `.mcr` with apps like [MemcardRex][memcardrex].
 
 ### UnECM
 
