@@ -101,18 +101,20 @@ Follow each and every step. Make no assumptions. **Do not** skip anything.
 #### Source Options
 - [🔃](#clone)&nbsp; [**Clone**](#clone) using…
   - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal)
+
 <!---- 
   - [![github-destkop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
   - [![xcode-21x14]](#xcode)&nbsp; ~Xcode~
-  - [![tower-21x17]](#tower)&nbsp; ~Tower~
+
 - [⬇️](#download)&nbsp; ~~Download~~
 #
 --->
 ### Clone
 
-![get-source-terminal-gif]
 #### Terminal
 The Terminal app can be found in: */Applications/Utilities*
+
+![get-source-terminal-gif]
 
 1. _Make sure you have the latest version of the Xcode command line tools installed:_<br> 
 `xcode-select --install`
@@ -179,7 +181,9 @@ The simplest way to get the source is to download the .zip directly to your comp
 ### <a id="carthage-homebrew"></a>Homebrew
 
 1. Install [Homebrew][homebrew] *(if you don't have it)* in Terminal¹ with:<br>
-`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 2. Install Carthage via Homebrew with: `brew install carthage` ²
 3. [Continue…](#build-source)
 
@@ -192,18 +196,17 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 <br>Build Source
 ----------------
+1. Open the Provenance Xcode workspace: ![xcode-workspace-21x17] `Provenance.xcworkspace`<br>
+<sub>⚠️&nbsp; **Do not** use the .xcodeproj file or you will have build errors!</sub><br>
 
   ![finder-xcworkspace-file]
 
-1. Open the Provenance Xcode workspace: ![xcode-workspace-21x17] `Provenance.xcworkspace`<br>
-<sub>⚠️&nbsp; **Do not** use the .xcodeproj file or you will have build errors!</sub><br>
-![xcode-prefs-sign-in-gif]
 2. Go to Preferences via Menubar: `Xcode` → `Preferences` or use `⌘,` shortcut.
     - Select Accounts tab.
     - Click `+`
     - Sign in with Your AppleID. (You do not need to create a developer account. If you already own an AppleID, simply use it to Sign In in Xcode. If you don't have an Apple ID, create a normal one at https://appleid.apple.com. If you have a developer account, you can use that too.)
 
-![xcode-project-settings-general-gif]
+  ![xcode-prefs-sign-in-gif]
 
 3. In Project Settings, edit all of the targets for your device:
     - iOS
@@ -214,15 +217,18 @@ The simplest way to get the source is to download the .zip directly to your comp
       - **TopShelf**
 4. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for all of your targets.
 
-![xcode-snippet-team]
+  ![xcode-project-settings-general-gif]
 
 5. Select your Development Team for your targets.
 
-![xcode-snippet-release242x24]
+![xcode-snippet-team]
 
 6. Select profile from the Scheme Menu.
     - iOS: `Provenance-Release`
     - tvOS: `ProvenanceTV-Release`
+
+  ![xcode-snippet-release242x24]
+
 7. Connect your device(s) and select in the Device Menu.
 8. If you have…
     - Paid Apple Developer: [Continue to Enable Advanced Features…](#advanced-features-full)
@@ -241,8 +247,6 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 1. Add a new App Group ID: `group.[change-this].provenance` to your [Apple developer portal][apple-developer-account], or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
 
-![xcode-build-settings-capabilities-appgroups-gif]
-
 2. Enable App Groups on the target(s), and specify an App Group ID…
     - Spotlight (iOS)
       - `Provenance Project → Provenance → Capabilities → App Groups`
@@ -251,9 +255,12 @@ The simplest way to get the source is to download the .zip directly to your comp
       - `Provenance Project → Provenance TV → Capabilities → App Groups`
       - `Provenance Project → TopShelf → Capabilities → App Groups`
 
-![xcode-appconstants]
+  ![xcode-build-settings-capabilities-appgroups-gif]
 
 3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.
+
+  ![xcode-appconstants]
+
 4. Hit the `▶︎` (Run) button to [build](#build-source) to your device.
 5. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
