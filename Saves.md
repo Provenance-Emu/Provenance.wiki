@@ -10,8 +10,8 @@ There are two ways to save your progress in Provenance: the native in-game save,
 
 - **[Battery Saves](#battery-saves)**
   - [Saving Games](#saving-games)
-  - Supported Formats
-  - Converting Formats
+  - [Supported Formats](#supported-formats)
+  - [Converting Formats](#converting-formats)
   - [Importing Saves](#importing-saves)
 - **[Save States](#save-sates)**
   - [Saving States](#saving-states)
