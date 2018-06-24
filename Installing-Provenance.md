@@ -308,8 +308,6 @@ git reset --hard HEAD
 git pull origin develop
 git stash pop
 ```
-*Continue for Provenance 1.5+*…
-
 4. Update Carthage *(Options):*
     - Download the latest [Installer](#carthage-installer) or…
     - [Homebrew](#carthage-homebrew) via Terminal:
