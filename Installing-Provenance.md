@@ -301,11 +301,11 @@ The simplest way to get the source is to download the .zip directly to your comp
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
 2. Update latest source *(Options)*:
-    - If you haven't yet made changes to source files (including Bundle IDs and App Groups) or don't mind overwriting them and redoing it:
+    - Overwrite Changes: If you haven't yet made changes to *any* source files or don't mind overwriting them and redoing (including your Bundle IDs, App Groups):
     ```
     git pull origin develop
     ```
-    - If want to reapply your changes to source files (especially Bundle IDs and App Groups) you will need to stash and re-apply them with:
+    - Stash Changes: If want to reapply your changes to source files (especially Bundle IDs and App Groups) you will need to stash and re-apply them with:
     ```
     git stash
     git reset --hard HEAD
