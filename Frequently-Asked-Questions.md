@@ -151,7 +151,7 @@ The CRT filter emulates the the look of an old TV that many of these systems wer
   4. Check the [Issues][issues] and [PRs][pulls] on our GitHub, before reporting bugs.
   5. Be very conscious of the active conversations in the #bugs channel on Discord.<br>
 <sub>¹ There is a major difference in just 'using' the beta and actually participating in beta-testing.</sub><br>
-<sub>² You can install the beta alongside of stable release if you use an alternate Bundle ID.</sub><br>
+<sub>² You can install the beta "sidecar" alongside of stable release if you use an alternate Bundle ID.</sub><br>
 
 - **Web**: We are looking for a web dev (preferably a dev/designer hybrid) that can help us upgrade and maintain our .com (WordPress).
 - **Content**: We are looking for advocates who interested in recording content for YouTube with the app in action.
