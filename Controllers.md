@@ -4,7 +4,8 @@
 [nimbus]: https://www.amazon.com/SteelSeries-Nimbus-Wireless-Gaming-Controller/dp/B01AZC3III/
 [nimbus-clamp]: https://www.amazon.com/TPFOON-Smartphone-Cellphone-Steelseries-Controller/dp/B07DLY5PB4/
 [gamevice-iphone]: https://www.amazon.com/Gamevice-Controller-Gamepad-iPhone-Certified-Compatible/dp/B077LZJ679/
-[gamevice-ipadpro]: https://www.amazon.com/Gamevice-Controller-IPad-Pro-12-9-Mac/dp/B01NBTHRAR/
+[gamevice-ipadpro]: https://www.amazon.com/Gamevice-Controller-Gamepad-12-9-inch-Certified-Accessories/dp/B01MFCXJZD/
+[gamevice-ipadmini]: https://www.amazon.com/Controller-Gamepad-Gamevice-Certified-Accessories-Patented/dp/B01MR4VLJW/
 
 <!------------------------------>
 
@@ -42,11 +43,12 @@ Recommended Controllers
 ### MFi Controllers
 
 #### iOS
-- iPhone / Handheld-style : 
+- Handheld-style : 
   - [GameVice: iPhone][gamevice-iphone]
   - [GameVice: iPad Pro 12.9"][gamevice-ipadpro]
+  - [GameVice: iPad Mini][gamevice-ipadmini]
   - [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]
-- iPad / Wireless: 
+- Wireless-style: 
   - [SteelSeries Nimbus][nimbus]
 
 #### tvOS
