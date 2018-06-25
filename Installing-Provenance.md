@@ -341,14 +341,14 @@ Coming…
 2. With 'develop' branch marked (HEAD), click `Fetch`
 3. If develop branch shows a number next to it, click `Pull`
 4. Click `Stash Changes`
-5. After changes are pulled, click `Apply Stash` (latest stash should be selected) and click `Apply Stash` 
+5. After changes are pulled, click `Apply Stash`, select stash and click `Apply Stash` 
 6. Return to Xcode: Hit the `▶︎` (Run) button.
 7. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
 <sub>To learn more about stashing refer to Tower's [Using the Stash](https://www.git-tower.com/help/mac/working-copy/stash) documentation.</sub><br><br>
 
-<sub>⁉️&nbsp; If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
 
+<sub>⁉️&nbsp; If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
 
 ----
 <br>
