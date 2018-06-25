@@ -345,6 +345,8 @@ Coming…
 6. Return to Xcode: Hit the `▶︎` (Run) button.
 7. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
+<sub>To learn more about stashing refer to Tower's [Using the Stash](https://www.git-tower.com/help/mac/working-copy/stash) documentation.</sub><br><br>
+
 <sub>⁉️&nbsp; If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
 
 
