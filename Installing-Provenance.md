@@ -176,7 +176,7 @@ Tower is a powerful commercial git client that can automate a lot of the tasks y
 #
 
 #### ~~Download~~
-🚫 Due to the inclusion of submodules this method is is no longer recommended…
+🚫 Due to the inclusion of submodules this method no longer works…
 <!---
 The simplest way to get the source is to download the .zip directly to your computer from GitHub. However, you will have to update/re-download manually, and reapply bundle and entitlement changes.
 
