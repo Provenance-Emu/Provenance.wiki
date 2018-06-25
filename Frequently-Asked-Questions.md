@@ -60,7 +60,7 @@ _Before_ posting new issues or asking the team or community, please check these 
 —or we cannot help you.
 
 <sub>The 3rd-parties ***do not*** help this community *whatsoever,* causing us wasted time with limited resources.</sub><br>
-<sup>…they also unrightly profit off of the work of this open source team that for <u>free</u>.</sup><br>
+<sup>…they also unrightly profit off of the work of this open source team that works for <u>free</u>.</sup><br>
 
 -----
 
