@@ -87,7 +87,7 @@ To get the very latest in-development beta, you will need to build from source w
 
 <sub>⚠️&nbsp; The beta is in active-development.</sub><br>
 <sub>🛑&nbsp; DO NOT use the beta in place of a release and expect to use it without issues, losing your saves, or experiencing bugs.</sub><br>
-<sub>🏍&nbsp; Alternatively, you can install a beta "sidecar" or alongside a previous install at the same time.</sub><br>
+<sub>🏍&nbsp; Alternatively, you can install a beta "sidecar" for testing alongside a previous install at the same time.</sub><br>
 
 ### Build from Source:
 1. **[Get Source](#get-source)**
