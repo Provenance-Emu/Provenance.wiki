@@ -28,6 +28,7 @@
 [carthage]: https://github.com/Carthage/Carthage/
 [carthage-releases]: https://github.com/Carthage/Carthage/releases
 [homebrew]: https://brew.sh/
+[tower]: https://www.git-tower.com/mac/
 
 <!------------------------------>
 To install Provenance or update your existing installation follow the official guides below.
@@ -117,15 +118,15 @@ To get the very latest in-development beta, you will need to build from source w
 #### Source Options
 - [🔃](#clone)&nbsp; [**Clone**](#clone) using…
   - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal)
-
-<!---- 
-  - [![github-destkop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
+  - [![tower-21x17]](#tower)&nbsp; [Tower](#tower)
+<!---
+  - [![github-desktop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
   - [![xcode-21x14]](#xcode)&nbsp; ~Xcode~
-
 - [⬇️](#download)&nbsp; ~~Download~~
-#
 --->
+
 ### Clone
+Cloning is how you pull the source code from GitHub. The primary way to do this is using Terminal; However, if you're a developer or familiar with powerful git clients like Tower, this is also an option as long as you enable for initializing submodules.
 
 #### Terminal
 The Terminal app can be found in: */Applications/Utilities*
@@ -134,7 +135,8 @@ The Terminal app can be found in: */Applications/Utilities*
 
 1. _Make sure you have the latest version of the Xcode command line tools installed:_<br> 
 `xcode-select --install`
-<!-- 2. *(Optional)* Install **fastlane**<br>
+<!-- 
+2. *(Optional)* Install **fastlane**<br>
 `[sudo] gem install fastlane -NV`<br>
 or alternatively using `brew cask install fastlane` if you've already installed [Homebrew][homebrew]<br>
 -->
@@ -156,16 +158,24 @@ or alternatively using `brew cask install fastlane` if you've already installed 
 #### Xcode
 1. _(Walkthrough coming soon…)_
 2. [Continue…](#install-carthage)
+--->
 
 #
 
 #### Tower
-1. _(Walkthrough coming soon…)_
-2. [Continue…](#install-carthage)
+Tower is a powerful commercial git client that can automate a lot of the tasks you'd otherwise be using commandline for, such as stashing changes. It is however, *not free.*
 
+1. Purchase/Download [Tower][tower]
+2. Launch Tower and `Add Your Service Account`: `GitHub`
+3. *(Optional)* In Menubar: Select `Tower` → `Prefences` (or use `⌘,` shortcut):
+    - Set a 'default directory for clone repositories' such as `~Documents/GitHub`
+3. In Menubar: Select `File` → `Clone Git Repository` (or use `⌃⌘C` shortcut):
+    - Remote URL: `https://github.com/Provenance-Emu/Provenance.git`<br>
+    - `☑︎` Initialize Submodules
+6. [Continue…](#install-carthage)
 #
 
-### ~~Download~~
+#### ~~Download~~
 🚫 Due to the inclusion of submodules this method is is no longer recommended…
 <!---
 The simplest way to get the source is to download the .zip directly to your computer from GitHub. However, you will have to update/re-download manually, and reapply bundle and entitlement changes.
@@ -173,12 +183,8 @@ The simplest way to get the source is to download the .zip directly to your comp
 ![github-download]
 1. [⬇️][master-zip]&nbsp; Download .zip ([master.zip][master-zip])
 2. [Continue…](#install-carthage)
+--->
 
---->
-<!---
-<sub>&nbsp; **Contributors:** Alternatively, you could build the [develop][dev-branch] or feature [branches][branches], but is unsupported.</sub><br>
-<sup>&nbsp; ***Do not*** post new issues for these unless submitting PRs or beta-testing.</sup><br>
---->
 <sub>&nbsp; ⚠️&nbsp; If building from a dev (beta or feature) branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
 <sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
 
@@ -219,11 +225,11 @@ The simplest way to get the source is to download the .zip directly to your comp
     - Select Accounts tab.
     - Click `+`
     - Sign in with your personal or developer Apple ID. If you don't have one, click `Create Apple ID` or go to [appleid.apple.com][apple-id].<br>
-<sub>⚠️ Sign up as a <u>*free*</u> [Apple Developer][free-apple-developer-account] and do nothing more than agree to the terms.</sub><br>
+<sub>⚠️ At minimum, sign up as a <u>*free*</u> [Apple Developer][free-apple-developer-account] and do nothing more than agree to the terms.</sub><br>
 <sub>🛑 DO NOT enroll to join the Developer Program or you will be locked into a *Pending* payment state.</sub><br>
-<sup>You will be unable to code-sign with this account without contacting Apple to cancel the enrollment.</sup><br>
+<sup>You will be unable to code-sign with this account unless you pay or contact Apple to cancel the enrollment.</sup><br>
     ![xcode-prefs-sign-in-gif]
-3. In Project Settings, edit all of the targets for your device:
+3. <a id="build-3"></a>In Project Settings, edit all of the targets for your device:
     - iOS
       - **Provenance**
       - **Spotlight**
@@ -275,12 +281,12 @@ When there is a new release or recent commits to a source branch you have two op
 #### Update Options
 - [⤵️](#re-sideload)&nbsp; [**Sideload**](#side-loading) (releases *only*)
 - [🔃](#pull)&nbsp; [**Pull**](#pull) latest changes using…
-  - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal)
+  - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#update-with-terminal)
+  - [![tower-21x17]](#tower)&nbsp; [Tower](#update-with-tower)
 
 <!---
   - [![github-destkop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
   - [![xcode-21x14]](#xcode)&nbsp; ~Xcode~
-  - [![tower-21x17]](#tower)&nbsp; ~Tower~
 --->
 
 #
@@ -310,10 +316,12 @@ When there is a new release or recent commits to a source branch you have two op
         brew upgrade
         ```
 5. Update submodules: `git submodule update --init --recursive`
-6. Hit the `▶︎` (Run) button.
+6. Return to Xcode and…
+    - Return to [Build: Step 3](#build-3) to reapply your settings, else…
+    - If stashed changes above, just hit the `▶︎` (Run) button.
 7. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
-<sub>⁉️&nbsp; If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
+#
 
 <!---
 
@@ -326,12 +334,19 @@ Coming…
 Coming…
 
 #
+--->
 
 #### Update with Tower
-Coming…
+1. In `Repositories`: Double-click `Provenance` or select and click `Open`
+2. With 'develop' branch marked (HEAD), click `Fetch`
+3. If develop branch shows a number next to it, click `Pull`
+4. Click `Stash Changes`
+5. After changes are pulled, click `Apply Stash` (latest stash should be selected) and click `Apply Stash` 
+6. In Xcode: Hit the `▶︎` (Run) button.
+7. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
-#
---->
+<sub>⁉️&nbsp; If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
+
 
 ----
 <br>
