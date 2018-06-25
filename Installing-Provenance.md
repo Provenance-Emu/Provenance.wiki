@@ -337,12 +337,12 @@ Coming…
 --->
 
 #### Update with Tower
-1. In `Repositories`: Double-click `Provenance` or select and click `Open`
+1. In `Repositories` double-click `Provenance` or select and click `Open`
 2. With 'develop' branch marked (HEAD), click `Fetch`
 3. If develop branch shows a number next to it, click `Pull`
 4. Click `Stash Changes`
 5. After changes are pulled, click `Apply Stash` (latest stash should be selected) and click `Apply Stash` 
-6. In Xcode: Hit the `▶︎` (Run) button.
+6. Return to Xcode: Hit the `▶︎` (Run) button.
 7. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
 <sub>⁉️&nbsp; If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
