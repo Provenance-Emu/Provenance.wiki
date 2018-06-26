@@ -396,6 +396,10 @@ If you are having trouble building or side-loading the app, check for your issue
     sudo chown $(whoami):admin /usr/local/Frameworks
     brew link carthage`
     ```
+#### `Linking… Failed`
+ - Fails when switching from one target to another. Try…
+    1. Delete `Build` folders in `Provenance/Carthage/` and `/Provenance/PVSupport/Carthage/`
+    2. In Xcode: Run `Clean` and `Clean Build Folder` and rebuild.
 
 <br>
 
