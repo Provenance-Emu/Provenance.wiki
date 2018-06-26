@@ -244,10 +244,10 @@ The simplest way to get the source is to download the .zip directly to your comp
 6. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Device Menu:<br><br>
     ![xcode-snippet-release-iOS]<br>
     ![xcode-snippet-release-tvOS]<br><br>
-8. If you have…
+7. If you have…
     - Paid Apple Developer: [Continue to Enable Advanced Features…](#advanced-features-full)
     - Free Apple Developer: Hit the `▶︎` (Run) button.
-9. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
+8. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
