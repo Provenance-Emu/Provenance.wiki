@@ -241,10 +241,9 @@ The simplest way to get the source is to download the .zip directly to your comp
     ![xcode-project-settings-general-gif]
 5. Select your Development Team for your targets.<br><br>
     ![xcode-snippet-team]<br><br>
-6. Select a `-Release` profile from the Scheme Menu:<br><br>
+6. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Device Menu:<br><br>
     ![xcode-snippet-release-iOS]<br>
     ![xcode-snippet-release-tvOS]<br><br>
-7. Connect your device(s) and select in the Device Menu.
 8. If you have…
     - Paid Apple Developer: [Continue to Enable Advanced Features…](#advanced-features-full)
     - Free Apple Developer: Hit the `▶︎` (Run) button.
