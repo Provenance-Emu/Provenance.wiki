@@ -20,7 +20,7 @@
 [nextcloud]: https://itunes.apple.com/us/app/nextcloud/id1125420102
 [filebrowser]: https://itunes.apple.com/us/app/filebrowser-computers-cloud/id364738545
 
-[diskaid]: https://fiplab.com/apps/disk-aid-for-mac
+[diskaid]: https://imazing.com/diskaid
 [iexplorer]: https://macroplant.com/iexplorer
 [iphone-explorer]: https://www.macblurayplayer.com/iphone-explorer-mac.htm
 
