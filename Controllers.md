@@ -43,12 +43,12 @@ Recommended Controllers
 ### MFi Controllers
 
 #### iOS
-- Handheld-style : 
+- Form-fitting : 
   - [GameVice: iPhone][gamevice-iphone]
   - [GameVice: iPad Pro 12.9"][gamevice-ipadpro]
   - [GameVice: iPad Mini][gamevice-ipadmini]
   - [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]
-- Wireless-style: 
+- Standalone: 
   - [SteelSeries Nimbus][nimbus]
 
 #### tvOS
