@@ -16,6 +16,7 @@
 [redump]: http://redump.org
 [homebrew]: https://brew.sh/
 [memcardrex]: https://github.com/ShendoXT/memcardrex
+[qlstephen]: https://github.com/whomwah/qlstephen/releases
 
 <!------------------------------>
 
@@ -96,8 +97,8 @@ Supported Formats
 
 ### Multi-file ROMs
 
-A ROM consisting of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…) ***must*** be contained together in a _single_ `.zip` or `.7z` archive as a ROMset _before_ importing and _both files are required_.[¹](#multi-file-roms-footnote1) 
-
+A ROM consisting of multiple files: `.bin` + `.cue` for CD-based games (Sega CD, Playstation, etc…) ***must*** be contained together in a _single_ `.zip` or `.7z` archive as a ROMset _before_ importing and _both files are required_.[¹](#multi-file-roms-footnote1)<br>
+<sub>🔍&nbsp;  For a quick way to preview `.cue` files on macOS, install the [qlstephen QuickLook plugin][qlstephen].</sub><br>
 
 #### ROMsets: 
 
@@ -137,7 +138,8 @@ FILE "[game].bin" BINARY
 
 ### Multi-disc Games
 
-All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` ROMset ([multi-file](#multi-file-roms)) archive.
+All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` ROMset ([multi-file](#multi-file-roms)) archive.<br>
+<sub>🔍&nbsp;  For a quick way to preview `.m3u` files on macOS, install the [qlstephen QuickLook plugin][qlstephen].</sub><br>
 
 **Contents of Final Fantasy VII (USA).7z**:
 ``` 
