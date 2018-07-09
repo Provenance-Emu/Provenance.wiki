@@ -32,8 +32,8 @@ To avoid any issues with [Importing ROMs][importing-roms], check to make sure yo
   - [Multi-disc Games](#multi-disc-games)
 - 🔀&nbsp; **[Converting Formats](#converting-formats)**
   - [UnECM](#unecm) · *restore original format from `.ecm` files*
-- 🈂️&nbsp; **[Patching](#patching)** · *applying translations, hacks, etc…*
-- 🔽&nbsp; **[Archiving](#archiving)**
+- ↕️&nbsp; **[Patching](#patching)** · *applying translations, hacks, etc…*
+- ⏬&nbsp; **[Archiving](#archiving)**
 - ⏩&nbsp; **[Batching](#batching)** · *batch renaming and (re)archiving*
 
 
