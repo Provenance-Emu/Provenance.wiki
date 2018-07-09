@@ -199,7 +199,7 @@ Use these [Instructions](https://www.lifewire.com/ecm-file-2620956), for now.
 
 Patching
 --------
-A great resource for ROM hacks and translations can be found at [romhacking.net][romhacking]. Note that usually the target ROM version needed is specified as is the md5 checksum for the exact ROM patch. To apply the patches you will need a patcher for the various formats:
+A great resource for ROM hacks and translations can be found at [romhacking.net][romhacking]. Note that usually the target ROM version needed is specified as is the md5 checksum for the exact ROM to patch - make sure it matches your target file. To apply the patches you will need a patcher for the various formats:
 
 - Mac: 
   - [MultiPatch][multipatch]: `.ips`, `.bps`, `.ups`, `.ppf`, `.bsdiff`, `.bdf`, `.xdelta`, `.dat`
