@@ -14,9 +14,11 @@
 [unarchiver]: https://theunarchiver.com
 [archiver]: http://www.kekaosx.com
 [redump]: http://redump.org
-[homebrew]: https://brew.sh/
+[homebrew]: https://brew.sh
 [memcardrex]: https://github.com/ShendoXT/memcardrex
 [qlstephen]: https://github.com/whomwah/qlstephen/releases
+[romhacking]: https://www.romhacking.net
+[multipatch]: http://projects.sappharad.com/tools/multipatch.html
 
 <!------------------------------>
 
@@ -27,7 +29,8 @@ To avoid any issues with [Importing ROMs][importing-roms], check to make sure yo
   - [Multi-file ROMs](#multi-file-roms)
   - [Multi-disc Games](#multi-disc-games)
 - 🔀&nbsp; **[Converting Formats](#converting-formats)**
-  - [UnECM](#unecm) · restore original format from `.ecm` files
+  - [UnECM](#unecm) · *restore original format from `.ecm` files*
+- 🈂️&nbsp; **[Patching](#patching)** · *applying translations, hacks, etc…*
 - 🔽&nbsp; **[Archiving](#archiving)**
 - ⏩&nbsp; **[Batching](#batching)** · *batch renaming and (re)archiving*
 
@@ -189,6 +192,15 @@ Converting Formats
 
 #### Windows
 Use these [Instructions](https://www.lifewire.com/ecm-file-2620956), for now.
+
+----
+
+Patching
+--------
+A great resource for finding ROM hacks and and translations is [romhacking.net][romhacking]. Note that usually target ROM version needed is specified as is the md5 checksum for the exact ROM patch. To apply the patches you will need a patcher for the various patch formats:
+
+- Mac: [MultiPatch][multipatch]
+- Windows: [need suggestion]
 
 ----
 
