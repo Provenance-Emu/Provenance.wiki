@@ -92,9 +92,9 @@ Supported Formats
 
 ### ROM Archives
 
-| Supported Formats | Recommended |
-|-------------------|-------------|
-| .zip, .7z         | .7z         |
+| Supported Formats    | Recommended |
+|----------------------|-------------|
+| `.zip`, `.7z`        | `.7z`       |
 
 <sup>⚠️&nbsp; Loose files *only*. DO NOT contain folder(s) within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
 
