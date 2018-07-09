@@ -15,6 +15,8 @@
 - [TopShelf (tvOS)](https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance#advanced-features-full)
 - [Spotlight Search (iOS)](https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance#advanced-features-full)
 - [N64: High-Res Textures](https://github.com/jasarien/Provenance/wiki/Instructions:-N64:-High-Resolution-Textures)
+- [Open ROMS via URL](https://github.com/Provenance-Emu/Provenance/wiki/Open-ROMS-via-URL)
+
 #
 
 
