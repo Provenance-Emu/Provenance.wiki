@@ -271,7 +271,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.<br>
     ![xcode-appconstants]
 4. Hit the `▶︎` (Run) button to [build](#build-source) to your device.
-5. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
+5. Provenance will compile and run on your device.
 
 <br>Updating
 ------------
