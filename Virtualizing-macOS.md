@@ -47,3 +47,12 @@ expect some loading time).
 
 ## Installing Provenance
 Continue to [Installing Provenance][installing]…
+
+----
+<br>
+
+## <a id="troubleshooting-alt"></a>💢&nbsp; Troubleshooting:
+If you are having trouble getting things to work on a virtual machine, check for your issue here.
+
+### Device not detected over USB or keeps connecting/disconnecting…
+- Before you plug in your device, make sure that VMWare is in focus and macOS active (mouse clicked within macOS screen)—or it won't get picked up by the VM and will be fighting for it with the host system.
