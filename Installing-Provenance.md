@@ -229,14 +229,14 @@ The simplest way to get the source is to download the .zip directly to your comp
 <sub>🛑 DO NOT enroll to join the Developer Program or you will be locked into a *Pending* payment state.</sub><br>
 <sup>You will be unable to code-sign with this account unless you pay or contact Apple to cancel the enrollment.</sup><br>
     ![xcode-prefs-sign-in-gif]
-3. <a id="build-3"></a>In Project Settings, edit all of the targets for your device:
+3. <a id="build-3"></a>In Project Settings, edit *all* of the targets for your device:
     - iOS
       - **Provenance**
       - **Spotlight**
     - tvOS
       - **ProvenanceTV**
       - **TopShelf**
-4. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for all of your targets and all subsequent updates.<br>
+4. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for *all* of your targets and *all* subsequent updates.<br>
 <sub>🏍&nbsp; To install "sidecar" or alongside a previous install, intentionally use another/different Bundle ID.</sub><br><br>
     ![xcode-project-settings-general-gif]
 5. Select your Development Team for your targets.<br><br>
