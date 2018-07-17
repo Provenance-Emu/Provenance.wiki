@@ -265,7 +265,13 @@ class MyRestAPI {
 }
 ```
 
+---
 ## UI
+
+### SkeletonView
+An elegant way to show users that something is happening and also prepare them to which contents he is waiting
+https://github.com/Juanpe/SkeletonView
+<img src="https://github.com/Juanpe/SkeletonView/raw/master/Assets/gradient_animated.gif">
 
 ### MGSwipeTableCell
 An easy to use UITableViewCell subclass that allows to display swippable buttons with a variety of transitions.
