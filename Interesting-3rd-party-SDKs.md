@@ -301,11 +301,52 @@ https://github.com/schibsted/layout
 Natalie generates Swift code based on storyboard files to make work with Storyboards and segues easier. Generated file reduce usage of Strings as identifiers for Segues or Storyboards.
 https://github.com/krzyzanowskim/Natalie
 
+### SwiftUI
+High performance and lightweight UIView, UIImage, UIImageView, UIlabel, UIButton, Promise and more.
+https://github.com/haoking/SwiftyUI
+
+### VSAlert 
+An drop-in replacement for UIAlertController with more power and better looks. https://www.vsalert.io
+https://github.com/vsanthanam/VSAlert
+
+### PMAlertController
+PMAlertController is a great and customizable substitute to UIAlertController
+https://github.com/pmusolino/PMAlertController
+<img src="https://raw.githubusercontent.com/pmusolino/PMAlertController/master/preview_pmalertacontroller.png">
+
+### SCLAlertView-Swift
+Beautiful animated Alert View. Written in Swift
+https://github.com/vikmeup/SCLAlertView-Swift?utm_source=mybridge&utm_medium=blog&utm_campaign=read_more
+<img src="https://raw.githubusercontent.com/vikmeup/SCPopUpView/master/editScreenshot.png">
+
+### SwiftMessages
+A very flexible message bar for iOS written in Swift.
+https://github.com/SwiftKickMobile/SwiftMessages
+<img src="https://github.com/SwiftKickMobile/SwiftMessages/raw/master/Demo/demo.png">
+
+### XLActionController
+Fully customizable and extensible action sheet controller written in Swift
+https://github.com/xmartlabs/XLActionController
+<img src="https://github.com/xmartlabs/XLActionController/raw/master/Media/demo_spotify.gif"><img src="https://github.com/xmartlabs/XLActionController/raw/master/Media/demo_tweetbot.gif">
+
+### Persei
+Animated top menu for UITableView / UICollectionView / UIScrollView written in Swift https://yalantis.com/?utm_source=github
+<img src="https://github.com/Yalantis/Persei/raw/master/Assets/animation.gif">
+
 ### Hero
 Elegant transition library for iOS & tvOS
 https://github.com/lkzhao/Hero
 <img src="https://cdn.rawgit.com/lkzhao/Hero/ebb3f2c/Resources/defaultAnimations.svg"/>
 <img src="https://cdn.rawgit.com/lkzhao/Hero/ebb3f2c/Resources/defaultAnimations2.svg"/>
+
+### ViewAnimator
+ViewAnimator brings your UI to life with just one line
+https://github.com/marcosgriselli/ViewAnimator
+<img src="https://camo.githubusercontent.com/4688fdf7ebe5fa122aed346587b4322ad7c2dd43/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3730323738392f73637265656e73686f74732f333831363038372f707265766965772d6d657373616b692e676966">
+
+### Spring
+A library to simplify iOS animations in Swift. http://designcode.io
+<img src="https://camo.githubusercontent.com/301f360304b089f40989a870ff3c04572054e288/687474703a2f2f636c2e6c792f696d6167652f316e3145326a3357337932342f737072696e6773637265656e2e6a7067">
 
 ### SearchTextField
 UITextField subclass with autocompletion suggestions list<br/>
