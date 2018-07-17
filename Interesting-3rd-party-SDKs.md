@@ -333,6 +333,49 @@ https://github.com/xmartlabs/XLActionController
 Animated top menu for UITableView / UICollectionView / UIScrollView written in Swift https://yalantis.com/?utm_source=github
 <img src="https://github.com/Yalantis/Persei/raw/master/Assets/animation.gif">
 
+### TextFieldEffects
+Custom UITextFields effects inspired by Codrops, built using Swift
+https://github.com/raulriera/TextFieldEffects
+<img src="https://github.com/raulriera/TextFieldEffects/raw/master/Screenshots/Hoshi.gif">
+
+### GuillotineMenu
+Our Guillotine Menu Transitioning Animation implemented in Swift reminds a bit of a notorious killing machine. https://yalantis.com/
+https://github.com/Yalantis/GuillotineMenu
+<img src="https://yalantis-com-dev-06-09.s3.amazonaws.com/uploads/ckeditor/pictures/671/activitytopmenu_vKfwzSX.gif">
+
+### folding-cell
+:octocat: 📃 FoldingCell is an expanding content cell with animation inspired by folding paper card material design. Swift UI Library by @Ramotion https://dev.ramotion.com
+https://github.com/Ramotion/folding-cell
+<img src="https://github.com/Ramotion/folding-cell/raw/master/Screenshots/foldingCell.gif">
+
+### reel-search
+:octocat: 🔍 RAMReel is a UI controller that allows you to choose options from a list. Swift UI library made by @Ramotion https://dev.ramotion.com
+https://github.com/Ramotion/reel-search
+<img src="https://github.com/Ramotion/reel-search/raw/master/reel-search.gif">
+
+### Natatlie
+Natalie - Storyboard Code Generator (for Swift) http://blog.krzyzanowskim.com/2015/04…
+https://github.com/krzyzanowskim/Natalie
+
+### Presentr
+Swift wrapper for custom ViewController presentations on iOS
+https://github.com/IcaliaLabs/Presentr
+<inmg src="https://camo.githubusercontent.com/2f9bc3bafa1c165466708edf23730a80af98918b/687474703a2f2f64616e69656c6f7a616e6f2e636f6d2f50726573656e74722f476966732f506f707570536c6f772e676966">
+
+### layout
+A declarative UI framework for iOS
+https://github.com/schibsted/layout
+<img src="https://github.com/schibsted/layout/raw/master/Layout.gif?raw=true">
+
+### BubbleTransition
+A custom modal transition that presents and dismiss a controller with an expanding bubble effect.
+https://github.com/andreamazz/BubbleTransition
+<img src="https://raw.githubusercontent.com/andreamazz/BubbleTransition/master/assets/screenshot.gif">
+### navigation-stack
+:octocat: NavigationStack is a stack-modeled UI navigation controller. Swift UI library made by @Ramotion https://dev.ramotion.com
+https://github.com/Ramotion/navigation-stack
+<img src="https://github.com/Ramotion/navigation-stack/raw/master/navigation-stack.gif">
+
 ### Hero
 Elegant transition library for iOS & tvOS
 https://github.com/lkzhao/Hero
