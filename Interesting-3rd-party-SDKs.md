@@ -112,6 +112,11 @@ https://github.com/Alamofire/Alamofire
 
 ## Utilities
 
+### Disk
+https://github.com/saoudrizwan/Disk
+Delightful framework for iOS to easily persist structs, images, and data
+
+
 ### FireBase
 Analytics, Push, storage...
 https://firebase.google.com/docs/ios/setup
