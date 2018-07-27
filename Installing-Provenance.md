@@ -92,8 +92,11 @@ To get the very latest in-development beta, you will need to build from source w
 ### Build from Source:
 1. **[Get Source](#get-source)**
 2. **[Install Carthage](#install-carthage)**
-3. **[Build Source](#build-source)** to device (Xcode)
-4. *(Optional)* **[Enable Advanced Features](#advanced-features)**
+3. *(Optional)* **Install [Rome](https://github.com/blender/Rome)** via [Homebrew][homebrew] 
+   - Speeds up the build process by using cached versions of dependencies with support for different versions of Swift
+   - Terminal: `brew install blender/homebrew-tap/rome`
+4. **[Build Source](#build-source)** to device (Xcode)
+5. *(Optional)* **[Enable Advanced Features](#advanced-features)**
 
 #### <a id="building-requirements-footnote"></a>Requirements:
 
