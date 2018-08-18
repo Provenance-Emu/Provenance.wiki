@@ -91,7 +91,7 @@ Due to copyright law, we cannot share ROMs or where to obtain them. You are lega
 ## Can I install without a computer?
 Currently, there ***is not a safe method*** for you install the app to your device(s) from the internet via web-signing—any 3rd party sites hosting the app are not approved nor endorsed by the Provenance team. **Do not use them.**
 
-## Will you make a pre-release `.ipa` of the current beta?
+## Will you issue a pre-release .ipa of the current beta?
 No. We are a very small team, and managing various pre-releases at different states of development would only slow us down and complicate testing and bug-reporting with fragmentation. If you would like to contribute via beta-testing, it is required that you are able to keep pace with active development and build from source as we do. Otherwise, you'll have to wait for final release.
 
 ## Why is the app crashing at launch?
