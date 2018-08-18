@@ -74,7 +74,7 @@ A full list of currently supported systems can be found on the [Supported System
 Yes. Controllers using Apple's standard MFi format are 100% supported. Provenance also supports some non-standard iCade-type controllers (8bitdo, etc).
 
 ## What are the controls?
-A full list of mapped controls for Standard and Extended MFi gamepad profiles per system can be found in [MFi Controls][controls].
+A full list of mapped controls for Standard and Extended MFi gamepad profiles per system can be found in [Controls][controls].
 
 ## What controller(s) do you recommend?
 An ongoing list of supported and recommended controllers and reviews can be found in [Controllers][controllers].
@@ -92,7 +92,7 @@ Due to copyright law, we cannot share ROMs or where to obtain them. You are lega
 Currently, there ***is not a safe method*** for you install the app to your device(s) from the internet via web-signing—any 3rd party sites hosting the app are not approved nor endorsed by the Provenance team. **Do not use them.**
 
 ## Will you release an .ipa of the beta?
-No. We are a very small team, and managing various pre-releases at different states of development would only slow us down and complicate testing and bug-reporting with fragmentation. If you would like to contribute via beta-testing, it is required that you are able to keep pace with active development and build from source as we do. Otherwise, you'll have to wait for final release.
+No. We are a very small team, and managing various pre-releases at different states of development would only slow us down and complicate testing and bug-reporting with fragmentation. If you would like to [contribute](#contribute) via beta-testing, it is required that you are able to keep pace with active development and build from source as we do. Otherwise, you'll have to wait for final release.
 
 ## Why is the app crashing at launch?
 This is usually due to one of the following reasons…
@@ -145,7 +145,7 @@ The CRT filter emulates the the look of an old TV that many of these systems wer
 <sub> ⚠️ Can slow down older devices. If slow, try disabling.</sub><br>
 <sub> ***Not*** recommended for handheld systems, however an LCD effect is planned for later.</sub><br>
 
-## How can I contribute?
+## <a id="contribute"></a>How can I contribute?
 - **Development**: We are always looking for new devs. The best way to get started is to browse the open [Issues][issues] and submit code as a [PR (Pull Request)][pulls] to our GitHub with a fix.
 - **Beta-testing**: Testers¹ are welcome, but *only* when following these rules:
   1. Read [Issues Usage][issues-usage]
