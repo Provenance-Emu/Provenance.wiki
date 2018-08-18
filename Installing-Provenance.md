@@ -109,7 +109,7 @@ To get the very latest in-development beta, you will need to build from source w
   - Apple TV 4K: &nbsp;&nbsp; `WiFi`² ([Instructions][atv4k-xcode])
 
 <sub>¹ Depends on which [ports][apple-ports] you have.</sub><br>
-<sup>² USB ports have been discontinued on Apple TV 4K+, and will have to be [paired to Xcode over WiFi][atv4k-xcode].</sup><br>
+<sub>² USB ports have been discontinued on Apple TV 4K+, and will have to be [paired to Xcode over WiFi][atv4k-xcode].</sub><br>
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 <br>Get Source
