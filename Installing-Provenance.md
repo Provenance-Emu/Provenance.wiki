@@ -241,7 +241,7 @@ The simplest way to get the source is to download the .zip directly to your comp
     2. Select your Development Team for your targets.<br><br>
     ![xcode-snippet-team]<br><br>
     ![xcode-project-settings-general-gif]
-6. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Device Menu:<br><br>
+6. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Destination Menu:<br><br>
     ![xcode-snippet-release-iOS]<br>
     ![xcode-snippet-release-tvOS]<br><br>
 7. If you have…
