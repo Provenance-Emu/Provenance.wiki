@@ -49,7 +49,7 @@ _Before_ posting new issues or asking the team or community, please check these 
 
 > ### Where did you install the app from?
 
-- **Official Provenance GitHub**: 👍 *skip ahead* <br> 
+- **Official Provenance GitHub**: 👍 *[skip ahead](#skipped)* <br> 
 - **Elsewhere**: 👎 *read below…*
 
 🚫 3rd-party builds are NOT supported nor approved. They are… not current, probably buggy and generally unsafe *(unapproved modifications, malware, adware and may require backdoor profiles):*
@@ -61,6 +61,7 @@ _Before_ posting new issues or asking the team or community, please check these 
 
 <sub>The 3rd-parties ***do not*** help this community *whatsoever,* causing us wasted time with limited resources.</sub><br>
 <sup>…they also unrightly profit off of the work of this open source team that works for <u>free</u>.</sup><br>
+<a id="skipped"></a>
 
 -----
 
@@ -107,7 +108,7 @@ This is usually due to one of the following reasons…
 
 ⚠️ If using beta this could be a bug… check the open [Issues][issues], specifically labelled: [`crash`][issues-crash]
 
-## Why does *[insert game here]* not work or crash?
+## <a id="game-fail"></a>Why does *[insert game here]* not work or crash?
 Could be any number of the following reasons:
 1. You could have a *bad* ROM. Replace it.
 2. Your ROMs might be not be using a supported extension or file format. Refer to [Formatting ROMs][formatting-roms].
