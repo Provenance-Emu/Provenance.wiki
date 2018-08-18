@@ -75,7 +75,7 @@ A full list of currently supported systems can be found on the [Supported System
 Yes. Controllers using Apple's standard MFi format are 100% supported. Provenance also supports some non-standard iCade-type controllers (8bitdo, etc).
 
 ## What are the controls?
-A full list of mapped controls for Standard and Extended MFi gamepad profiles per system can be found in [Controls][controls].
+A full list of mapped controls for MFi gamepad profiles per system can be found in [Controls][controls]. (iCade controller map coming later, if still supported by Apple).
 
 ## What controller(s) do you recommend?
 An ongoing list of supported and recommended controllers and reviews can be found in [Controllers][controllers].
