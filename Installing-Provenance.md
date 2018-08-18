@@ -105,7 +105,7 @@ To get the very latest in-development beta, you will need to build from source w
 - [Carthage][carthage] (see Build Source: [Step 2](#install-carthage))
 - Connections:
   - iPhone / iPad: &nbsp; `Lightning` → `USB-A / USB-C` cable¹
-  - Apple TV 4: &nbsp;&nbsp;&nbsp;&nbsp; `USB-C` → `USB-C / USB-C` cable¹
+  - Apple TV 4: &nbsp;&nbsp;&nbsp;&nbsp; `USB-C` → `USB-A / USB-C` cable¹
   - Apple TV 4K: &nbsp;&nbsp; `WiFi`² ([Instructions][atv4k-xcode])
 
 <sub>¹ Depends on which [ports][apple-ports] you have.</sub><br>
