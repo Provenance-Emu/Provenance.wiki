@@ -275,7 +275,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 <br>Updating
 ------------
-When there is a new release or recent commits to a source branch you have two options for updating. You can *side-load* a release over your existing side-loaded installation to you can *pull* the local source and build over your existing built-from-source installation. 
+When there is a new release or recent commits to a source branch you have two options for updating. You can *side-load* a release over your existing side-loaded installation or you can *pull* the local source and build over your existing built-from-source installation. 
 
 #### Update Options
 - [⤵️](#re-sideload)&nbsp; [**Sideload**](#side-loading) (releases *only*)
