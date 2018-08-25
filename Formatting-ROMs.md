@@ -275,5 +275,7 @@ Batching
 
 #
 
+<a id="troubleshooting-alt"></a>
+
 #### <a id="known-issues-alt"></a>⚠️&nbsp; Known Issues:
 - Folders within an archive will result in crash. Archive loose files *only.*
