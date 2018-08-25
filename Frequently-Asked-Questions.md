@@ -8,7 +8,7 @@
 [formatting-multi-file-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#multi-file-roms
 [formatting-multi-disc-games]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#multi-disc-games
 [supported-formats]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#supported-formats
-[converting-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#converting-formats
+[converting-formats]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs/#converting-formats
 [importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 [bios-requirements]: https://github.com/Provenance-Emu/Provenance/wiki/BIOS-Requirements
@@ -161,11 +161,8 @@ Could be any number of the following reasons:
 ## <a id="format"></a>What format do ROMs need to be?
 File format and/or filename requirements are specified in [Formatting ROMs][formatting-roms].
 
-## <a id="convert"></a>How do I convert ROM formats?
-- Cartridge-based ROMs generally do not need converting. Formats like `.bin` vs `.md` or `gen` (Sega Genesis) or `.sfc` vs `.smc` (Super Nintendo) are generally just different filename extensions for the same format to simplify identifying shared formats across systems and avoid conflicts. They are basically interchangeable and you can simply rename them to a [supported extension][supported-formats].
-- For CD-based ROMs, there are *only* certain [supported formats][supported-formats]…
-  - If supported, you may just be missing an additional file like a .cue file for a [multi-file rom][formatting-multi-file-roms]. If so, you may want to check out the archives at [redump.org][redump] in order to restore it properly.
-  - If your filetypes are not supported (`.iso`, `.mds`, `.nrg`, etc…) or have been restructured via `ecm` (ie. `.bin.ecm`) you may need to convert them. Refer to Formatting ROMs: [Converting Formats][converting-roms].
+## <a id="convert"></a>How do I convert ROM or Memory Card formats?
+Refer to Formatting ROMs: [Converting Formats][converting-formats].
 
 ## <a id="dark-mode-atv"></a>How do I enable dark mode on Apple TV?
 Provenance supports the system-wide Dark mode of tvOS. To enable it go to tvOS `Settings` → `General` → `Appearance` → `Dark ✓`
