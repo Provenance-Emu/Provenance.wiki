@@ -111,10 +111,11 @@ This is usually due to one of the following reasons…
 ## <a id="game-fail"></a>Why does *[insert game here]* not work or crash?
 Could be any number of the following reasons:
 1. You could have a *bad* ROM. Replace it.
-2. Your ROMs might be not be using a supported extension or file format. Refer to [Formatting ROMs][formatting-roms].
-3. If multi-file ROM (ie. `.cue + .bin`), check if the filenames match the .cue file contents. Refer to Formatting ROMs: [Multi-File ROMs][formatting-multi-file-roms].
+2. You might be attempting to load a ROM for an unsupported system. Check [Supported Systems][supported-systems].
+3. Your ROMs might not be using a supported extension or file format (such as `.bin` for Atari or Sega systems). Refer to [Formatting ROMs][formatting-roms].
+4. If multi-file ROM (ie. `.cue + .bin`), check if the filenames match the .cue file contents. Refer to Formatting ROMs: [Multi-File ROMs][formatting-multi-file-roms].
 5. Multi-disc Games require an `.m3u` file in order to swap discs. Refer to Formatting ROMs: [Multi-Disc Games][formatting-multi-disc-games].
-4. Your BIOS files might be wrong, even if named correctly. Check md5 hashes of your BIOS files as compared to what is listed in [BIOS Requirements][bios-requirements] to be certain.
+6. Your BIOS files might be wrong, even if named correctly. Check md5 hashes of your BIOS files as compared to what is listed in [BIOS Requirements][bios-requirements] to be certain.
 5. Unfortunately, not all emulator cores feature 100% compatibility with all ROMs. If the system has more than one core option [which is shown at launch (ie. NES: `FCEUX` vs `mednafen`), unless you've specified a preferred core for that particular ROM or system], try the alternate core for that game specifically.
 
 ## What format do ROMs need to be?
