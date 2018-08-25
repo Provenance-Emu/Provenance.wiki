@@ -31,6 +31,8 @@ To avoid any issues with [Importing ROMs][importing-roms], check to make sure yo
   - [Multi-file ROMs](#multi-file-roms)
   - [Multi-disc Games](#multi-disc-games)
 - 🔀&nbsp; **[Converting Formats](#converting-formats)**
+  - [Converting ROMs](#converting-roms)
+  - [Editing Memory Cards](#editing-cards)
   - [UnECM](#unecm) · *restore original format from `.ecm` files*
 - #️⃣&nbsp; **[Patching](#patching)** · *applying translations, hacks, etc…*
 - ⏬&nbsp; **[Archiving](#archiving)**
@@ -173,15 +175,21 @@ All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z`
 
 Converting Formats
 ------------------
-- Cartridge-based ROMs generally do not need converting. Formats like `.bin` vs `.md` or `gen` (Sega Genesis) or `.sfc` vs `.smc` (Super Nintendo) are generally just different filename extensions for the same format to simplify identifying shared formats across systems and avoid conflicts. They are basically interchangeable and you can simply rename them to a [supported extension](#supported-formats).
-- For CD-based ROMs, there are *only* certain [supported formats](#supported-formats)…
+
+### <a id="converting-roms"></a>Converting ROMs
+
+- **Cartridge-based ROMs** generally do not need converting. Formats like `.bin` vs `.md` or `gen` (Sega Genesis) or `.sfc` vs `.smc` (Super Nintendo) are generally just different filename extensions for the same format to simplify identifying shared formats across systems and avoid conflicts. They are basically interchangeable and you can simply rename them to a [supported extension](#supported-formats).
+- **CD-based ROMs* require certain [supported formats](#supported-formats)…
   - If supported, you may just be missing an additional file like a `.cue` file for a [multi-file rom](#multi-file-roms). If so, you may want to check out the archives at [redump.org][redump] in order to restore it properly.
-  - If your filetypes are not supported (`.iso`, `.mds`, `.nrg`, etc…) or have been restructured via `ecm` (ie. `.bin.ecm`) you may need to convert them.
-- PSX memory card formats can be converted to `.mcr` with apps like [MemcardRex][memcardrex].
+  - If your filetypes are not supported (`.iso`, `.mds`, `.nrg`, etc…) or have been restructured via `ecm` (ie. `.bin.ecm`) you may need to convert them with a disc image conversion app.
+
+### <a id="editing-cards"></a>Converting & Editing Memory Cards
+
+- PSX memory card formats can be converted to `.mcr` and edited with apps like [MemcardRex][memcardrex].
 
 ### UnECM
 
-#### <a id="batching-mac"></a>Mac
+#### <a id="unecm-mac"></a>Mac
 1. Install [Homebrew][homebrew] *(if you don't have it)* in Terminal¹ with:<br>
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 2. Install via Homebrew with: `brew install ecm`
@@ -192,7 +200,7 @@ Converting Formats
 <sub>💢&nbsp; If you get stuck or run into any errors, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 
-#### Windows
+#### <a id="unecm-windows"></a>Windows
 Use these [Instructions](https://www.lifewire.com/ecm-file-2620956), for now.
 
 ----
