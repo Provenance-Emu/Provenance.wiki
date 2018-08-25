@@ -19,6 +19,7 @@
 [releases]: https://github.com/Provenance-Emu/Provenance/releases
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
+[projects]: https://github.com/Provenance-Emu/Provenance/projects
 
 [controllers]: https://github.com/Provenance-Emu/Provenance/wiki/Controllers
 [controls]: https://bit.ly/2LDZNzI
@@ -95,6 +96,9 @@ Currently, there ***is not a safe method*** for you install the app to your devi
 ## Will you release an .ipa of the beta?
 No. We are a very small team, and managing various pre-releases at different states of development would only slow us down and complicate testing and bug-reporting with fragmentation. If you would like to [contribute](#contribute) via beta-testing, it is required that you are able to keep pace with active development and build from source as we do. Otherwise, you'll have to wait for final release.
 
+## When is the [next] release?
+As a small team, we prefer not make promises we will break with release dates. You are welcome to check development status via our [Releases Roadmap][releases-roadmap] and [Projects][projects] (though they are subject to change) and join the community on our [Discord][discord-general] server.
+ 
 ## <a id="crash"></a>Why is the app crashing at launch?
 This is usually due to one of the following reasons…
 - You are using a free Apple developer account, which requires you to re-sign every 7 days. You can…
