@@ -196,6 +196,6 @@ The CRT filter emulates the the look of an old TV that many of these systems wer
 <sub>² You can install the beta "sidecar" alongside of stable release if you use an alternate Bundle ID.</sub><br>
 
 - **Web**: We are looking for a web dev (preferably a dev/designer hybrid) that can help us upgrade and maintain our .com (WordPress).
-- **Content**: We are looking for advocates who interested in recording content for YouTube with the app in action.
+- **Content**: We are looking for advocates who are interested in recording content for YouTube with the app in action.
 - **Moderators**: We are looking for moderators for our Discord to help maintain and moderate the community. If interested, start by joining our [Discord][discord-general] and helping other users to boost your rank in the levels system that awards experience for user participation.
 - **Helpers**: You are welcome to offer assistance to new users in the [#help][discord-help] channel on our Discord.
