@@ -27,6 +27,7 @@
 
 In Provenance, certain emulator cores require *specific* BIOS files in order to play.
 - ✅&nbsp; **[Systems](#systems)** requiring BIOS
+- 🔶&nbsp; **[Systems](#systems)** with optional BIOS
 - ℹ️&nbsp; **[Specifications](#specifications)** per System
 - 🛃&nbsp; **[Importing](#importing)** BIOS files
 
@@ -55,7 +56,7 @@ In Provenance, certain emulator cores require *specific* BIOS files in order to 
 |              | Game Boy Color                                      |      |
 |              | Virtual Boy                                         |      |
 |              | Nintendo 64                                         |      |
-|              | Game Boy Advance                                    |      |
+|              | Game Boy Advance                                    | 🔶   |
 |              | Pokemon mini                                        |      |
 | Sega         | SG-1000                                             |      | 
 |              | Master System                                       |      |
@@ -86,6 +87,10 @@ In Provenance, certain emulator cores require *specific* BIOS files in order to 
 | ------------- | -------- |
 | `disksys.rom` | ca30b50f880eb660a320674ed365ef7a |
 
+### Nintendo Game Boy Advance
+| Filename      | MD5 Hash |
+| ------------- | -------- |
+| `GBA.BIOS` | a860e8c0b6d573d191e4ec7db1b1e4f6 |
 
 ### NEC PC Engine Super CD-ROM² System / TurboGrafx-CD
 | Filename       | MD5 Hash |
