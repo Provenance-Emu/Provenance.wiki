@@ -92,6 +92,8 @@ To get the very latest in-development beta, you will need to build from source w
 ### Build from Source:
 1. **[Get Source](#get-source)**
 2. **[Install Carthage](#install-carthage)**
+3. **[Install Fastlane](#install-fastlane)**
+
 3. **[Build Source](#build-source)** to device (Xcode)
 4. *(Optional)* **[Enable Advanced Features](#advanced-features)**
 
@@ -103,6 +105,7 @@ To get the very latest in-development beta, you will need to build from source w
 - iOS 10+ / tvOS 10+ SDKs
 - <u>Free</u> [Apple Developer Account][free-apple-developer-account] (at a minimum)
 - [Carthage][carthage] (see Build Source: [Step 2](#install-carthage))
+- [Fastlane](fastlane] (see Build Source: [Step 3](#install-fastlane))
 - Connections:
   - iPhone / iPad: &nbsp; `Lightning` → `USB-A / USB-C` cable¹
   - Apple TV 4: &nbsp;&nbsp;&nbsp;&nbsp; `USB-C` → `USB-A / USB-C` cable¹
@@ -202,12 +205,24 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 ### <a id="carthage-homebrew"></a>Homebrew
 
-1. Install [Homebrew][homebrew] *(if you don't have it)* in Terminal¹ with:<br>
+1. Install **[Homebrew][homebrew]** *(if you don't have it)* in Terminal¹ with:<br>
     ```
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     ```
-2. Install Carthage via Homebrew with: `brew install carthage` ²
-3. [Continue…](#build-source)
+2. Install **[Carthage](https://github.com/Carthage/Carthage)** via Homebrew with: `brew install carthage` ²
+3. Install **[Fastlane](https://fastlane.tools)** via Homebrew with: `brew cask install fastlane`
+4. Install **[rbenv](https://github.com/rbenv/rbenv)** via Homebrew (Optional but recommended):
+    1. `brew install rbenv`
+    2. `rbenv init` : Follow instructions
+    3. Verify installation `rbenv install --list`
+    4. Install lastest Ruby 2.X `rbenv install 2.5.1`
+    5. Activate rbenv Ruby
+        * Locally: `rbenv local 2.5.1` from Provenance directory
+        * Globally (Recommended): `rbenv global 2.5.1`
+    6. Close and re-open Terminal
+    7. Install `bundle` via: `gem install bundle`
+    8. Install Provenance gems via: `bundle install` from Provenance directory
+5. [Continue…](#build-source)
 
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
