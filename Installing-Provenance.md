@@ -27,6 +27,10 @@
 [branches]: https://github.com/Provenance-Emu/Provenance/branches
 [carthage]: https://github.com/Carthage/Carthage/
 [carthage-releases]: https://github.com/Carthage/Carthage/releases
+[fastlane]: https://fastlane.tools
+[rbenv]: https://github.com/rbenv/rbenv
+
+
 [homebrew]: https://brew.sh/
 [tower]: https://www.git-tower.com/mac/
 
@@ -93,9 +97,9 @@ To get the very latest in-development beta, you will need to build from source w
 1. **[Get Source](#get-source)**
 2. **[Install Carthage](#install-carthage)**
 3. **[Install Fastlane](#install-fastlane)**
-
-3. **[Build Source](#build-source)** to device (Xcode)
-4. *(Optional)* **[Enable Advanced Features](#advanced-features)**
+4. **[Install rbenv & bundle](#install-rbenv)**
+5. **[Build Source](#build-source)** to device (Xcode)
+6. *(Optional)* **[Enable Advanced Features](#advanced-features)**
 
 #### <a id="building-requirements-footnote"></a>Requirements:
 
@@ -105,7 +109,9 @@ To get the very latest in-development beta, you will need to build from source w
 - iOS 10+ / tvOS 10+ SDKs
 - <u>Free</u> [Apple Developer Account][free-apple-developer-account] (at a minimum)
 - [Carthage][carthage] (see Build Source: [Step 2](#install-carthage))
-- [Fastlane](fastlane] (see Build Source: [Step 3](#install-fastlane))
+- [Fastlane][fastlane] (see Build Source: [Step 3](#install-fastlane))
+- [rbenv & bundle][ruby] (see Build Source: [Step 4](#install-rbenv))
+
 - Connections:
   - iPhone / iPad: &nbsp; `Lightning` → `USB-A / USB-C` cable¹
   - Apple TV 4: &nbsp;&nbsp;&nbsp;&nbsp; `USB-C` → `USB-A / USB-C` cable¹
@@ -209,9 +215,9 @@ The simplest way to get the source is to download the .zip directly to your comp
     ```
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     ```
-2. Install **[Carthage](https://github.com/Carthage/Carthage)** via Homebrew with: `brew install carthage` ²
-3. Install **[Fastlane](https://fastlane.tools)** via Homebrew with: `brew cask install fastlane`
-4. Install **[rbenv](https://github.com/rbenv/rbenv)** via Homebrew (Optional but recommended):
+2. Install **[Carthage][carthage]** via Homebrew with: `brew install carthage` ²
+3. Install **[Fastlane][fastlane]** via Homebrew with: `brew cask install fastlane`
+4. Install **[rbenv][rbenv]** via Homebrew (Optional but recommended):
     1. `brew install rbenv`
     2. `rbenv init` : Follow instructions
     3. Verify installation `rbenv install --list`
