@@ -95,11 +95,9 @@ To get the very latest in-development beta, you will need to build from source w
 
 ### Build from Source:
 1. **[Get Source](#get-source)**
-2. **[Install Carthage](#install-carthage)**
-3. **[Install Fastlane](#install-fastlane)**
-4. **[Install rbenv & bundle](#install-rbenv)**
-5. **[Build Source](#build-source)** to device (Xcode)
-6. *(Optional)* **[Enable Advanced Features](#advanced-features)**
+2. **[Install Requirements](#install-requirements)**
+3. **[Build Source](#build-source)** to device (Xcode)
+4. *(Optional)* **[Enable Advanced Features](#advanced-features)**
 
 #### <a id="building-requirements-footnote"></a>Requirements:
 
@@ -108,6 +106,7 @@ To get the very latest in-development beta, you will need to build from source w
 - [Xcode][apple-xcode] 9.3+
 - iOS 10+ / tvOS 10+ SDKs
 - <u>Free</u> [Apple Developer Account][free-apple-developer-account] (at a minimum)
+- [Homebrew][homebrew] (see Build Source: [Step 1](#install-homebrew))
 - [Carthage][carthage] (see Build Source: [Step 2](#install-carthage))
 - [Fastlane][fastlane] (see Build Source: [Step 3](#install-fastlane))
 - [rbenv & bundle][rbenv] (see Build Source: [Step 4](#install-rbenv))
@@ -153,19 +152,19 @@ or alternatively using `brew cask install fastlane` if you've already installed 
 3. Download source with `git clone https://github.com/Provenance-Emu/Provenance.git`
 4. Navigate to the directory with `cd Provenance`
 5. (Provenance 1.5+) Install Submodules with `git submodule update --init`
-6. [Continue…](#install-carthage)
+6. [Continue…](#install-requirements)
 
 <!----
 #
 
 #### GitHub Desktop
 1. _(Walkthrough coming soon…)_
-2. [Continue…](#install-carthage)
+2. [Continue…](#install-requirements)
 #
 
 #### Xcode
 1. _(Walkthrough coming soon…)_
-2. [Continue…](#install-carthage)
+2. [Continue…](#install-requirements)
 --->
 
 #
@@ -196,37 +195,31 @@ The simplest way to get the source is to download the .zip directly to your comp
 <sub>&nbsp; ⚠️&nbsp; If building from a dev (beta or feature) branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
 <sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
 
-<br>Install Carthage
+<br>Install Requirements
 --------------------
-
-#### Carthage Options
-- [Installer](#carthage-installer) or…
-- [Homebrew](#carthage-homebrew) *(recommended)*
-
-### <a id="carthage-installer"></a>Installer
-1. Download the `.pkg` from [Carthage Releases][carthage-releases].
-2. Open it and install. 
-3. [Continue…](#build-source)
-
-### <a id="carthage-homebrew"></a>Homebrew
-
-1. Install **[Homebrew][homebrew]** *(if you don't have it)* in Terminal¹ with:<br>
+1. <a id="install-homebrew"></a>Install **[Homebrew][homebrew]** *(if you don't have it)* in Terminal¹ with:<br>
     ```
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     ```
-2. Install **[Carthage][carthage]** via Homebrew with: `brew install carthage` ²
-3. Install **[Fastlane][fastlane]** via Homebrew with: `brew cask install fastlane`
-4. Install **[rbenv][rbenv]** via Homebrew (Optional but recommended):
+2. <a id="install-carthage"></a>Install **[Carthage][carthage]** via Homebrew with: `brew install carthage` ²
+3. <a id="install-fastlane"></a>Install **[Fastlane][fastlane]** via Homebrew with: `brew cask install fastlane`
+4. <a id="install-rbenv"></a>*(Optional but recommended)* Install **[rbenv][rbenv]** via Homebrew:
     1. `brew install rbenv`
-    2. `rbenv init` : Follow instructions
-    3. Verify installation `rbenv install --list`
+    2. `rbenv init` and follow instructions
+    3. Verify installation: `rbenv install --list`
     4. Install lastest Ruby 2.X `rbenv install 2.5.1`
     5. Activate rbenv Ruby
-        * Locally: `rbenv local 2.5.1` from Provenance directory
-        * Globally (Recommended): `rbenv global 2.5.1`
+        * Globally *(Recommended)*: `rbenv global 2.5.1`, or…
+        * Locally: 
+            1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
+<sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
+            2. `rbenv local 2.5.1`
     6. Close and re-open Terminal
-    7. Install `bundle` via: `gem install bundle`
-    8. Install Provenance gems via: `bundle install` from Provenance directory
+    7. Install **bundle** via: `gem install bundle`
+    8. Install Provenance gems: 
+        1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
+<sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
+        2. `bundle install`
 5. [Continue…](#build-source)
 
 
