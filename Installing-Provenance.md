@@ -109,7 +109,9 @@ To get the very latest in-development beta, you will need to build from source w
 - [Homebrew][homebrew] (see Build Source: [Step 1](#install-homebrew))
 - [Carthage][carthage] (see Build Source: [Step 2](#install-carthage))
 - [Fastlane][fastlane] (see Build Source: [Step 3](#install-fastlane))
-- [rbenv & bundle][rbenv] (see Build Source: [Step 4](#install-rbenv))
+- [rbenv][rbenv] (see Build Source: [Step 4](#install-rbenv))
+- [Ruby][rbenv] via rbenv (see Build Source: [Step 5](#install-ruby))
+- [bundle][rbenv] (see Build Source: [Step 6](#install-bundle))
 - Connections:
   - iPhone / iPad: &nbsp; `Lightning` → `USB-A / USB-C` cable¹
   - Apple TV 4: &nbsp;&nbsp;&nbsp;&nbsp; `USB-C` → `USB-A / USB-C` cable¹
@@ -196,8 +198,10 @@ The simplest way to get the source is to download the .zip directly to your comp
 <sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
 
 <br>Install Requirements
---------------------
-1. <a id="install-homebrew"></a>Install **[Homebrew][homebrew]** *(if you don't have it)* in Terminal¹ with:<br>
+------------------------
+Using Terminal¹ install the following requirements::
+
+1. <a id="install-homebrew"></a>Install **[Homebrew][homebrew]** *(if you don't have it)* with:<br>
     ```
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     ```
@@ -207,20 +211,19 @@ The simplest way to get the source is to download the .zip directly to your comp
     1. `brew install rbenv`
     2. `rbenv init` and follow instructions
     3. Verify installation: `rbenv install --list`
-    4. Install lastest Ruby 2.X `rbenv install 2.5.1`
-    5. Activate rbenv Ruby
+5. <a id="install-ruby"></a>*(Optional but recommended)* Install/Upgrade latest Ruby 2.X via rbenv: `rbenv install 2.5.1`
+    1. Activate rbenv Ruby:
         * Globally *(Recommended)*: `rbenv global 2.5.1`, or…
-        * Locally: 
+        * Locally (skip if global): 
             1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
             2. `rbenv local 2.5.1`
-    6. Close and re-open Terminal
-    7. Install **bundle** via: `gem install bundle`
-    8. Install Provenance gems: 
-        1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
+6. <a id="install-bundle"></a>Close and re-open Terminal, Install bundle via gem: `gem install bundle`
+7. Install Provenance gems: 
+     1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
-        2. `bundle install`
-5. [Continue…](#build-source)
+     2. `bundle install`
+8. [Continue…](#build-source)
 
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
