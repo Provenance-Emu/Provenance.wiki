@@ -26,10 +26,8 @@
 [dev-branch]: https://github.com/Provenance-Emu/Provenance/tree/develop
 [branches]: https://github.com/Provenance-Emu/Provenance/branches
 [carthage]: https://github.com/Carthage/Carthage/
-[carthage-releases]: https://github.com/Carthage/Carthage/releases
 [fastlane]: https://fastlane.tools
 [rbenv]: https://github.com/rbenv/rbenv
-
 
 [homebrew]: https://brew.sh/
 [tower]: https://www.git-tower.com/mac/
