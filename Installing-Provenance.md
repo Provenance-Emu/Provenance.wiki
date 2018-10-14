@@ -203,7 +203,7 @@ Using Terminal¹ install the following requirements::
     ```
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     ```
-2. <a id="install-carthage"></a>Install **[Carthage][carthage]** via Homebrew with: `brew install carthage` ²
+2. <a id="install-carthage"></a>Install **[Carthage][carthage]** via Homebrew with: `brew install carthage`
 3. <a id="install-fastlane"></a>Install **[Fastlane][fastlane]** via Homebrew with: `brew cask install fastlane`
 4. <a id="install-rbenv"></a>*(Optional but recommended)* Install **[rbenv][rbenv]** via Homebrew:
     1. `brew install rbenv`
@@ -225,7 +225,6 @@ Using Terminal¹ install the following requirements::
 
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
-<sub>² Once Carthage is installed, the Provenance Xcode project will automatically handle compiling any dependencies.</sub><br>
 <sub>💢&nbsp; If you get stuck or run into any errors, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 
