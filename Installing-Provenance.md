@@ -197,7 +197,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 <br>Install Requirements
 ------------------------
-Using Terminal¹ install the following requirements::
+Using Terminal¹ install the following requirements:
 
 1. <a id="install-homebrew"></a>Install **[Homebrew][homebrew]** *(if you don't have it)* with:<br>
     ```
@@ -305,7 +305,7 @@ When there is a new release or recent commits to a source branch you have two op
 
 ### Pull
 
-#### Update with Terminal
+#### Update with Terminal¹
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
 2. Update latest source *(Options)*:
@@ -320,18 +320,18 @@ When there is a new release or recent commits to a source branch you have two op
         git pull origin develop
         git stash pop
         ```
-4. Update Carthage *(Options):*
-    - Download the latest [Installer](#carthage-installer) or…
-    - [Homebrew](#carthage-homebrew) via Terminal:
-        ```
-        brew update
-        brew upgrade
-        ```
+4. Update Homebrew Installations:
+    ```
+    brew update
+    brew upgrade
+    ```
 5. Update submodules: `git submodule update --init --recursive`
 6. Return to Xcode and…
     - Return to [Build: Step 3](#build-3) to reapply your settings, else…
     - If stashed changes above, just hit the `▶︎` (Run) button.
 7. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
+
+<sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
 
 #
 
