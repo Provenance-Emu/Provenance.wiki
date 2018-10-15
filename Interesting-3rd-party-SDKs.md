@@ -396,6 +396,13 @@ UITextField subclass with autocompletion suggestions list<br/>
 https://github.com/apasccon/SearchTextField<br/>
 <img src="https://raw.githubusercontent.com/apasccon/SearchTextField/master/Example/SearchTextField/SearchTextField_Demo.gif"  width="40%" height="40%">
 
+### Panels
+https://github.com/antoniocasero/Panels<br/>
+<img src="https://github.com/antoniocasero/Panels/blob/master/Resources/Demo1.gif" width="40%" height="40%">
+<img src="https://github.com/antoniocasero/Panels/blob/master/Resources/Demo2.gif" width="40%" height="40%">
+<img src="https://github.com/antoniocasero/Panels/blob/master/Resources/Demo3.gif" width="40%" height="40%">
+
+
 ## Streaming
 
 ### Live
