@@ -34,6 +34,7 @@ In Provenance, certain emulator cores require *specific* BIOS files in order to 
 ----
 
 <sup>⚠️&nbsp; DO NOT ask us where to obtain BIOS files. Distributing BIOS files violates copyright law.</sup><br>
+<sup>⚠️&nbsp; Filenames are arbitrary as long as the MD5's match. Provenance will rename files on import if they match by MD5.</sup><br>
 
 ### Systems
  
@@ -63,6 +64,7 @@ In Provenance, certain emulator cores require *specific* BIOS files in order to 
 |              | Genesis / Mega Drive                                |      |
 |              | Game Gear                                           |      |
 |              |[Sega CD / Mega CD](#sega-cd--mega-cd)               | ✅×3 |
+|              |[Saturn](#sega-saturn)                               | ✅×3 |
 |              | 32X                                                 |      |
 | SNK          | Neo Geo Pocket                                      |      |
 |              | Neo Geo Pocket Color                                |      |
@@ -113,6 +115,14 @@ In Provenance, certain emulator cores require *specific* BIOS files in order to 
 
 <sup>&nbsp; All 3 BIOS are required.</sup>
 
+### Sega Saturn
+| Filename | BIOS Name / Version | Region | MD5 Hash |
+| -------- | ------ | ------ | ------ |
+| `saturn_bios.bin ` | Sega Saturn BIOS v1.00 | Japan / US     | saturn_bios.bin |
+| `mpr-17933.bin` | Sega Saturn BIOS v1.00 | Europe | 3240872c70984b6cbfda1586cab68dbe |
+| `sega_101.bin` |Sega Saturn BIOS v1.01 | Japan  | 85ec9ca47d8f6807718151cbcca8b964 |
+
+<sup>&nbsp; All 3 BIOS are required. Filenames online may vary. If the MD5's match Provenance will correctly rename for you on import.</sup>
 
 ### Sony PlayStation
 | Filename | BIOS Name / Version | Region | MD5 Hash |
