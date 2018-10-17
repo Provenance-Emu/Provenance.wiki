@@ -92,7 +92,7 @@ In Provenance, certain emulator cores require *specific* BIOS files in order to 
 ### Nintendo Game Boy Advance
 | Filename      | MD5 Hash | |
 | ------------- | -------- | ---- |
-| `GBA.BIOS` | a860e8c0b6d573d191e4ec7db1b1e4f6 | Optional |
+| `gba.bios` | a860e8c0b6d573d191e4ec7db1b1e4f6 | Optional |
 
 ### NEC PC Engine Super CD-ROM² System / TurboGrafx-CD
 | Filename       | MD5 Hash |
