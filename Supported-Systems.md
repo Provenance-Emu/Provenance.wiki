@@ -19,6 +19,7 @@
 |              | 5200                                                | 11/ · 1982|
 |              | 7800                                                | 5/ · 1986|
 |              | Lynx                                                | 9/1 · 1989|
+|              | Jaguar                                              | 11/23 · 1993|
 | Bandai       | WonderSwan                                          | 3/4 · 1999|
 |              | WonderSwan Color                                    | 12/9 · 2000|
 | NEC          | PC Engine / TurboGrafx-16                           | 10/30 · 1987|
