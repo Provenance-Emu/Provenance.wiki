@@ -65,7 +65,7 @@ _Before_ posting new issues or asking the team or community, please check these 
 <a id="skipped"></a>
 
 #
-> ### [How do install Provenance?](#install)
+> ### [How do install or update Provenance?](#install)
 
 > ### [Is jailbreak required?](#jailbreak)
 
@@ -105,7 +105,7 @@ _Before_ posting new issues or asking the team or community, please check these 
 
 > ### [How can I contribute?](#contribute)
 
-## <br><a id="install"></a>How do I install Provenance?
+## <br><a id="install"></a>How do I install or update Provenance?
 Refer to the [install][installing] wiki.
 
 ## <br><a id="jailbreak"></a>Is jailbreak required?
