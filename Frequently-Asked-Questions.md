@@ -106,7 +106,7 @@ _Before_ posting new issues or asking the team or community, please check these 
 > ### [How can I contribute?](#contribute)
 
 ## <br><a id="install"></a>How do I install Provenance?
-Refer to the [install][installin ng] wiki.
+Refer to the [install][installing] wiki.
 
 ## <br><a id="jailbreak"></a>Is jailbreak required?
 No.
