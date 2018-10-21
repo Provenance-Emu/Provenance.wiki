@@ -142,7 +142,7 @@ Currently, there ***is not a safe method*** for you install the app to your devi
 No. We are a very small team, and managing various pre-releases at different states of development would only slow us down and complicate testing and bug-reporting with fragmentation. If you would like to [contribute](#contribute) via beta-testing, it is required that you are able to keep pace with active development and build from source as we do. Otherwise, you'll have to wait for final release.
 
 ## <a id="release-date"></a>When is the [next] release?
-As a small team, we prefer not make promises we will break with release dates. You are welcome to check development status via our [Releases Roadmap][releases-roadmap] and [Projects][projects] (though they are subject to change) and join the community on our [Discord][discord-general] server.
+As a small team, we prefer to not make promises we will break with release dates. You are welcome to check development status via our [Releases Roadmap][releases-roadmap] and [Projects][projects] (though they are subject to change) and join the community on our [Discord][discord-general] server.
  
 ## <a id="crash"></a>Why is the app crashing at launch?
 This is usually due to one of the following reasons…
