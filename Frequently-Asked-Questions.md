@@ -65,6 +65,9 @@ _Before_ posting new issues or asking the team or community, please check these 
 <a id="skipped"></a>
 
 #
+> ### [How do install Provenance?](#install)
+
+> ### [Is jailbreak required?](#jailbreak)
 
 > ### [Why does Provenance not install?](#install-fail)
 
@@ -101,6 +104,12 @@ _Before_ posting new issues or asking the team or community, please check these 
 > ### [What does the CRT filter do?](#crt)
 
 > ### [How can I contribute?](#contribute)
+
+## <br><a id="install"></a>How do I install Provenance?
+Refer to the [install][installin ng] wiki.
+
+## <br><a id="jailbreak"></a>Is jailbreak required?
+No.
 
 ## <br><a id="install-fail"></a>Why does Provenance not install?
 Make sure you follow _each_ and _every_ step when [Installing][installing]. **Do not** skip anything or make any assumptions. If stuck, refer to [Troubleshooting][installing-troubleshooting]. If still stuck…ask for [help][discord-help] on our Discord.
