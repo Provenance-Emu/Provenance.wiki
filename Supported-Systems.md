@@ -19,7 +19,7 @@
 |              | 5200                                                | 11/ · 1982|
 |              | 7800                                                | 5/ · 1986|
 |              | Lynx                                                | 9/1 · 1989|
-|              | Jaguar                                              | 11/23 · 1993|
+|              | Jaguar <sup><sub>**v1.5+ *only***</sub></sup>       | 11/23 · 1993|
 | Bandai       | WonderSwan                                          | 3/4 · 1999|
 |              | WonderSwan Color                                    | 12/9 · 2000|
 | NEC          | PC Engine / TurboGrafx-16                           | 10/30 · 1987|
@@ -41,7 +41,7 @@
 |              | Game Gear                                           | 10/6 · 1990|
 |              | Sega CD / Mega CD                                   | 12/12 · 1991|
 |              | 32X                                                 | 11/21 · 1994 |
-|              | Saturn                                              | 11/22 · 1994 |
+|              | Saturn <sup><sub>**v1.5+ *only***</sub></sup>       | 11/22 · 1994 |
 | SNK          | Neo Geo Pocket                                      | 10/28 · 1998|
 |              | Neo Geo Pocket Color                                | 3/16 · 1999|
 | Sony         | PlayStation                                         | 12/3 · 1994|
