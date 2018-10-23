@@ -44,6 +44,7 @@ In Provenance, certain emulator cores require *specific* BIOS files in order to 
 |              |[5200](#atari-5200)                                  | ✅   |
 |              | 7800                                                |      |
 |              |[Lynx](#atari-lynx)                                  | ✅   |
+|              | Jaguar                                              |      |
 | Bandai       | WonderSwan                                          |      |
 |              | WonderSwan Color                                    |      |
 | NEC          | PC Engine / TurboGrafx-16                           |      |
@@ -64,8 +65,8 @@ In Provenance, certain emulator cores require *specific* BIOS files in order to 
 |              | Genesis / Mega Drive                                |      |
 |              | Game Gear                                           |      |
 |              |[Sega CD / Mega CD](#sega-cd--mega-cd)               | ✅×3 |
-|              |[Saturn](#sega-saturn)                               | ✅×3 |
 |              | 32X                                                 |      |
+|              |[Saturn](#sega-saturn)                               | ✅×3 |
 | SNK          | Neo Geo Pocket                                      |      |
 |              | Neo Geo Pocket Color                                |      |
 | Sony         |[PlayStation](#sony-playstation)                     | ✅×3 |
