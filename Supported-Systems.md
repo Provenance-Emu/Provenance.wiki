@@ -41,6 +41,7 @@
 |              | Game Gear                                           | 10/6 · 1990|
 |              | Sega CD / Mega CD                                   | 12/12 · 1991|
 |              | 32X                                                 | 11/21 · 1994 |
+|              | Saturn                                              | 11/22 · 1994 |
 | SNK          | Neo Geo Pocket                                      | 10/28 · 1998|
 |              | Neo Geo Pocket Color                                | 3/16 · 1999|
 | Sony         | PlayStation                                         | 12/3 · 1994|
