@@ -205,14 +205,14 @@ Using Terminal¹ install the following requirements:
     ```
 2. <a id="install-carthage"></a>Install **[Carthage][carthage]** via Homebrew with: `brew install carthage`
 3. <a id="install-fastlane"></a>Install **[Fastlane][fastlane]** via Homebrew with: `brew cask install fastlane`
-4. <a id="install-rbenv"></a>*(Optional but recommended)* Install **[rbenv][rbenv]** via Homebrew:
+4. <a id="install-rbenv"></a>*(Optional/Recommended)* Install **[rbenv][rbenv]** via Homebrew:
     1. `brew install rbenv`
     2. `rbenv init` and follow instructions
     3. Verify installation: `rbenv install --list`
-5. <a id="install-ruby"></a>*(Optional but recommended)* Install/Upgrade latest Ruby 2.X via rbenv: `rbenv install 2.5.1`
+5. <a id="install-ruby"></a>*(Optional/Recommended)* Install/Upgrade latest Ruby 2.X via rbenv: `rbenv install 2.5.1`
     1. Activate rbenv Ruby:
         * Globally *(Recommended)*: `rbenv global 2.5.1`, or…
-        * Locally (skip if global): 
+        * Locally *(skip if global)*: 
             1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
             2. `rbenv local 2.5.1`
