@@ -89,7 +89,7 @@ To get the very latest in-development beta, you will need to build from source w
 
 <sub>⚠️&nbsp; The beta is in active-development.</sub><br>
 <sub>🛑&nbsp; DO NOT use the beta in place of a release and expect to use it without issues, losing your saves, or experiencing bugs.</sub><br>
-<sub>🏍&nbsp; Alternatively, you can install a beta "sidecar" for testing alongside a previous install at the same time.</sub><br>
+<sub>🏍&nbsp; Alternatively, you can install a beta "sidecar" for testing alongside a previous install at the same time, using a different bundle ID than your previous install.</sub><br>
 
 ### Build from Source:
 1. **[Get Source](#get-source)**
@@ -151,7 +151,7 @@ or alternatively using `brew cask install fastlane` if you've already installed 
   <sup>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sup><br> 
 3. Download source with `git clone https://github.com/Provenance-Emu/Provenance.git`
 4. Navigate to the directory with `cd Provenance`
-5. (Provenance 1.5+) Install Submodules with `git submodule update --init`
+5. Install Submodules with `git submodule update --init`
 6. [Continue…](#install-requirements)
 
 <!----
