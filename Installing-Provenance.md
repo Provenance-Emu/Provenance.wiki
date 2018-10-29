@@ -399,7 +399,7 @@ If you are having trouble building or side-loading the app, check for your issue
     ```
     sudo mkdir /usr/local/Frameworks
     sudo chown $(whoami):admin /usr/local/Frameworks
-    brew link carthage`
+    brew link carthage
     ```
 #### `Linking… Failed`
  - Fails when switching from one target to another. Try…
