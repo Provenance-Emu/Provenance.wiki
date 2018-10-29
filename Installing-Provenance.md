@@ -94,8 +94,9 @@ To get the very latest in-development beta, you will need to build from source w
 ### Build from Source:
 1. **[Get Source](#get-source)**
 2. **[Install Requirements](#install-requirements)**
-3. **[Build Source](#build-source)** to device (Xcode)
-4. *(Optional)* **[Enable Advanced Features](#advanced-features)**
+3. **[Install Gems](#install-gems)**
+4. **[Build Source](#build-source)** to device (Xcode)
+5. *(Optional)* **[Enable Advanced Features](#advanced-features)**
 
 #### <a id="building-requirements-footnote"></a>Requirements:
 
@@ -197,7 +198,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 <br>Install Requirements
 ------------------------
-Using Terminal¹ install the following requirements:
+Using Terminal¹ install the following requirements. If already installed, skip to [Install Gems](#install-gems).
 
 1. <a id="install-homebrew"></a>Install **[Homebrew][homebrew]** *(if you don't have it)* with:<br>
     ```
@@ -210,18 +211,16 @@ Using Terminal¹ install the following requirements:
     2. `rbenv init` and follow instructions
     3. Verify installation: `rbenv install --list`
 5. <a id="install-ruby"></a>*(Optional/Recommended)* Install/Upgrade latest Ruby 2.X via rbenv: `rbenv install 2.5.1`
-    1. Activate rbenv Ruby:
-        * Globally *(Recommended)*: `rbenv global 2.5.1`, or…
-        * Locally *(skip if global)*: 
-            1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
+6. Activate rbenv Ruby: `rbenv global 2.5.1`
+7. <a id="install-bundle"></a>Close and re-open Terminal, Install bundle via gem: `gem install bundle`
+8. [Continue…](#install-gems)
+
+<br>Install Gems
+------------------------
+1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
-            2. `rbenv local 2.5.1`
-6. <a id="install-bundle"></a>Close and re-open Terminal, Install bundle via gem: `gem install bundle`
-7. Install Provenance gems: 
-     1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
-<sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
-     2. `bundle install`
-8. [Continue…](#build-source)
+2. `bundle install`
+3. [Continue…](#build-source)
 
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
