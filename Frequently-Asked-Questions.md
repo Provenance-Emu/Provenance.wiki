@@ -95,7 +95,7 @@ _Before_ posting new issues or asking the team or community, please check these 
 
 > ### [What format do ROMs need to be?](#format)
 
-> ### [How do I convert ROM formats?](#convert)
+> ### [How do I convert ROM or Memory Card formats?](#convert)
 
 > ### [How do I enable dark mode on Apple TV?](#dark-mode-atv)
 
