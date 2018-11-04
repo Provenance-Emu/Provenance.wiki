@@ -251,7 +251,7 @@ Using Terminal¹ install the following requirements. If already installed, skip 
     2. Select your Development Team for your targets.<br><br>
     ![xcode-snippet-team]<br><br>
     ![xcode-project-settings-general-gif]
-    3. If using a free Apple Developer account, Turn OFF App Groups (and potentially iCloud) in Capabilities Tabs within the Targets.
+    3. If using a free Apple Developer account, Turn OFF App Groups (and potentially iCloud) in Capabilities for your targets.
 4. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Destination Menu:<br><br>
     ![xcode-snippet-release-iOS]<br>
     ![xcode-snippet-release-tvOS]<br><br>
