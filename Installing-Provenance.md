@@ -94,7 +94,7 @@ To get the very latest in-development beta, you will need to build from source w
 ### Build from Source:
 1. **[Get Source](#get-source)**
 2. **[Install Requirements](#install-requirements)**
-3. **[Install Gems](#install-gems)**
+3. **[Install Dependencies](#install-dependencies)**
 4. **[Build Source](#build-source)** to device (Xcode)
 5. *(Optional)* **[Enable Advanced Features](#advanced-features)**
 
@@ -192,7 +192,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 <br>Install Requirements
 ------------------------
-Using Terminal¹ install the following requirements. If already installed, skip to [Install Gems](#install-gems).
+Using Terminal¹ install the following requirements. If already installed, skip to [Install Dependencies](#install-dependencies).
 
 1. <a id="install-homebrew"></a>Install **[Homebrew][homebrew]** *(if you don't have it)* with:<br>
     ```
@@ -207,9 +207,9 @@ Using Terminal¹ install the following requirements. If already installed, skip 
 5. <a id="install-ruby"></a>*(Optional/Recommended)* Install/Upgrade latest Ruby 2.X via rbenv: `rbenv install 2.5.1`
 6. Activate rbenv Ruby: `rbenv global 2.5.1`
 7. <a id="install-bundle"></a>Close and re-open Terminal, Install bundle via gem: `gem install bundle`
-8. [Continue…](#install-gems)
+8. [Continue…](#install-dependencies)
 
-<br>Install Gems
+<br>Install Dependencies
 ------------------------
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
