@@ -378,7 +378,7 @@ If you are having trouble building or side-loading the app, check for your issue
 2. If not, select your team drop down and reselect your team / name. Sometimes Xcode gets out of sync with the identity being used after a merge / pull / branch change, especially in the extension targets.
 
 #### `Cycle in dependencies between targets…` error
-- Circular dependency error. Clean Build Folder (⇧⌘K) and/or nuke Xcode's derived data: `rm ~/Library/Developer/Xcode/DerivedData` and restart Xcode.
+- Circular dependency error. Clean Build Folder (⇧⌘K) and/or nuke Xcode's derived data: `rm -rf ~/Library/Developer/Xcode/DerivedData` and restart Xcode.
 
 ### Stuttering sound or lag
 - This probably means you built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, Re-build using `Provenance-Release` (iOS) or `ProvenanceTV-Release` (tvOS) option in Xcode.
