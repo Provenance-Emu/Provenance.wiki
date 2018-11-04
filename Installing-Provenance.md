@@ -206,6 +206,11 @@ Using Terminal¹ install the following requirements. If already installed, skip 
     3. Verify installation: `rbenv install --list`
 5. <a id="install-ruby"></a>*(Optional/Recommended)* Install/Upgrade latest Ruby 2.X via rbenv: `rbenv install 2.5.1`
 6. Activate rbenv Ruby: `rbenv global 2.5.1`
+7. Add the following to your bash file via `nano ~/.bash_profile` (save with Write Out `^O`):
+    ``` 
+    export PATH="$HOME/.fastlane/bin:$PATH"
+    eval "$(rbenv init -)"
+    ```
 7. <a id="install-bundle"></a>Close and re-open Terminal, Install bundle via gem: `gem install bundle`
 8. [Continue…](#install-dependencies)
 
