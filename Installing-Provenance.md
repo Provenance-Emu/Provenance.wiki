@@ -218,8 +218,8 @@ Using Terminal¹ install the following dependencies.
 
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
-2. `bundle install`
-3. bootstrap (select one):
+2. Install gems: `bundle install`
+3. Bootstrap (select one):
     - `bundle exec fastlane carthage_bootstrap` - ALL or…
     - `bundle exec fastlane carthage_bootstrap_iOS` - iOS _only_
     - `bundle exec fastlane carthage_bootstrap_tvOS` - tvOS _only_
