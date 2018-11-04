@@ -231,6 +231,7 @@ Using Terminal¹ install the following dependencies.
 4. [Continue…](#build-source)
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
+<sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 
 <br>Build Source
@@ -273,7 +274,7 @@ Using Terminal¹ install the following dependencies.
 
 ### <a id="advanced-features-full"></a>Advanced Features
 
-#### Enable TopShelf/Spotlight
+#### Enable TopShelf/Spotlight/iCloud
 
 <sub>⚠️ Requires a _<u>paid</u>_ [Apple Developer][apple-developer-program] account.</sub><br>
 
@@ -423,6 +424,9 @@ If you are having trouble building or side-loading the app, check for your issue
  - Fails when switching from one target to another. Try…
     1. Delete `Build` folders in `Provenance/Carthage/` and `/Provenance/PVSupport/Carthage/`
     2. In Xcode: Run `Clean` and `Clean Build Folder` and rebuild.
+
+#### `bundler: failed to load command fastlane…` error
+ - Carthage has dirty cache, clean with `rm -rf ~/Library/Caches/org.carthage.CarthageKit`
 
 <br>
 
