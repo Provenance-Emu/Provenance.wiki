@@ -136,6 +136,9 @@ In Provenance, certain emulator cores require *specific* BIOS files in order to 
 
 
 ## Importing
-BIOS files are imported exactly the same as ROMs: [Importing ROMs][importing-roms]
+BIOS files are imported exactly the same as ROMs: [Importing ROMs][importing-roms]. When you have the correct BIOS successfully imported they will shown in Settings → Cores, otherwise they show as missing/red/required, otherwise you have the wrong files. You need the exact ROMs files matching the md5 hashes above. 
+
+### MD5
+To obtain the md5 hash checksum of your BIOS files, you can use `md5 [path to file, or drag and drop file here]` in Terminal. Verify that it matches the md5 hash of the file listed above.
 
 <sub>Alternatively, BIOS files can be force [uploaded][importing-roms-uploading] manually into `/BIOS/com.provenance.[system]` via [WebUI][importing-roms-webui] or [WebDav][importing-roms-webdav], and via Apple Files app (iOS only).</sub><br>
