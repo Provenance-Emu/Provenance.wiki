@@ -372,11 +372,13 @@ If you are having trouble building or side-loading the app, check for your issue
 - If you used to have a free Safari Developer Account which is no longer supported by Apple, you have two options: 
   1) Upgrade to a _<u>paid</u>_ [Apple Developer][apple-developer-program] account. 
   2) Use a different Apple ID that _<u>is not</u>_ an expired and deprecated Safari Developer account.
-
  
 ### Can't install after changing fork / pulling…
 1. Check the Bundle IDs haven't been reset to the projects defaults.
 2. If not, select your team drop down and reselect your team / name. Sometimes Xcode gets out of sync with the identity being used after a merge / pull / branch change, especially in the extension targets.
+
+#### `Cycle in dependencies between targets…` error
+- Circular dependency error. Clean Build Folder (⇧⌘K) and/or nuke Xcode's derived data: `rm ~/Library/Developer/Xcode/DerivedData` and restart Xcode.
 
 ### Stuttering sound or lag
 - This probably means you built the _debug version_ by mistake (app will be named `Prov Debug` on Home Screen and the version displayed in Settings will be `DEBUG`)… If so, Re-build using `Provenance-Release` (iOS) or `ProvenanceTV-Release` (tvOS) option in Xcode.
