@@ -214,7 +214,10 @@ Using Terminal¹ install the following requirements. If already installed, skip 
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
 2. `bundle install`
-3. `bundle exec fastlane carthage_bootstrap`
+3. bootstrap (select one):
+    - `bundle exec fastlane carthage_bootstrap` - ALL or…
+    - `bundle exec fastlane carthage_bootstrap_iOS` - iOS _only_
+    - `bundle exec fastlane carthage_bootstrap_tvOS` - tvOS _only_
 4. [Continue…](#build-source)
 
 
