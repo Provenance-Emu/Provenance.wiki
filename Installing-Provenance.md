@@ -251,13 +251,14 @@ Using Terminal¹ install the following requirements. If already installed, skip 
     2. Select your Development Team for your targets.<br><br>
     ![xcode-snippet-team]<br><br>
     ![xcode-project-settings-general-gif]
-6. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Destination Menu:<br><br>
+    3. If using a free Apple Developer account, Turn OFF App Groups (and potentially iCloud) in Capabilities Tabs within the Targets.
+4. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Destination Menu:<br><br>
     ![xcode-snippet-release-iOS]<br>
     ![xcode-snippet-release-tvOS]<br><br>
-7. If you have…
+5. If you have…
     - Paid Apple Developer: [Continue to Enable Advanced Features…](#advanced-features-full)
     - Free Apple Developer: Hit the `▶︎` (Run) button.
-8. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
+6. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
