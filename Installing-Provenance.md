@@ -272,8 +272,11 @@ Using Terminal¹ install the following dependencies.
 
 <sub>⚠️ Requires a _<u>paid</u>_ [Apple Developer][apple-developer-program] account.</sub><br>
 
-1. Add a new App Group ID: `group.[change-this].provenance` to your [Apple Developer][apple-developer-program] portal, or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
-2. Enable App Groups on the target(s), and specify an App Group ID…
+1. If you haven't made one previously, add a new App Group ID: `group.[change-this].provenance` to your [Apple Developer][apple-developer-program] portal, or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
+2. Enable App Groups and iCloud on the target(s), specify your provenance App Group ID and disable `group.provenance-emu.provenance` & `iCloud.com.provenance-emu.provenance`)…
+    - iCloud (iOS)
+      - `Provenance Project → Provenance → Capabilities → iCloud`
+      - `Provenance Project → Spotlight → Capabilities → iCloud`
     - Spotlight (iOS)
       - `Provenance Project → Provenance → Capabilities → App Groups`
       - `Provenance Project → Spotlight → Capabilities → App Groups`
@@ -281,6 +284,7 @@ Using Terminal¹ install the following dependencies.
       - `Provenance Project → Provenance TV → Capabilities → App Groups`
       - `Provenance Project → TopShelf → Capabilities → App Groups`<br>
     ![xcode-build-settings-capabilities-appgroups-gif]
+
 3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.<br>
     ![xcode-appconstants]
 4. Hit the `▶︎` (Run) button to [build](#build-source) to your device.
