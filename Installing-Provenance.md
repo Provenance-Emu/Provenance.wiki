@@ -226,8 +226,8 @@ Using Terminal¹ install the following dependencies.
 2. Install gems: `bundle install`
 3. Bootstrap (select one):
     - `bundle exec fastlane carthage_bootstrap` - ALL or…
-    - `bundle exec fastlane carthage_bootstrap_iOS` - iOS _only_
-    - `bundle exec fastlane carthage_bootstrap_tvOS` - tvOS _only_
+    - `bundle exec fastlane carthage_bootstrap_ios` - iOS _only_
+    - `bundle exec fastlane carthage_bootstrap_tvos` - tvOS _only_
 4. [Continue…](#build-source)
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
