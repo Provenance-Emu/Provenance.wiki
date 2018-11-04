@@ -102,7 +102,7 @@ To get the very latest in-development beta, you will need to build from source w
 
 - macOS 10.13.6+ 
   - on a Mac, Hackintosh or virtual machine ([Virtualizing macOS][virtualizing-macos])
-- [Xcode][apple-xcode] 9.3+
+- [Xcode][apple-xcode] 10+
 - iOS 10+ a/o tvOS 10+ SDKs
 - <u>Free</u> [Apple Developer Account][free-apple-developer-account] (at a minimum)
 - Connections:
