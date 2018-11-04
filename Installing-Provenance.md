@@ -256,7 +256,7 @@ Using Terminal¹ install the following dependencies.
       - **TopShelf**
     1. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for *all* of your targets and *all* subsequent updates.<br>
 <sub>🏍&nbsp; To install "sidecar" or alongside a previous install, intentionally use another/different Bundle ID.</sub><br><br>
-    2. Select your Development Team for your targets.<br><br>
+    2. Turn on ☑️Automatically manage signing and select your Development Team for your targets.<br><br>
     ![xcode-snippet-team]<br><br>
     ![xcode-project-settings-general-gif]
     3. If using a free Apple Developer account, Turn OFF App Groups (and potentially iCloud) in Capabilities for your targets.
