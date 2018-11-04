@@ -214,7 +214,8 @@ Using Terminal¹ install the following requirements. If already installed, skip 
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
 2. `bundle install`
-3. [Continue…](#build-source)
+3. `bundle exec fastlane carthage_bootstrap`
+4. [Continue…](#build-source)
 
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
