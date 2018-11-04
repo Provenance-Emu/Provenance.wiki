@@ -209,8 +209,13 @@ Using Terminal¹ install the following requirements. If already installed, skip 
 7. <a id="install-bundle"></a>Close and re-open Terminal, Install bundle via gem: `gem install bundle`
 8. [Continue…](#install-dependencies)
 
+<sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
+
+
 <br>Install Dependencies
 ------------------------
+Using Terminal¹ install the following dependencies. 
+
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
 2. `bundle install`
@@ -220,10 +225,7 @@ Using Terminal¹ install the following requirements. If already installed, skip 
     - `bundle exec fastlane carthage_bootstrap_tvOS` - tvOS _only_
 4. [Continue…](#build-source)
 
-
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
-<sub>💢&nbsp; If you get stuck or run into any errors, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
-
 
 
 <br>Build Source
@@ -282,7 +284,7 @@ Using Terminal¹ install the following requirements. If already installed, skip 
 3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.<br>
     ![xcode-appconstants]
 4. Hit the `▶︎` (Run) button to [build](#build-source) to your device.
-5. Provenance will compile and run on your device.
+5. Provenance will compile and run on your device. Unless testing, Hit `◼︎` (Stop). Done
 
 <br>Updating
 ------------
@@ -327,7 +329,7 @@ When there is a new release or recent commits to a source branch you have two op
 6. Return to Xcode and…
     - Return to [Build: Step 3](#build-3) to reapply your settings, else…
     - If stashed changes above, just hit the `▶︎` (Run) button.
-7. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
+7. Provenance will compile and run on your device. Unless testing, Hit `◼︎` (Stop). _Done._
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
 
