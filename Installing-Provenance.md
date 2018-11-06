@@ -430,7 +430,7 @@ If you are having trouble building or side-loading the app, check for your issue
 
 #### `git@github.com: Permission deined (publickey)…`
  - Setup an SSH Key on your GitHub account, or…
- - Add the following to your bash file via `nano ~/.git_config` (save with Write Out `^O`):
+ - Add the following to your bash file via `nano ~/.gitconfig` (save with Write Out `^O`):
     ```
     [url "https://github.com"]
     insteadOf = ssh://git@github.com
