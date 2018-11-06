@@ -426,7 +426,15 @@ If you are having trouble building or side-loading the app, check for your issue
     2. In Xcode: Run `Clean` and `Clean Build Folder` and rebuild.
 
 #### `bundler: failed to load command fastlane…` error
- - Carthage has dirty cache, clean with `rm -rf ~/Library/Caches/org.carthage.CarthageKit`
+ - Carthage might have a dirty cache, clean with `rm -rf ~/Library/Caches/org.carthage.CarthageKit`
+
+#### `git@github.com: Permission deined (publickey)…`
+ - Setup an SSH Key on your GitHub account, or…
+ - Add the following to your bash file via `nano ~/.git_config` (save with Write Out `^O`):
+    ```
+    [url "https://github.com"]
+    insteadOf = ssh://git@github.com
+    ```
 
 <br>
 
