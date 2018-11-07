@@ -10,6 +10,7 @@
 [multi-disc-games]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs#multi-disc-games
 [customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
 [archiving]: https://github.com/Provenance-Emu/Provenance/wiki/Formatting-ROMs#archiving
+[saturn-compatibility-list]: http://wiki.yabause.org/index.php5?title=Compatibility_list
 
 <!----------------------------->
 
@@ -41,7 +42,7 @@
 |              | Game Gear                                           | 10/6 · 1990|
 |              | Sega CD / Mega CD                                   | 12/12 · 1991|
 |              | 32X                                                 | 11/21 · 1994 |
-|              | Saturn <sup><sub>**v1.5+ *only***</sub></sup>       | 11/22 · 1994 |
+|              | Saturn <sup><sub>**v1.5+ *only***</sub></sup> ([Compatibility List][saturn-compatibility-list])      | 11/22 · 1994 |
 | SNK          | Neo Geo Pocket                                      | 10/28 · 1998|
 |              | Neo Geo Pocket Color                                | 3/16 · 1999|
 | Sony         | PlayStation                                         | 12/3 · 1994|
