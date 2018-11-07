@@ -57,7 +57,7 @@ Supported Formats
 | Atari        | 2600                                               | `.a26` <sub><sup>*(.bin)*</sup></sub>   |
 |              | 5200                                               | `.a52` <sub><sup>*(.bin)*</sup></sub>   |
 |              | 7800                                               | `.a78` <sub><sup>*(.bin)*</sup></sub>   |
-|              | Jaguar                                             | `.j64`, `.jag`                          |
+|              | Jaguar                                             | `.j64`, `.jag` <sub><sup>*(.bin, .rom)*</sup</sub> |
 |              | Lynx                                               | `.lnx`                                  |
 | Bandai       | WonderSwan                                         | `.ws `                                  |
 |              | WonderSwan Color                                   | `.wsc`                                  |
