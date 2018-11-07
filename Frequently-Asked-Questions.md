@@ -165,7 +165,7 @@ Could be any number of the following reasons:
 4. If multi-file ROM (ie. `.cue + .bin`), check if the filenames match the .cue file contents. Refer to Formatting ROMs: [Multi-File ROMs][formatting-multi-file-roms].
 5. Multi-disc Games require an `.m3u` file in order to swap discs. Refer to Formatting ROMs: [Multi-Disc Games][formatting-multi-disc-games].
 6. Your BIOS files might be wrong, even if named correctly. Check md5 hashes of your BIOS files as compared to what is listed in [BIOS Requirements][bios-requirements] to be certain.
-5. Unfortunately, not all emulator cores feature 100% compatibility with all ROMs. If the system has more than one core option [which is shown at launch (ie. NES: `FCEUX` vs `mednafen`), unless you've specified a preferred core for that particular ROM or system], try the alternate core for that game specifically.
+5. Unfortunately, not all emulator cores feature 100% compatibility with all ROMs. If the system has more than one core option [which is shown at launch (ie. NES: `FCEUX` vs `mednafen`), unless you've specified a preferred core for that particular ROM or system], try the alternate core for that game specifically. Some emulation core teams have compiled and maintain compatibility lists (such as Yabause (Sega Saturn)), which can be found linked in our [Supported Systems][supported-systems] wiki.
 
 ## <a id="format"></a>What format do ROMs need to be?
 File format and/or filename requirements are specified in [Formatting ROMs][formatting-roms].
