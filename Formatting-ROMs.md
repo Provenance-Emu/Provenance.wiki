@@ -79,6 +79,7 @@ Supported Formats
 |              | Game Gear                                          | `.gg`                                   |
 |              | Sega CD / Mega CD | `.cue + .bin` <sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>   |
 |              | 32X                                                | `.32X`, `.32x`                            |
+|              | Saturn                                             | `.cue + .bin/iso`, <br>`.ccd + .img + .sub`, <br> `.mds + .mdf` <br><sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub><br> `.iso`|
 | SNK          | Neo Geo Pocket                                     | `.ngp `                                 |
 |              | Neo Geo Pocket Color                               | `.ngc`, `.ngpc`, `.npc`               |
 | Sony         | Playstation       | `.cue + .bin/img/iso`, <br>`.ccd + .img + .sub` <br><sub><sup>*[multi-file ROM](#multi-file-roms)*</sup></sub>   |
