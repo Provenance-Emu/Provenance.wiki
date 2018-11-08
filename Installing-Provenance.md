@@ -428,13 +428,16 @@ If you are having trouble building or side-loading the app, check for your issue
 #### `bundler: failed to load command fastlane…` error
  - Carthage might have a dirty cache, clean with `rm -rf ~/Library/Caches/org.carthage.CarthageKit`
 
-#### `git@github.com: Permission deined (publickey)…`
+#### `git@github.com: Permission denied (publickey)…`
  - Setup an SSH Key on your GitHub account, or…
  - Add the following to your bash file via `nano ~/.gitconfig` (save with Write Out `^O`):
     ```
     [url "https://github.com"]
     insteadOf = ssh://git@github.com
     ```
+
+#### `conflicting provisioning settings…Distribution`
+ - In Build Settings for the targets with errors, manually reset all the Code Signing Identities that are `iOS Distribution` to be `iPhone Developer`, and try building again.
 
 <br>
 
