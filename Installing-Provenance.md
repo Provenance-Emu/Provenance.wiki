@@ -146,7 +146,7 @@ or alternatively using `brew cask install fastlane` if you've already installed 
   <sup>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sup><br> 
 3. Download source with `git clone https://github.com/Provenance-Emu/Provenance.git`
 4. Navigate to the directory with `cd Provenance`
-5. Install Submodules with `git submodule update --init`
+5. Install Submodules with `git submodule update --init --recursive`
 6. [Continue…](#install-requirements)
 
 <!----
