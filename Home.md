@@ -8,6 +8,7 @@
 [bios-requirements]: https://github.com/Provenance-Emu/Provenance/wiki/BIOS-Requirements
 [customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
 
+[troubleshooting]: https://github.com/Provenance-Emu/Provenance/wiki/Troubleshooting
 [faq]: https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions
 [controls]: https://bit.ly/2LDZNzI
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
@@ -41,6 +42,7 @@ Before posting new issues, we ask you to please read up on [Issues Usage][issues
 ### [Restoring Files][restoring-files]
 
 ## <br> Help
+### [Troubleshooting][troubleshooting]
 ### [Frequently Asked Questions][faq]
 ### [Controls][controls] <sub><sup><sub>(comments enabled)</sub></sup></sub><br>
 
