@@ -2,6 +2,8 @@ Provenance is a small team of volunteers. If you're having issues with the app, 
 
 Provenance has an assortment of ways to help self debug.
 
+First check the [F.A.Q.](https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions) to see if your problem has already been explained.
+
 ## Viewing Log Data
 
 Provenance uses [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack) to collect and send log data to various locations. One of which is the Open Source log viewer application, [NSLogger](https://github.com/fpillet/NSLogger/).
