@@ -21,6 +21,7 @@
 
 
 **[Frequently Asked Questions](https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions)**<br>
+**[Troubleshooting](https://github.com/Provenance-Emu/Provenance/wiki/Troubleshooting)**<br>
 **[Supported Systems](https://github.com/Provenance-Emu/Provenance/wiki/Supported-Systems)**<br>
 **[Controls](https://bit.ly/2LDZNzI)**<br>
 **[Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)**<br>
