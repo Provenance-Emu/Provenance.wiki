@@ -119,8 +119,8 @@ In Provenance, certain emulator cores require *specific* BIOS files in order to 
 ### Sega Saturn
 | Filename | BIOS Name / Version | Region | MD5 Hash |
 | -------- | ------ | ------ | ------ |
-| `saturn_bios.bin ` | Sega Saturn BIOS v1.00 | Japan / US     | saturn_bios.bin |
-| `mpr-17933.bin` | Sega Saturn BIOS v1.00 | Europe | 3240872c70984b6cbfda1586cab68dbe |
+| `saturn_bios.bin ` | Sega Saturn BIOS v1.00 | Japan / US     | af5828fdff51384f99b3c4926be27762 |
+| `mpr-17933.bin` | Sega Saturn BIOS v1.01a | Europe | 3240872c70984b6cbfda1586cab68dbe |
 | `sega_101.bin` |Sega Saturn BIOS v1.01 | Japan  | 85ec9ca47d8f6807718151cbcca8b964 |
 
 <sup>&nbsp; All 3 BIOS are required. Filenames online may vary. If the MD5's match Provenance will correctly rename for you on import.</sup>
