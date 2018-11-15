@@ -117,6 +117,27 @@ To get the very latest in-development beta, you will need to build from source w
 <br>Get Source
 --------------
 
+#### ⚠️ Setup a GitHub SSH Key _Recomended_ 
+
+**Provenance** uses SSH submodules to clone dependencies. By default cloning uses SSH for performance.
+It's recommended to setup GitHub with an SSH key, especially if your Carthage steps are stalling.
+
+Follow GitHub's [guide](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/).
+
+Alternative you can force Git to use HTTPS instead of SSH.
+
+For GitHub.com only
+
+```sh
+git config --global url."https://github.com/".insteadOf git@github.com:
+```
+
+For ALL git repos. _Not Recommended_
+
+```sh
+git config --global url."https://".insteadOf git://
+```
+
 #### Source Options
 
 - [🔃](#clone)&nbsp; [**Clone**](#clone) using…
@@ -468,7 +489,7 @@ If you are having trouble building or side-loading the app, check for your issue
  - Carthage might have a dirty cache, clean with `rm -rf ~/Library/Caches/org.carthage.CarthageKit`
 
 #### `git@github.com: Permission denied (publickey)…`
- - Setup an SSH Key on your GitHub account, or…
+ - Setup an [SSH Key on your GitHub account](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/), or…
  - Add the following to your bash file via `nano ~/.gitconfig` (save with Write Out `^O`):
     ```
     [url "https://github.com"]
