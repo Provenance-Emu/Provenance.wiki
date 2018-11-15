@@ -1,6 +1,5 @@
-# Installing Provenance - Quick Guide
 
-**This is the _tldr;_ version of installing. If you're not comfortable with `git` and the command line, follow the full installation guide [here]()**
+**⚠️ This is the _tldr;_ version of installing. If you're not comfortable with `git` and the command line, follow the full installation guide [here]()**
 
 ## New checkouts
 These steps will clone and setup your machine with the required tools (Carthage, ruby gems)
