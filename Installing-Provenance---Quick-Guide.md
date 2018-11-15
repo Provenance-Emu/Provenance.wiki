@@ -19,12 +19,13 @@ make update
 make open
 ```
 
-## Both
+## Build & Install
 
 Experienced devs with developer accounts and XCode only need to,
 
 
 1. Change bundle id's for Provenance, Provenance TV, Spotlight and TopShelf extensions to your own id's. <sup>Remember that the extensions need to have the same root as their apps. iOS and tvOS can share a bundle id</sup>
-2. Build and Run
+2. Select the _Provenance-Release_ or _ProvenaceTV-Relese_ scheme
+3. Build and Run (command + r)
 
 For everyone else new to Xcode and code signing, follow [building instructions](https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance#build-source).
