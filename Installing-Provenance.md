@@ -41,7 +41,6 @@ To install Provenance or update your existing installation follow the official g
 <sup>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sup><br>
 <sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Installation, and read [Issues Usage][issues-usage] before posting a new one.</sup><br>
 
-
 <a id="installing-alt"></a>Installing
 ----------
 There are two approved methods to install Provenance: The easiest—or novice—method is to *side-load* an official prebuilt `.ipa` file to your device(s), however this is only available for stable releases. The more advanced method (and only official way to install the current beta) is to *build from source* directly to your device(s).
@@ -92,6 +91,7 @@ To get the very latest in-development beta, you will need to build from source w
 <sub>🏍&nbsp; Alternatively, you can install a beta "sidecar" for testing alongside a previous install at the same time, using a different bundle ID than your previous install.</sub><br>
 
 ### Build from Source:
+
 1. **[Get Source](#get-source)**
 2. **[Install Requirements](#install-requirements)**
 3. **[Install Dependencies](#install-dependencies)**
@@ -118,9 +118,11 @@ To get the very latest in-development beta, you will need to build from source w
 --------------
 
 #### Source Options
+
 - [🔃](#clone)&nbsp; [**Clone**](#clone) using…
   - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#terminal)
   - [![tower-21x17]](#tower)&nbsp; [Tower](#tower)
+
 <!---
   - [![github-desktop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
   - [![xcode-21x14]](#xcode)&nbsp; ~Xcode~
@@ -128,9 +130,11 @@ To get the very latest in-development beta, you will need to build from source w
 --->
 
 ### Clone
+
 Cloning is how you pull the source code from GitHub. The primary way to do this is using Terminal; However, if you're a developer or familiar with powerful git clients like Tower, this is also an option as long as you enable for initializing submodules.
 
 #### Terminal
+
 The Terminal app can be found in: */Applications/Utilities*
 
 ![get-source-terminal-gif]
@@ -190,7 +194,42 @@ The simplest way to get the source is to download the .zip directly to your comp
 <sub>&nbsp; ⚠️&nbsp; If building from a dev (beta or feature) branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
 <sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
 
-<br>Install Requirements
+<br>Install Requirements *New*
+------------------------
+
+The steps of **Installing Requirements** and **Building** are now integrated into a _Makefile_
+
+##### First time setup
+
+```sh
+make setup
+make open
+```
+
+Then setup the project for codesigning by following steps in [Building...](#build-source)
+
+##### Get updates and build
+
+If you've already done the First time setup, then you can build from the command line using the following commands
+These commands will pull any updates and build, so you can opt to update and build using only the terminal in the future.
+
+```sh
+make ios
+```
+
+or for Apple TV
+
+```sh
+make tvos
+```
+
+You can get a list of all commands by running,
+
+```sh
+make help
+```
+
+<br>Install Requirements *Old*
 ------------------------
 Using Terminal¹ install the following requirements. If already installed, skip to [Install Dependencies](#install-dependencies).
 
