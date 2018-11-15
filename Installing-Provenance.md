@@ -8,6 +8,8 @@
 [virtualizing-macos]: https://github.com/Provenance-Emu/Provenance/wiki/Virtualizing-macOS
 [releases]: https://github.com/Provenance-Emu/Provenance/releases
 
+[github-ssh]: https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
+
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
 
@@ -29,13 +31,16 @@
 [fastlane]: https://fastlane.tools
 [rbenv]: https://github.com/rbenv/rbenv
 
+[quickguide]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance---Quick-Guide
+
 [homebrew]: https://brew.sh/
 [tower]: https://www.git-tower.com/mac/
 
 <!------------------------------>
 To install Provenance or update your existing installation follow the official guides below.
 
-- [⬇️](#installing-alt)&nbsp; **[Installing](#installing-alt)** · initial installation
+- [*️⃣](quickguide)&nbsp; **[Installing - Quick Guide](quickguide)** · initial installation - Experienced Quick Guide
+- [⬇️](#installing-alt)&nbsp; **[Installing - Full Guide](#installing-alt)** · initial installation - Xcode noobs
 - [🔄](#updating)&nbsp; **[Updating](#updating)** · update existing installation
 
 <sup>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sup><br>
@@ -169,7 +174,12 @@ or alternatively using `brew cask install fastlane` if you've already installed 
 -->
 2. *(Optional)* Choose an install directory with `cd [path]`<br> 
   <sup>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sup><br> 
-3. Download source with `git clone https://github.com/Provenance-Emu/Provenance.git`
+3. Download source with either...
+    - SSH: `git clone git@github.com:Provenance-Emu/Provenance.git`
+    - HTTPS: `git clone https://github.com/Provenance-Emu/Provenance.git`
+> SSH is the method we prefer, and sub-modules repos are set to SSH. 
+> GitHub recommends HTTPS if behind a firewall or other cases. Read about the differences [here](https://help.github.com/articles/which-remote-url-should-i-use/). 
+> You can force HTTPS if you're  having issues with SSH clones. [Instructions](#gitgithubcom-permission-denied-publickey)
 4. Navigate to the directory with `cd Provenance`
 5. Install Submodules with `git submodule update --init --recursive`
 6. [Continue…](#install-requirements)
@@ -329,8 +339,6 @@ Using Terminal¹ install the following dependencies.
 6. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
-
-#
 
 ### <a id="advanced-features-full"></a>Advanced Features
 
