@@ -39,8 +39,8 @@
 <!------------------------------>
 To install Provenance or update your existing installation follow one of the official guides below.
 
-- [▶️](#full-guide)&nbsp; **[Full Guide](#full-guide)** (for *beginners*)
-- [⏩][quickguide]&nbsp; **[Quick Guide][quickguide]** (for *experienced* users)
+- [▶️](#full-guide)&nbsp; **[Full Guide](#full-guide)**
+- [⏩][quickguide]&nbsp; **[Quick Guide][quickguide]** (for *experienced* users only)
 
 ----
 
