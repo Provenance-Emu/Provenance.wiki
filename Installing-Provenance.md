@@ -44,7 +44,7 @@ To install Provenance or update your existing installation follow one of the off
 
 ----
 
-# <a id="full-guide"></a>Installing & Updating: Full Guide
+# <a id="full-guide"></a>Installing Provenance: Full Guide
 
 - [⬇️](#installing-alt)&nbsp; **[Installing](#installing-alt)** · initial installation
 - [🔄](#updating)&nbsp; **[Updating](#updating)** · update existing installation
