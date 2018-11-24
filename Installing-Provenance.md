@@ -40,7 +40,7 @@
 To install Provenance or update your existing installation follow one of the official guides below.
 
 - [▶️](#full-guide)&nbsp; **[Full Guide](#full-guide)**
-- [⏩][quickguide]&nbsp; **[Quick Guide][quickguide]** (for *experienced* users only)
+- [⏩][quickguide]&nbsp; **[Quick Guide][quickguide]** (*experienced* users only)
 
 ----
 
