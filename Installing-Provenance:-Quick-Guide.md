@@ -9,6 +9,8 @@
 
 If you're not comfortable with `git` and command-line, follow the [Full Installation Guide][installing].
 
+----
+
 ## New Checkouts
 These steps will clone and setup your machine with the required tools (Carthage, Ruby gems…)
 
@@ -32,9 +34,10 @@ make open
 Experienced devs with Apple developer accounts and Xcode need only to…
 
 
-1. Change bundle IDs for Provenance, Provenance TV, Spotlight and TopShelf extensions to your own id's. <sup>Remember that the extensions need to have the same root as their apps. iOS and tvOS can share a bundle ID</sup>
+1. Change bundle IDs for Provenance, Provenance TV, Spotlight and TopShelf extensions to your own IDs. 
+<br><sup>Extensions need to have the same root as their apps. iOS and tvOS can share a bundle ID</sup>
 2. Select the `Provenance-Release` or `ProvenanceTV-Release` scheme
-3. Build and Run (⌘R)
+3. Build and Run `⌘R`
 
 #
 
