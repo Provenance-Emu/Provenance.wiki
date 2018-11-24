@@ -39,7 +39,7 @@
 <!------------------------------>
 To install Provenance or update your existing installation follow the official guides below.
 
-- [*️⃣](quickguide)&nbsp; **[Installing - Quick Guide](quickguide)** · initial installation - Experienced Quick Guide
+- [*️⃣][quickguide]&nbsp; **[Installing - Quick Guide][quickguide]** · initial installation - Experienced Quick Guide
 - [⬇️](#installing-alt)&nbsp; **[Installing - Full Guide](#installing-alt)** · initial installation - Xcode noobs
 - [🔄](#updating)&nbsp; **[Updating](#updating)** · update existing installation
 
