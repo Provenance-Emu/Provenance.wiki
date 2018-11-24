@@ -31,16 +31,22 @@
 [fastlane]: https://fastlane.tools
 [rbenv]: https://github.com/rbenv/rbenv
 
-[quickguide]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance---Quick-Guide
+[quickguide]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance:-Quick-Guide
 
 [homebrew]: https://brew.sh/
 [tower]: https://www.git-tower.com/mac/
 
 <!------------------------------>
-To install Provenance or update your existing installation follow the official guides below.
+To install Provenance or update your existing installation follow one of the official guides below.
 
-- [*️⃣][quickguide]&nbsp; **[Installing - Quick Guide][quickguide]** · initial installation - Experienced Quick Guide
-- [⬇️](#installing-alt)&nbsp; **[Installing - Full Guide](#installing-alt)** · initial installation - Xcode noobs
+- [▶️](#full-guide)&nbsp; **[Full Guide](#full-guide)** (for *beginners*)
+- [⏩][quickguide]&nbsp; **[Quick Guide][quickguide]** (for *experienced* users)
+
+----
+
+# <a id="full-guide"></a>Installing & Updating: Full Guide
+
+- [⬇️](#installing-alt)&nbsp; **[Installing](#installing-alt)** · initial installation
 - [🔄](#updating)&nbsp; **[Updating](#updating)** · update existing installation
 
 <sup>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sup><br>
@@ -52,7 +58,7 @@ There are two approved methods to install Provenance: The easiest—or novice—
 
 #### Installation Options:
 - [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · using _official_ pre-built .ipa (releases *only*)
-- [▶️](#building)&nbsp; **[Building](#building)** · from source, Xcode (releases and betas)
+- [▶️](#building)&nbsp; **[Building, novice](#building)** · from source (step-by-step, beginners)
 
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not*** supported.</sub><br> 
 <sub><a id="requirements-footnote"></a>♿️&nbsp; **Requires** _<u>free</u>_ [Apple Developer][free-apple-developer-account] account, but code-signing provisioning expires _every 7 days_.</sub><br> 
@@ -373,6 +379,7 @@ When there is a new release or recent commits to a source branch you have two op
 - [🔃](#pull)&nbsp; [**Pull**](#pull) latest changes using…
   - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#update-with-terminal)
   - [![tower-21x17]](#tower)&nbsp; [Tower](#update-with-tower)
+- [🔃](#make)&nbsp; [**Make**](#make) update… (advanced, quick guide only)
 
 <!---
   - [![github-destkop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
