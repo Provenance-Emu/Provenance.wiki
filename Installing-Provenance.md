@@ -369,7 +369,7 @@ Using Terminal¹ install the following dependencies.
 
 <br>Updating
 ------------
-When there is a new release or recent commits to a source branch you have a few options for updating. You can *side-load* a release over your existing side-loaded installation or you can *pull* the local source and build over your existing built-from-source installation. ***New:*** Update and Build via `make`.
+When there is a new release or recent commits to a source branch you have a few options for updating. You can *side-load* a prebuild over your existing side-loaded installation or you can *pull* the local source and build over your existing built-from-source installation. ***New:*** Update & Build via `make`.
 
 #### Update Options
 - [⤵️](#re-sideload)&nbsp; [**Sideload**](#side-loading) (releases *only*)
