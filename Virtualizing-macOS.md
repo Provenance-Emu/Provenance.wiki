@@ -10,8 +10,7 @@ Technically, a Mac is not required to install Provenance. Only macOS is, which y
 
 ----
 
-Windows
--------
+## Windows
 
 #### Requirements
 - Intel processor with support for hardware virtualization 
@@ -20,7 +19,7 @@ Windows
   - Includes 5 files: `.nvram`, `.vmdk`, `.vmsd`, `.vmx`, `.vmxf` (keep all files in same folder)
   - macOS High Sierra · *(any copy of macOS will do, but will need to be updated to after install)*
 
-## Setup
+### Setup
 
 1. Install and Open VMWare.
 3. Setup a new virtual machine…
@@ -33,7 +32,7 @@ Windows
          2. ☑️ Show all USB input devices
          3. ☑️ Share Bluetooth devices with the virtual machine. 
 
-## Launch
+### Launch
 
 1. Start macOS via `Power on this Virtual Machine` (Virtual Machines will run slower than actual computers, so
 expect some loading time). 
@@ -45,7 +44,7 @@ expect some loading time).
 3. Install Xcode: After updating, download Xcode via App Store (free).
 4. Locate Terminal in `Applications/Utilities/Terminal` (remember this location or drag the app to the Dock for later).
 
-## Installing Provenance
+### Installing Provenance
 Continue to [Installing Provenance][installing]…
 
 ----
