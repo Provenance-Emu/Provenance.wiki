@@ -231,34 +231,38 @@ The simplest way to get the source is to download the .zip directly to your comp
 <sub>&nbsp; ⚠️&nbsp; If building from a dev (beta or feature) branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
 <sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
 
-<br>Install Requirements *New*
+<br>Install Requirements
 ------------------------
 
 The steps of **Installing Requirements** and **Building** are now integrated into a _Makefile_
 
-##### First time setup
+### First-time Setup
+1. Setup
 
-```sh
-make setup
-make open
-```
+    ```sh
+    make setup
+    make open
+    ```
 
-Then setup the project for codesigning by following steps in [Building...](#build-source)
+2. Continue to [Build Source…](#build-source)
 
-##### Get updates and build
+### Get Updates and Build
 
-If you've already done the First time setup, then you can build from the command line using the following commands
-These commands will pull any updates and build, so you can opt to update and build using only the terminal in the future.
+If you've already done the First-time Setup, then you can build from the command-line using the following commands. These commands will pull any updates and build, so you can opt to update and build using only the terminal in the future.
+
+#### iOS (iPhone, iPad):
 
 ```sh
 make ios
 ```
 
-or for Apple TV
+#### tvOS (Apple TV):
 
 ```sh
 make tvos
 ```
+
+----
 
 You can get a list of all commands by running,
 
@@ -268,7 +272,7 @@ make help
 
 <br>Install Requirements *Old*
 ------------------------
-Using Terminal¹ install the following requirements. If already installed, skip to [Install Dependencies](#install-dependencies).
+This method has been replaced and simplified with [makefile](#install-requirements) Using Terminal¹ install the following requirements. If already installed, skip to [Install Dependencies](#install-dependencies).
 
 1. <a id="install-homebrew"></a>Install **[Homebrew][homebrew]** *(if you don't have it)* with:<br>
     ```
@@ -332,10 +336,10 @@ Using Terminal¹ install the following dependencies.
       - **TopShelf**
     1. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for *all* of your targets and *all* subsequent updates.<br>
 <sub>🏍&nbsp; To install "sidecar" or alongside a previous install, intentionally use another/different Bundle ID.</sub><br><br>
-    2. Turn on ☑️Automatically manage signing and select your Development Team for your targets.<br><br>
-    ![xcode-snippet-team]<br><br>
     ![xcode-project-settings-general-gif]
-    3. If using a free Apple Developer account, Turn OFF App Groups (and potentially iCloud) in Capabilities for your targets.
+    2. If using a free Apple Developer account, Turn OFF everything in Capabilities (App Groups, iCloud, etc) for all of the targets.
+    ![xcode-snippet-team]<br><br>
+    3. Turn on ☑️Automatically manage signing and select your Development Team for your targets.<br><br>
 4. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Destination Menu:<br><br>
     ![xcode-snippet-release-iOS]<br>
     ![xcode-snippet-release-tvOS]<br><br>
