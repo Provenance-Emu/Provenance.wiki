@@ -57,7 +57,7 @@ There are two approved methods to install Provenance: The easiest—or novice—
 
 #### Installation Options:
 - [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · using _official_ pre-built .ipa (releases *only*)
-- [▶️](#building)&nbsp; **[Building](#building)** · from source (releases & betas)
+- [▶️](#building)&nbsp; **[Building](#building)** · from latest source
 
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not*** supported.</sub><br> 
 <sub><a id="requirements-footnote"></a>♿️&nbsp; **Requires** _<u>free</u>_ [Apple Developer][free-apple-developer-account] account, but expires _every 7 days_, requiring reloading/rebuilding.</sub><br> 
@@ -327,11 +327,15 @@ Using Terminal¹ install the following dependencies.
     - tvOS
       - **ProvenanceTV**
       - **TopShelf**
+      <br><br>
     1. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for *all* of your targets and *all* subsequent updates.<br>
 <sub>🏍&nbsp; You can install "sidecar" for testing by using a different bundle ID than your previous/main install.</sub><br><br>
     ![xcode-project-settings-general-gif]
-    2. If using a free Apple Developer account, Turn OFF everything in Capabilities (App Groups, iCloud, etc) for all of the targets.
-    3. Turn on ☑️Automatically manage signing and select your Development Team for your targets.<br><br>
+    2. If using a free Apple Developer account, Turn OFF these Capabilities for all 4 targets:
+        - App Groups 
+        - iCloud
+        - Multipath
+    3. Turn on `☑️Automatically manage signing` and select your Development Team for your targets.<br><br>
     ![xcode-snippet-team]<br><br>
 4. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Destination Menu:<br><br>
     ![xcode-snippet-release-iOS]<br>
@@ -352,14 +356,14 @@ Using Terminal¹ install the following dependencies.
 1. If you haven't made one previously, add a new App Group ID: `group.[change-this].provenance` to your [Apple Developer][apple-developer-program] portal, or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
 2. Enable App Groups and iCloud on the target(s), specify your provenance App Group ID and disable `group.provenance-emu.provenance` & `iCloud.com.provenance-emu.provenance`)…
     - iCloud (iOS)
-      - `Provenance Project → Provenance → Capabilities → iCloud`
-      - `Provenance Project → Spotlight → Capabilities → iCloud`
+      - `Provenance Project` → `Provenance` → `Capabilities` → `iCloud`
+      - `Provenance Project` → `Spotlight` → `Capabilities` → `iCloud`
     - Spotlight (iOS)
-      - `Provenance Project → Provenance → Capabilities → App Groups`
-      - `Provenance Project → Spotlight → Capabilities → App Groups`
+      - `Provenance Project` → `Provenance` → `Capabilities` → `App Groups`
+      - `Provenance Project` → `Spotlight` → `Capabilities` → `App Groups`
     - TopShelf (tvOS)
-      - `Provenance Project → Provenance TV → Capabilities → App Groups`
-      - `Provenance Project → TopShelf → Capabilities → App Groups`<br>
+      - `Provenance Project` → `Provenance TV` → `Capabilities` → `App Groups`
+      - `Provenance Project` → `TopShelf` → `Capabilities` → `App Groups`<br>
     ![xcode-build-settings-capabilities-appgroups-gif]
 
 3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.<br>
