@@ -58,7 +58,7 @@ There are two approved methods to install Provenance: The easiest—or novice—
 
 #### Installation Options:
 - [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · using _official_ pre-built .ipa (releases *only*)
-- [▶️](#building)&nbsp; **[Building, novice](#building)** · from source (step-by-step, beginners)
+- [▶️](#building)&nbsp; **[Building](#building)** · from source (releases & betas)
 
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not*** supported.</sub><br> 
 <sub><a id="requirements-footnote"></a>♿️&nbsp; **Requires** _<u>free</u>_ [Apple Developer][free-apple-developer-account] account, but code-signing provisioning expires _every 7 days_.</sub><br> 
