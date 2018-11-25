@@ -6,7 +6,7 @@
 Technically, a Mac is not required to install Provenance. Only macOS is, which you can run on a custom built Hackintosh (check out [tonymacx86](https://www.tonymacx86.com/)) or run as a virtual machine on another system like Windows.
 
 #### Virtualization Options
-- **[Windows](#mac-os-windows)** · macOS on Windows
+- **[Windows](#windows)** · macOS on Windows
 
 ----
 
