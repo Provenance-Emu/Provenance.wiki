@@ -186,19 +186,19 @@ or alternatively using `brew cask install fastlane` if you've already installed 
 > You can force HTTPS if you're  having issues with SSH clones. [Instructions](#gitgithubcom-permission-denied-publickey)
 4. Navigate to the directory with `cd Provenance`
 5. Install Submodules with `git submodule update --init --recursive`
-6. [Continue…](#setup)
+6. [Continue to Setup…](#setup)
 
 <!----
 #
 
 #### GitHub Desktop
 1. _(Walkthrough coming soon…)_
-2. [Continue…](#install-requirements)
+2. [Continue to Setup…](#setup)
 #
 
 #### Xcode
 1. _(Walkthrough coming soon…)_
-2. [Continue…](#install-requirements)
+2. [Continue to Setup…](#setup)
 --->
 
 #
@@ -213,7 +213,7 @@ Tower is a powerful commercial git client that can automate a lot of the tasks y
 3. In Menubar: Select `File` → `Clone Git Repository` (or use `⌃⌘C` shortcut):
     - Remote URL: `https://github.com/Provenance-Emu/Provenance.git`<br>
     - `☑︎` Initialize Submodules
-6. [Continue…](#install-carthage)
+6. [Continue to Setup…](#setup)
 #
 
 #### ~~Download~~
@@ -223,7 +223,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 ![github-download]
 1. [⬇️][master-zip]&nbsp; Download .zip ([master.zip][master-zip])
-2. [Continue…](#install-carthage)
+2. [Continue to Setup…](#setup)
 --->
 
 <sub>&nbsp; ⚠️&nbsp; If building from a dev (beta or feature) branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
@@ -244,27 +244,27 @@ Using Terminal¹ install the following requirements. If already set up, skip to 
     make setup
     make open
     ```
-
-3. Continue to [Build Source…](#build-source)
-
-<sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
-
+3. Continue to [Build Source…](#build-source). If you are building tvOS, try updating below first…
 
 ### Get Updates & Build
 
 If you've already done the First-time Setup, then you can build from the command-line using the following commands. These commands will pull any updates and build, so you can opt to update and build using only the terminal in the future.
 
-#### iOS (iPhone, iPad):
+- #### iOS (iPhone, iPad):
 
-```sh
-make ios
-```
+    ```sh
+    make ios
+    ```
 
-#### tvOS (Apple TV):
+- #### tvOS (Apple TV):
 
-```sh
-make tvos
-```
+    ```sh
+    make tvos
+    ```
+
+4. Continue to [Build Source…](#build-source)
+
+<sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
 
 
 ----
@@ -351,7 +351,7 @@ Using Terminal¹ install the following dependencies.
 5. If you have…
     - Paid Apple Developer: [Continue to Enable Advanced Features…](#advanced-features-full)
     - Free Apple Developer: Hit the `▶︎` (Run) button.
-6. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
+6. Provenance will compile and run on your device. Unless testing, Hit `◼︎` (Stop). _Done._
 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
