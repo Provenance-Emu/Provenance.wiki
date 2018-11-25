@@ -49,7 +49,7 @@ To install Provenance or update your existing installation follow one of the off
 - [🔄](#updating)&nbsp; **[Updating](#updating)** · update existing installation
 
 <sup>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sup><br>
-<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Installation, and read [Issues Usage][issues-usage] before posting a new one.</sup><br>
+<sup>⚠️&nbsp; Please refer to the [Known Issues](#known-issues-alt) regarding Installation, and read [Issues Usage][issues-usage] before posting new ones.</sup><br>
 
 <a id="installing-alt"></a>Installing
 ----------
@@ -60,7 +60,7 @@ There are two approved methods to install Provenance: The easiest—or novice—
 - [▶️](#building)&nbsp; **[Building](#building)** · from source (releases & betas)
 
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not*** supported.</sub><br> 
-<sub><a id="requirements-footnote"></a>♿️&nbsp; **Requires** _<u>free</u>_ [Apple Developer][free-apple-developer-account] account, but provisioning expires _every 7 days_, requiring reloading/rebuilding.</sub><br> 
+<sub><a id="requirements-footnote"></a>♿️&nbsp; **Requires** _<u>free</u>_ [Apple Developer][free-apple-developer-account] account, but expires _every 7 days_, requiring reloading/rebuilding.</sub><br> 
 
 #
 
@@ -87,7 +87,7 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 9. On device: Go to `Settings` → `General` → `Profiles & Device Management`, tap on your certificate and then `Trust`
 9. _Done._ (If using a free developer account, repeat from Step 5 after it expires in 7 days)
 
-<sub>♿️&nbsp; _<u>Free</u>_ [Apple Developer][free-apple-developer-account] account is still _**required**_ at a minimum.</sub><br>
+<sub>♿️&nbsp; _<u>Free</u>_ [Apple Developer][free-apple-developer-account] account _**required**_ at a minimum.</sub><br>
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not supported***.</sub><br> 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
@@ -96,8 +96,8 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 To get the very latest in-development beta, you will need to build from source with Xcode. There are no shortcuts. Provenance is a large project with required dependencies and submodules that help enable efficient development. Check that you meet the requirements. Follow each and every step. Make no assumptions. **Do not** skip *anything*.
 
 <sub>⚠️&nbsp; The beta is in active-development.</sub><br>
-<sub>🛑&nbsp; DO NOT use the beta in place of a release and expect to use it without issues, losing your saves, or experiencing bugs.</sub><br>
-<sub>🏍&nbsp; You can install a "sidecar" app for testing by using different bundle ID than your previous/main install.</sub><br>
+<sub>🛑&nbsp; DO NOT use the beta in place of a release and expect to use it without issues, losing your saves, or bugs.</sub><br>
+<sub>🏍&nbsp; You can install "sidecar" for testing by using a different bundle ID than your previous/main install.</sub><br>
 
 ### Build from Source:
 
@@ -226,8 +226,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 2. [Continue to Setup…](#setup)
 --->
 
-<sub>&nbsp; ⚠️&nbsp; If building from a dev (beta or feature) branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
-<sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
+<sub>&nbsp; ⚠️&nbsp; If building from a dev (beta or feature) branch, we _will not_ be held responsible for any loss of your game data! Install dev branches ***at your own risk!*** …and back up your files.</sub><br>
 
 <br>Setup
 ------------------------
@@ -340,7 +339,7 @@ Using Terminal¹ install the following dependencies.
       - **ProvenanceTV**
       - **TopShelf**
     1. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for *all* of your targets and *all* subsequent updates.<br>
-<sub>🏍&nbsp; To install "sidecar" or alongside a previous install, intentionally use another/different Bundle ID.</sub><br><br>
+<sub>🏍&nbsp; You can install "sidecar" for testing by using a different bundle ID than your previous/main install.</sub><br><br>
     ![xcode-project-settings-general-gif]
     2. If using a free Apple Developer account, Turn OFF everything in Capabilities (App Groups, iCloud, etc) for all of the targets.
     3. Turn on ☑️Automatically manage signing and select your Development Team for your targets.<br><br>
@@ -528,7 +527,7 @@ If you are having trouble building or side-loading the app, check for your issue
 
 #### `something about database` build error
 - This means there have been changes to the database model which is no longer compatible with your previous build. In order to update you ***must*** clean install (delete app and re-install, not build or install over over existing app). If you would like to migrate your save games and states, you can refer to [Restoring Files][restoring-files].<br>
-<sub> Alternatively, you can change your Bundle ID to install "sidecar" or alongside the previous app at the same time.</sub><br>
+<sub>🏍&nbsp; You can install "sidecar" for testing by using a different bundle ID than your previous/main install.</sub><br>
 
 ---
 
