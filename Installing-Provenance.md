@@ -233,17 +233,23 @@ The simplest way to get the source is to download the .zip directly to your comp
 <br>Setup
 ------------------------
 
-The steps of **Installing Requirements**, Installing Dependencies** and **Building** are now integrated into a _Makefile_
+Using Terminal¹ install the following requirements. If already installed, skip to [Build Source](#build-source).
 
 ### First-time Setup
-1. Setup
+1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
+<sub>(drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
+2. Setup
+
 
     ```sh
     make setup
     make open
     ```
 
-2. Continue to [Build Source…](#build-source)
+3. Continue to [Build Source…](#build-source)
+
+<sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
+
 
 ### Get Updates & Build
 
@@ -261,9 +267,10 @@ make ios
 make tvos
 ```
 
+
 ----
 
-You can get a list of all commands by running,
+You can get a list of all commands by running…
 
 ```sh
 make help
