@@ -383,7 +383,6 @@ When there is a new release or recent commits to a source branch you have two op
 - [🔃](#pull)&nbsp; [**Pull**](#pull) latest changes using…
   - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#update-with-terminal)
   - [![tower-21x17]](#tower)&nbsp; [Tower](#update-with-tower)
-- [🔃](#make)&nbsp; [**Make**](#make) update… (advanced, quick guide only)
 
 <!---
   - [![github-destkop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
