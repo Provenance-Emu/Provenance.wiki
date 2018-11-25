@@ -243,8 +243,8 @@ Using Terminal¹ install the following requirements. If already set up, skip to 
     make open
     ```
 3. Continue… 
-    - iOS: Continue to [Build Source…](#build-source). 
-    - tvOS: Continue [below…](#tvOS-Apple-TV)
+    - iOS: [Continue to Build Source…](#build-source). 
+    - tvOS: [Continue below…](#tvOS-Apple-TV)
 
 ### Get Updates & Build
 
