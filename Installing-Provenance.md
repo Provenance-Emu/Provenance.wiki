@@ -2,7 +2,7 @@
 
 [wiki]: https://github.com/Provenance-Emu/Provenance/wiki
 [installing]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance
-[quickguide]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance:-Quick-Guide
+[quickguide]: https://github.com/Provenance-Emu/Pprovenance/wiki/Installing-Provenance:-Quick-Guide
 
 [importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
@@ -122,8 +122,8 @@ To get the very latest in-development beta, you will need to build from source w
   - Apple TV 4: &nbsp;&nbsp;&nbsp;&nbsp; `USB-C` → `USB-A / USB-C` cable¹
   - Apple TV 4K: &nbsp;&nbsp; `WiFi`² ([Instructions][atv4k-xcode])
 
-<sub>¹ Depends on which [ports][apple-ports] you have.</sub><br>
-<sub>² USB ports have been discontinued on Apple TV 4K+, and will have to be [paired to Xcode over WiFi][atv4k-xcode].</sub><br>
+<sub>¹ Depends on which [ports][apple-ports] you have. WiFi can be setup after.</sub><br>
+<sub>² USB ports have been discontinued on Apple TV 4K+.</sub><br>
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 <br>Get Source
