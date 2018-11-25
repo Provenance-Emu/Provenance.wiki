@@ -242,7 +242,9 @@ Using Terminal¹ install the following requirements. If already set up, skip to 
     make setup
     make open
     ```
-3. Continue to [Build Source…](#build-source). If you are building tvOS, try updating below first…
+3. Continue… 
+    - iOS: Continue to [Build Source…](#build-source). 
+    - tvOS: Continue [below…](#tvOS-Apple-TV)
 
 ### Get Updates & Build
 
@@ -263,8 +265,6 @@ If you've already done the First-time Setup, then you can build from the command
 4. Continue to [Build Source…](#build-source)
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
-<sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
-
 
 ----
 
@@ -273,6 +273,9 @@ You can get a list of all commands by running…
 ```sh
 make help
 ```
+
+<sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
+
 <!---
 <br>Install Requirements
 ------------------------
