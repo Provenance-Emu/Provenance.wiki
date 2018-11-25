@@ -104,8 +104,11 @@ To get the very latest in-development beta, you will need to build from source w
 ### Build from Source:
 
 1. **[Get Source](#get-source)**
-2. **[Install Requirements](#install-requirements)**
-3. **[Install Dependencies](#install-dependencies)**
+2. **[Setup](#setup)** (install requirements and dependencies)
+<!--- 
+2. **[Install Requirements](#install-requirements)** 
+3. **[Install Dependencies](#install-dependencies)** 
+--->
 4. **[Build Source](#build-source)** to device (Xcode)
 5. *(Optional)* **[Enable Advanced Features](#advanced-features)**
 
@@ -231,10 +234,10 @@ The simplest way to get the source is to download the .zip directly to your comp
 <sub>&nbsp; ⚠️&nbsp; If building from a dev (beta or feature) branch, we _will not_ be held responsible for any loss of your game data!</sub><br>
 <sup>&nbsp; Install dev branches ***at your own risk!*** …and back up your files.</sup><br>
 
-<br>Install Requirements
+<br>Setup
 ------------------------
 
-The steps of **Installing Requirements** and **Building** are now integrated into a _Makefile_
+The steps of **Installing Requirements**, Installing Dependencies** and **Building** are now integrated into a _Makefile_
 
 ### First-time Setup
 1. Setup
@@ -246,7 +249,7 @@ The steps of **Installing Requirements** and **Building** are now integrated int
 
 2. Continue to [Build Source…](#build-source)
 
-### Get Updates and Build
+### Get Updates & Build
 
 If you've already done the First-time Setup, then you can build from the command-line using the following commands. These commands will pull any updates and build, so you can opt to update and build using only the terminal in the future.
 
@@ -269,8 +272,8 @@ You can get a list of all commands by running,
 ```sh
 make help
 ```
-
-<br>Install Requirements *Old*
+<!---
+<br>Install Requirements
 ------------------------
 This method has been replaced and simplified with [makefile](#install-requirements) Using Terminal¹ install the following requirements. If already installed, skip to [Install Dependencies](#install-dependencies).
 
@@ -312,7 +315,7 @@ Using Terminal¹ install the following dependencies.
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
-
+--->
 
 <br>Build Source
 ----------------
