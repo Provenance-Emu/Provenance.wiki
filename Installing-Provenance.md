@@ -376,7 +376,7 @@ Using Terminal¹ install the following dependencies.
 
 3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.<br>
     ![xcode-appconstants]
-4. Hit the `▶︎` (Run) button to [build](#build-source) to your device.
+4. Hit the `▶︎` (Run) button to build to your device.
 5. Provenance will compile and run on your device. Unless testing, Hit `◼︎` (Stop). Done
 
 <br>Updating
