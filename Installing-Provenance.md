@@ -343,8 +343,8 @@ Using Terminal¹ install the following dependencies.
 <sub>🏍&nbsp; To install "sidecar" or alongside a previous install, intentionally use another/different Bundle ID.</sub><br><br>
     ![xcode-project-settings-general-gif]
     2. If using a free Apple Developer account, Turn OFF everything in Capabilities (App Groups, iCloud, etc) for all of the targets.
-    ![xcode-snippet-team]<br><br>
     3. Turn on ☑️Automatically manage signing and select your Development Team for your targets.<br><br>
+    ![xcode-snippet-team]<br><br>
 4. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Destination Menu:<br><br>
     ![xcode-snippet-release-iOS]<br>
     ![xcode-snippet-release-tvOS]<br><br>
