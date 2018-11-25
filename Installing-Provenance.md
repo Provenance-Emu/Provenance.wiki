@@ -176,7 +176,7 @@ The Terminal app can be found in: */Applications/Utilities*
 or alternatively using `brew cask install fastlane` if you've already installed [Homebrew][homebrew]<br>
 -->
 2. *(Optional)* Choose an install directory with `cd [path]`<br> 
-  <sup>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sup><br> 
+  <sup>(can drag & drop a folder on Terminal after `cd` to get directory path)</sup><br> 
 3. Download source with either...
     - SSH: `git clone git@github.com:Provenance-Emu/Provenance.git`
     - HTTPS: `git clone https://github.com/Provenance-Emu/Provenance.git`
@@ -225,7 +225,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 2. [Continue to Setup…](#setup)
 --->
 
-<sub>&nbsp; ⚠️&nbsp; If building from a dev (beta or feature) branch, we _will not_ be held responsible for any loss of your game data! Install dev branches ***at your own risk!*** …and back up your files.</sub><br>
+<sub>&nbsp; ⚠️&nbsp; If building from active develop branch, we _will not_ be held responsible for any loss of your game data! Install ***at your own risk!*** …and back up your files.</sub><br>
 
 <br>Setup
 ------------------------
@@ -234,7 +234,7 @@ Using Terminal¹ install the following requirements. If already set up, skip to 
 
 ### First-time Setup
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
-<sub>(drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
+<sub>(can drag & drop a folder on Terminal after `cd` to get directory path)</sub><br> 
 2. Setup
 
 
@@ -263,6 +263,7 @@ If you've already done the First-time Setup, then you can build from the command
 4. Continue to [Build Source…](#build-source)
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
+<sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 
 
 ----
@@ -305,7 +306,7 @@ This method has been replaced and simplified with [makefile](#install-requiremen
 Using Terminal¹ install the following dependencies. 
 
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
-<sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
+<sub>(can drag & drop a folder on Terminal after `cd` to get directory path)</sub><br> 
 2. Install gems: `bundle install`
 3. Bootstrap (select one):
     - `bundle exec fastlane carthage_bootstrap` - ALL or…
@@ -326,9 +327,8 @@ Using Terminal¹ install the following dependencies.
     - Select Accounts tab.
     - Click `+`
     - Sign in with your personal or developer Apple ID. If you don't have one, click `Create Apple ID` or go to [appleid.apple.com][apple-id].<br>
-<sub>⚠️ At minimum, sign up as a <u>*free*</u> [Apple Developer][free-apple-developer-account] and do nothing more than agree to the terms.</sub><br>
-<sub>🛑 DO NOT enroll to join the Developer Program or you will be locked into a *Pending* payment state.</sub><br>
-<sup>You will be unable to code-sign with this account unless you pay or contact Apple to cancel the enrollment.</sup><br>
+<sub>⚠️ At minimum, sign up as a <u>*free*</u> [Apple Developer][free-apple-developer-account] and do no more than agree to the terms.</sub><br>
+<sub>🛑 DO NOT enroll to join the Developer Program or you will be locked into a *Pending* payment state, unable to code-sign unless you pay or contact Apple to cancel the enrollment.</sub><br>
     ![xcode-prefs-sign-in-gif]
 3. <a id="build-3"></a>In Project Settings, edit *all* of the targets for your device:
     - iOS
@@ -346,7 +346,7 @@ Using Terminal¹ install the following dependencies.
 4. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Destination Menu:<br><br>
     ![xcode-snippet-release-iOS]<br>
     ![xcode-snippet-release-tvOS]<br><br>
-5. If you have…
+5. If you are…
     - Paid Apple Developer: [Continue to Enable Advanced Features…](#advanced-features-full)
     - Free Apple Developer: Hit the `▶︎` (Run) button.
 6. Provenance will compile and run on your device. Unless testing, Hit `◼︎` (Stop). _Done._
@@ -398,7 +398,7 @@ When there is a new release or recent commits to a source branch you have two op
 
 #### Update with Terminal¹
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
-<sub>(alternatively, you can drag & drop a folder on Terminal after `cd` if don't know how to get the directory path)</sub><br> 
+<sub>(can drag & drop a folder on Terminal after `cd` to get directory path)</sub><br> 
 2. Update latest source *(Options)*:
     - Overwrite Changes: If you haven't yet made *any* changes to source files or don't mind overwriting them and reapplying your Bundle IDs, App Groups from the original installation:
         ```
@@ -457,7 +457,7 @@ Coming…
 <br>
 
 ## <a id="troubleshooting-alt"></a>💢&nbsp; Troubleshooting:
-If you are having trouble building or side-loading the app, check for your issue here or below in Known Issues.
+If you are having trouble building or side-loading the app, check for your issue here or below in [Known Issues](#known-issues-alt).
 
 ### Unable to code-sign / install…
 - Change the Bundle IDs of the app targets and extensions, as described in [Build Source](#build-source) steps.
