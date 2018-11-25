@@ -60,8 +60,7 @@ There are two approved methods to install Provenance: The easiest—or novice—
 - [▶️](#building)&nbsp; **[Building](#building)** · from source (releases & betas)
 
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not*** supported.</sub><br> 
-<sub><a id="requirements-footnote"></a>♿️&nbsp; **Requires** _<u>free</u>_ [Apple Developer][free-apple-developer-account] account, but code-signing provisioning expires _every 7 days_.</sub><br> 
-<sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; …You will have to re-sign/re-build.</sup>
+<sub><a id="requirements-footnote"></a>♿️&nbsp; **Requires** _<u>free</u>_ [Apple Developer][free-apple-developer-account] account, but provisioning expires _every 7 days_, requiring reloading/rebuilding.</sub><br> 
 
 #
 
@@ -98,7 +97,7 @@ To get the very latest in-development beta, you will need to build from source w
 
 <sub>⚠️&nbsp; The beta is in active-development.</sub><br>
 <sub>🛑&nbsp; DO NOT use the beta in place of a release and expect to use it without issues, losing your saves, or experiencing bugs.</sub><br>
-<sub>🏍&nbsp; Alternatively, you can install a beta "sidecar" for testing alongside a previous install at the same time, using a different bundle ID than your previous install.</sub><br>
+<sub>🏍&nbsp; You can install a "sidecar" app for testing by using different bundle ID than your previous/main install.</sub><br>
 
 ### Build from Source:
 
@@ -131,7 +130,7 @@ To get the very latest in-development beta, you will need to build from source w
 <br>Get Source
 --------------
 
-#### ⚠️ Setup a GitHub SSH Key _Recommended_ 
+#### ⚠️ Setup a GitHub SSH Key _(Recommended)_ 
 
 **Provenance** uses SSH submodules to clone dependencies. By default cloning uses SSH for performance.
 It's recommended to setup GitHub with an SSH key, especially if your Carthage steps are stalling. Follow [GitHub's SSH Guide][github-ssh-guide]. Alternative you can force Git to use HTTPS instead of SSH.
@@ -142,7 +141,7 @@ For GitHub.com only
 git config --global url."https://github.com/".insteadOf git@github.com:
 ```
 
-For ALL git repos. _Not Recommended_
+For ALL git repos. _(Not Recommended)_
 
 ```sh
 git config --global url."https://".insteadOf git://
@@ -187,7 +186,7 @@ or alternatively using `brew cask install fastlane` if you've already installed 
 > You can force HTTPS if you're  having issues with SSH clones. [Instructions](#gitgithubcom-permission-denied-publickey)
 4. Navigate to the directory with `cd Provenance`
 5. Install Submodules with `git submodule update --init --recursive`
-6. [Continue…](#install-requirements)
+6. [Continue…](#setup)
 
 <!----
 #
@@ -233,7 +232,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 <br>Setup
 ------------------------
 
-Using Terminal¹ install the following requirements. If already installed, skip to [Build Source](#build-source).
+Using Terminal¹ install the following requirements. If already set up, skip to [Build Source](#build-source).
 
 ### First-time Setup
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
