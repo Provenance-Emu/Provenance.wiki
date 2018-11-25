@@ -237,32 +237,19 @@ Using Terminal¹ install the following requirements. If already set up, skip to 
 <sub>(can drag & drop a folder on Terminal after `cd` to get directory path)</sub><br> 
 2. Setup
 
-
     ```sh
     make setup
+    ```
+
+2. *(Optional)* If installing for tvOS, also run…
+    ```sh
+    make setup_tvos
+    ```
+3. Launch Xcode Workspace…
+    ```
     make open
     ```
-3. Continue… 
-    - iOS: [Continue to Build Source…](#build-source). 
-    - tvOS: [Continue below…](#tvOS-Apple-TV)
-
-### Get Updates & Build
-
-If you've already done the First-time Setup, then you can build from the command-line using the following commands. These commands will pull any updates and build, so you can opt to update and build using only the terminal in the future.
-
-- #### iOS (iPhone, iPad):
-
-    ```sh
-    make ios
-    ```
-
-- #### tvOS (Apple TV):
-
-    ```sh
-    make tvos
-    ```
-
-4. Continue to [Build Source…](#build-source)
+    [Continue to Build Source…](#build-source) 
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
 
@@ -382,13 +369,14 @@ Using Terminal¹ install the following dependencies.
 
 <br>Updating
 ------------
-When there is a new release or recent commits to a source branch you have two options for updating. You can *side-load* a release over your existing side-loaded installation or you can *pull* the local source and build over your existing built-from-source installation. 
+When there is a new release or recent commits to a source branch you have a few options for updating. You can *side-load* a release over your existing side-loaded installation or you can *pull* the local source and build over your existing built-from-source installation. ***New:*** Update and Build via `make`.
 
 #### Update Options
 - [⤵️](#re-sideload)&nbsp; [**Sideload**](#side-loading) (releases *only*)
 - [🔃](#pull)&nbsp; [**Pull**](#pull) latest changes using…
   - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#update-with-terminal)
   - [![tower-21x17]](#tower)&nbsp; [Tower](#update-with-tower)
+- [⏩](#update-and-build)&nbsp; [**Update & Build**](#update-and-build)
 
 <!---
   - [![github-destkop-21x17]](#github-desktop)&nbsp; ~GitHub Desktop~
@@ -452,6 +440,25 @@ Coming…
 7. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
 
 <sub>To learn more about stashing refer to Tower's [Using the Stash](https://www.git-tower.com/help/mac/working-copy/stash) documentation.</sub><br><br>
+
+#
+
+### <a id="update-and-build"></a>Update & Build
+
+If you've already done the First-time Setup, then you can build from the command-line using the following commands. These commands will pull any updates and build, so you can opt to update and build using only the terminal in the future.
+
+- #### iOS (iPhone, iPad):
+
+    ```sh
+    make ios
+    ```
+
+- #### tvOS (Apple TV):
+
+    ```sh
+    make tvos
+    ```
+<br><br>
 
 
 <sub>⁉️&nbsp; If all else fails, delete the Provenance folder and [start over](#get-source).</sub><br>
