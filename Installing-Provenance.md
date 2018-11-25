@@ -2,13 +2,13 @@
 
 [wiki]: https://github.com/Provenance-Emu/Provenance/wiki
 [installing]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance
+[quickguide]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance:-Quick-Guide
+
 [importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
 [customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
 [virtualizing-macos]: https://github.com/Provenance-Emu/Provenance/wiki/Virtualizing-macOS
 [releases]: https://github.com/Provenance-Emu/Provenance/releases
-
-[github-ssh]: https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
 
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
@@ -23,6 +23,7 @@
 [apple-xcode]: https://itunes.apple.com/us/app/xcode/id497799835
 [apple-ports]: https://support.apple.com/en-us/HT201736
 [atv4k-xcode]: http://www.redmondpie.com/how-to-wirelessly-connect-apple-tv-4k-to-xcode-on-mac/
+[github-ssh-guide]: https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
 
 [master-zip]: https://github.com/Provenance-Emu/Provenance/archive/master.zip
 [dev-branch]: https://github.com/Provenance-Emu/Provenance/tree/develop
@@ -30,8 +31,6 @@
 [carthage]: https://github.com/Carthage/Carthage/
 [fastlane]: https://fastlane.tools
 [rbenv]: https://github.com/rbenv/rbenv
-
-[quickguide]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance:-Quick-Guide
 
 [homebrew]: https://brew.sh/
 [tower]: https://www.git-tower.com/mac/
@@ -105,12 +104,13 @@ To get the very latest in-development beta, you will need to build from source w
 
 1. **[Get Source](#get-source)**
 2. **[Setup](#setup)** (install requirements and dependencies)
+3. **[Build Source](#build-source)** to device (Xcode)
+4. *(Optional)* **[Enable Advanced Features](#advanced-features)**
+
 <!--- 
 2. **[Install Requirements](#install-requirements)** 
 3. **[Install Dependencies](#install-dependencies)** 
 --->
-4. **[Build Source](#build-source)** to device (Xcode)
-5. *(Optional)* **[Enable Advanced Features](#advanced-features)**
 
 #### <a id="building-requirements-footnote"></a>Requirements:
 
@@ -131,14 +131,10 @@ To get the very latest in-development beta, you will need to build from source w
 <br>Get Source
 --------------
 
-#### ⚠️ Setup a GitHub SSH Key _Recomended_ 
+#### ⚠️ Setup a GitHub SSH Key _Recommended_ 
 
 **Provenance** uses SSH submodules to clone dependencies. By default cloning uses SSH for performance.
-It's recommended to setup GitHub with an SSH key, especially if your Carthage steps are stalling.
-
-Follow GitHub's [guide](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/).
-
-Alternative you can force Git to use HTTPS instead of SSH.
+It's recommended to setup GitHub with an SSH key, especially if your Carthage steps are stalling. Follow [GitHub's SSH Guide][github-ssh-guide]. Alternative you can force Git to use HTTPS instead of SSH.
 
 For GitHub.com only
 
