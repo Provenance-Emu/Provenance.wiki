@@ -355,7 +355,7 @@ Using Terminal¹ install the following dependencies.
 <sub>⚠️ Requires a _<u>paid</u>_ [Apple Developer][apple-developer-program] account.</sub><br>
 
 1. If you haven't made one previously, add a new App Group ID: `group.[change-this].provenance` to your [Apple Developer][apple-developer-program] portal, or continue to next step and see if it allows you to add an App Group ID automatically when using `+` in App Groups.
-2. [Re-]Enable Capabilities on your target(s):
+2. [Re-]enable Capabilities on your target(s):
     - #### iOS:
         - Provenance:
             - ![xcode-snippet-onSwitch]&nbsp; App Groups
@@ -368,11 +368,11 @@ Using Terminal¹ install the following dependencies.
         - Spotlight:
            - ![xcode-snippet-onSwitch]&nbsp; App Groups
            - ![xcode-snippet-onSwitch]&nbsp; iCloud
-           - 🔘Specify custom containers:<br>
-             &nbsp;&nbsp; 🔲 ~~`iCloud.com.provenance-emu.provenance`~~<br>
-             &nbsp;&nbsp; ☑️ `iCloud.com.[change-this].provenance`
+              - 🔘Specify custom containers:<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; 🔲 ~~`iCloud.com.provenance-emu.provenance`~~<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; ☑️ `iCloud.com.[change-this].provenance`
     - #### tvOS:
-        - Provenance:
+        - ProvenanceTV:
             - ![xcode-snippet-onSwitch]&nbsp; App Groups
                 - 🔲 ~~`group.provenance-emu.provenance`~~
                 - ☑️ `group.[change-this].provenance`
