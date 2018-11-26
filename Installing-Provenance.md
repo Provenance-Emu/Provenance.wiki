@@ -2,7 +2,7 @@
 
 [wiki]: https://github.com/Provenance-Emu/Provenance/wiki
 [installing]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance
-[quickguide]: https://github.com/Provenance-Emu/Pprovenance/wiki/Installing-Provenance:-Quick-Guide
+[quickguide]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance:-Quick-Guide
 
 [importing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Importing-ROMs
 [restoring-files]: https://github.com/Provenance-Emu/Provenance/wiki/Restoring-Files
