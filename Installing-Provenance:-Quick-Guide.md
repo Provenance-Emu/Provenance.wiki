@@ -18,6 +18,12 @@ These steps will clone and setup your machine with the required tools (Carthage,
 git clone git@github.com:Provenance-Emu/Provenance.git
 cd Provenance
 make setup
+```
+If installing for tvOS, also run:
+```
+make setup_tvos
+```
+```
 make open
 ```
 
@@ -31,13 +37,13 @@ make open
 
 ## Build & Install
 
-Experienced devs with Apple developer accounts and Xcode need only to…
-
+Experienced devs with *paid* Apple developer accounts and Xcode need only to…
 
 1. Change bundle IDs for Provenance, Provenance TV, Spotlight and TopShelf extensions to your own IDs. 
 <br><sup>Extensions need to have the same root as their apps. iOS and tvOS can share a bundle ID</sup>
-2. Select the `Provenance-Release` or `ProvenanceTV-Release` scheme
-3. Build and Run `⌘R`
+2. Update App Groups and iCloud IDs to your own.
+4. Select the `Provenance-Release` or `ProvenanceTV-Release` scheme
+5. Build and Run `⌘R`
 
 #
 
