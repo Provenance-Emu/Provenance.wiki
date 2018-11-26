@@ -7,7 +7,7 @@
 | ⚠️ This is the _TLDR;_ version of installing for experienced Xcode devs. |
 |----|
 
-If you're not comfortable with `git` and command-line, follow the [Full Installation Guide][installing].
+If you're not comfortable with `git` and command-line, Xcode and filling in the blanks… follow the [Full Installation Guide][installing] with detailed step-by-step instructions.
 
 ----
 
