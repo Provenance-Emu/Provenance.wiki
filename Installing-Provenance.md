@@ -356,7 +356,7 @@ Using Terminal¹ install the following dependencies.
 <sub>⚠️ **Requires** a _<u>paid</u>_ [Apple Developer][apple-developer-program] account.</sub><br>
 
 1. If you haven't made one previously, add a new App Group ID: `group.[change-this].provenance` to your [Apple Developer][apple-developer-program] portal, or continue to next step and see if it allows you to add an App Group ID automatically when using `+` in App Groups.
-2. [Re-]enable Capabilities on your target(s):
+2. [Re-]enable Capabilities on your target(s), with the following settings:
     - #### iOS:
         - Provenance:
             - ![xcode-snippet-onSwitch]&nbsp; App Groups
