@@ -19,7 +19,7 @@ git clone git@github.com:Provenance-Emu/Provenance.git
 cd Provenance
 make setup
 ```
-If installing for tvOS, also run:
+If installing for tvOS, also run…
 ```
 make setup_tvos
 ```
