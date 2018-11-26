@@ -4,7 +4,7 @@
 <!------------------------------>
 
 
-| ⚠️ This is the _TLDR;_ version of installing for advanced users. |
+| ⚠️ This is the _TLDR;_ version of installing for experienced Xcode devs. |
 |----|
 
 If you're not comfortable with `git` and command-line, follow the [Full Installation Guide][installing].
@@ -38,11 +38,11 @@ make open
 
 ## Build & Install
 
-Experienced devs with *paid* Apple developer accounts and Xcode need only to…
+Experienced devs with *[paid]* Apple developer accounts and Xcode need only to…
 
 1. Change bundle IDs for Provenance, Provenance TV, Spotlight and TopShelf extensions to your own IDs. 
 <br><sup>Extensions need to have the same root as their apps. iOS and tvOS can share a bundle ID</sup>
-2. Update App Groups and iCloud IDs to your own.
+2. [Paid Apple devs]: Update App Group and iCloud IDs to your own.
 4. Select the `Provenance-Release` or `ProvenanceTV-Release` scheme
 5. Build and Run `⌘R`
 
