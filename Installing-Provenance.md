@@ -331,7 +331,7 @@ Using Terminal¹ install the following dependencies.
     1. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for *all* of your targets and *all* subsequent updates.<br>
 <sub>🏍&nbsp; You can install "sidecar" for testing by using a different bundle ID than your previous/main install.</sub><br><br>
     ![xcode-project-settings-general-gif]
-    2. If using a free Apple Developer account, **Turn OFF** these Capabilities for all targets:
+    2. If using a free Apple Developer account, **Turn OFF** these Capabilities for *all* targets:
         - ![xcode-snippet-offSwitch]&nbsp; App Groups 
         - ![xcode-snippet-offSwitch]&nbsp; iCloud
         - ![xcode-snippet-offSwitch]&nbsp; Multipath
