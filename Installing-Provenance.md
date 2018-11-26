@@ -225,7 +225,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 2. [Continue to Setup…](#setup)
 --->
 
-<sub>&nbsp; ⚠️&nbsp; If building from active develop branch, we _will not_ be held responsible for any loss of your game data! Install ***at your own risk!*** …and back up your files.</sub><br>
+<sub>⚠️&nbsp; If building from active develop branch, we _will not_ be held responsible for any loss of your game data! Install ***at your own risk!*** …and back up your files.</sub><br>
 
 <br>Setup
 ------------------------
@@ -330,7 +330,8 @@ Using Terminal¹ install the following dependencies.
       <br><br>
     1. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for *all* of your targets and *all* subsequent updates.<br>
 <sub>🏍&nbsp; You can install "sidecar" for testing by using a different bundle ID than your previous/main install.</sub><br><br>
-    ![xcode-project-settings-general-gif]
+    ![xcode-project-settings-general-gif]<br>
+    <sup>⚠️&nbsp; Gif outdated, refer to text instructions.</sub><br>
     2. If using a free Apple Developer account, **Turn OFF** these Capabilities for *all* targets:
         - ![xcode-snippet-offSwitch]&nbsp; App Groups 
         - ![xcode-snippet-offSwitch]&nbsp; iCloud
@@ -348,12 +349,11 @@ Using Terminal¹ install the following dependencies.
 6. Provenance will compile and run on your device. Unless testing, Hit `◼︎` (Stop). _Done._
 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
+<br>
 
 ### <a id="advanced-features-full"></a>Advanced Features
 
-#### Enable Spotlight/TopShelf/iCloud/Siri/Push Notifs
-
-<sub>⚠️ Requires a _<u>paid</u>_ [Apple Developer][apple-developer-program] account.</sub><br>
+<sub>⚠️ **Requires** a _<u>paid</u>_ [Apple Developer][apple-developer-program] account.</sub><br>
 
 1. If you haven't made one previously, add a new App Group ID: `group.[change-this].provenance` to your [Apple Developer][apple-developer-program] portal, or continue to next step and see if it allows you to add an App Group ID automatically when using `+` in App Groups.
 2. [Re-]enable Capabilities on your target(s):
@@ -384,7 +384,8 @@ Using Terminal¹ install the following dependencies.
                 - 🔲 ~~`group.provenance-emu.provenance`~~
                 - ☑️ `group.[change-this].provenance`
 
-    ![xcode-build-settings-capabilities-appgroups-gif]
+    ![xcode-build-settings-capabilities-appgroups-gif]<br>
+    <sup>⚠️&nbsp; Gif outdated, refer to text instructions.</sub><br>
 3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.<br>
     ![xcode-appconstants]
 4. Hit the `▶︎` (Run) button to build to your device.
