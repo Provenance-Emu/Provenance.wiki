@@ -331,10 +331,11 @@ Using Terminal¹ install the following dependencies.
     1. Change the Bundle IDs for your target by replacing only `provenance-emu` with something unique to you (like your username), and use the same replacement for *all* of your targets and *all* subsequent updates.<br>
 <sub>🏍&nbsp; You can install "sidecar" for testing by using a different bundle ID than your previous/main install.</sub><br><br>
     ![xcode-project-settings-general-gif]
-    2. If using a free Apple Developer account, Turn OFF these Capabilities for all 4 targets:
+    2. If using a free Apple Developer account, **Turn OFF** these Capabilities for all targets:
         - App Groups 
         - iCloud
         - Multipath
+        - Siri
     3. Turn on `☑️Automatically manage signing` and select your Development Team for your targets.<br><br>
     ![xcode-snippet-team]<br><br>
 4. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Destination Menu:<br><br>
@@ -349,23 +350,40 @@ Using Terminal¹ install the following dependencies.
 
 ### <a id="advanced-features-full"></a>Advanced Features
 
-#### Enable TopShelf/Spotlight/iCloud
+#### Enable Spotlight/TopShelf/iCloud/Siri/Push Notifs
 
 <sub>⚠️ Requires a _<u>paid</u>_ [Apple Developer][apple-developer-program] account.</sub><br>
 
-1. If you haven't made one previously, add a new App Group ID: `group.[change-this].provenance` to your [Apple Developer][apple-developer-program] portal, or continue to next step and see if it allows you to add an App Group ID automatically when using `+`.
-2. Enable App Groups and iCloud on the target(s), specify your provenance App Group ID and disable `group.provenance-emu.provenance` & `iCloud.com.provenance-emu.provenance`)…
-    - iCloud (iOS)
-      - `Provenance Project` → `Provenance` → `Capabilities` → `iCloud`
-      - `Provenance Project` → `Spotlight` → `Capabilities` → `iCloud`
-    - Spotlight (iOS)
-      - `Provenance Project` → `Provenance` → `Capabilities` → `App Groups`
-      - `Provenance Project` → `Spotlight` → `Capabilities` → `App Groups`
-    - TopShelf (tvOS)
-      - `Provenance Project` → `Provenance TV` → `Capabilities` → `App Groups`
-      - `Provenance Project` → `TopShelf` → `Capabilities` → `App Groups`<br>
-    ![xcode-build-settings-capabilities-appgroups-gif]
+1. If you haven't made one previously, add a new App Group ID: `group.[change-this].provenance` to your [Apple Developer][apple-developer-program] portal, or continue to next step and see if it allows you to add an App Group ID automatically when using `+` in App Groups.
+2. [Re-]Enable Capabilities on your target(s):
+    - #### iOS:
+        - Provenance:
+            - ![xcode-snippet-onSwitch]&nbsp; App Groups
+                - 🔲 ~~`group.provenance-emu.provenance`~~
+                - ☑️ `group.[change-this].provenance`
+            - ![xcode-snippet-onSwitch]&nbsp; iCloud
+            - ![xcode-snippet-onSwitch]&nbsp; Multipath
+            - ![xcode-snippet-onSwitch]&nbsp; Push Notifications
+            - ![xcode-snippet-onSwitch]&nbsp; Siri<br><br>
+        - Spotlight:
+           - ![xcode-snippet-onSwitch]&nbsp; App Groups
+           - ![xcode-snippet-onSwitch]&nbsp; iCloud
+           - 🔘Specify custom containers:<br>
+             &nbsp;&nbsp; 🔲 ~~`iCloud.com.provenance-emu.provenance`~~<br>
+             &nbsp;&nbsp; ☑️ `iCloud.com.[change-this].provenance`
+    - #### tvOS:
+        - Provenance:
+            - ![xcode-snippet-onSwitch]&nbsp; App Groups
+                - 🔲 ~~`group.provenance-emu.provenance`~~
+                - ☑️ `group.[change-this].provenance`
+            - ![xcode-snippet-onSwitch]&nbsp; iCloud
+            - ![xcode-snippet-onSwitch]&nbsp; Push Notifications<br><br>
+        - TopShelf:
+           - ![xcode-snippet-onSwitch]&nbsp; App Groups
+                - 🔲 ~~`group.provenance-emu.provenance`~~
+                - ☑️ `group.[change-this].provenance`
 
+    ![xcode-build-settings-capabilities-appgroups-gif]
 3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.<br>
     ![xcode-appconstants]
 4. Hit the `▶︎` (Run) button to build to your device.
@@ -563,6 +581,8 @@ If you are having trouble building or side-loading the app, check for your issue
 [xcode-appconstants]: https://user-images.githubusercontent.com/3118097/37565204-feb06084-2a61-11e8-980e-39f10f0d3a05.png
 [xcode-snippet-release-iOS]: https://user-images.githubusercontent.com/3118097/41824506-165731fc-77c6-11e8-965d-ac56b65e560c.png
 [xcode-snippet-release-tvOS]: https://user-images.githubusercontent.com/3118097/41824642-6fc72e52-77c8-11e8-88ad-7d4a464974ef.png
+[xcode-snippet-offSwitch]: https://user-images.githubusercontent.com/3118097/48986708-22f14800-f0cd-11e8-98ec-6f093375d969.png
+[xcode-snippet-onSwitch]: https://user-images.githubusercontent.com/3118097/48986709-2389de80-f0cd-11e8-8d98-119792b0bc4f.png
 [xcode-snippet-team]: https://user-images.githubusercontent.com/3118097/40101989-0a73fa7e-589e-11e8-8f73-7f99195133a1.png
 [get-source-terminal-gif]: https://user-images.githubusercontent.com/3118097/40098973-dc3642e4-5892-11e8-8248-eb7861acea23.gif
 [xcode-prefs-sign-in-gif]: https://user-images.githubusercontent.com/3118097/40101778-4dbc3fae-589d-11e8-916a-062202283aa1.gif
