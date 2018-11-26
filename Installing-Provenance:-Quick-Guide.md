@@ -23,6 +23,7 @@ If installing for tvOS, also run:
 ```
 make setup_tvos
 ```
+Launch with…
 ```
 make open
 ```
