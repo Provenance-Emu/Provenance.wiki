@@ -332,10 +332,11 @@ Using Terminal¹ install the following dependencies.
 <sub>🏍&nbsp; You can install "sidecar" for testing by using a different bundle ID than your previous/main install.</sub><br><br>
     ![xcode-project-settings-general-gif]
     2. If using a free Apple Developer account, **Turn OFF** these Capabilities for all targets:
-        - App Groups 
-        - iCloud
-        - Multipath
-        - Siri
+        - ![xcode-snippet-offSwitch]&nbsp; App Groups 
+        - ![xcode-snippet-offSwitch]&nbsp; iCloud
+        - ![xcode-snippet-offSwitch]&nbsp; Multipath
+        - ![xcode-snippet-offSwitch]&nbsp; Push Notifications
+        - ![xcode-snippet-offSwitch]&nbsp; Siri
     3. Turn on `☑️Automatically manage signing` and select your Development Team for your targets.<br><br>
     ![xcode-snippet-team]<br><br>
 4. Select a `-Release` profile from the Scheme Menu and connect your device(s) and select in the Destination Menu:<br><br>
