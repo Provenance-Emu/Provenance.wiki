@@ -233,19 +233,19 @@ The simplest way to get the source is to download the .zip directly to your comp
 Using Terminal¹ install the following requirements. If already set up, skip to [Build Source](#build-source).
 
 ### First-time Setup
-1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
+1. Install ruby rvm:
+    ```sh
+    \curl -sSL https://get.rvm.io | bash -s stable --ruby
+    source ~/.rvm/scripts/rvm
+    ```
+2. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(can drag & drop a folder on Terminal after `cd` to get directory path)</sub><br> 
-2. Setup
+3. Setup
 
     ```sh
     make setup
     ```
-
-2. *(Optional)* If installing for tvOS, also run…
-    ```sh
-    make setup_tvos
-    ```
-3. Launch Xcode Workspace…
+4. Launch Xcode Workspace…
     ```
     make open
     ```
