@@ -233,23 +233,24 @@ The simplest way to get the source is to download the .zip directly to your comp
 Using Terminal¹ install the following requirements. If already set up, skip to [Build Source](#build-source).
 
 ### First-time Setup
-1. Install ruby rvm:
+1. Install RVM:
     ```sh
     \curl -sSL https://get.rvm.io | bash -s stable --ruby
     source ~/.rvm/scripts/rvm
     ```
-2. Navigate to the 'Provenance' directory with: `cd [path]`<br>
+2. Install **[Homebrew][homebrew]** *(if you don't have it)* with:<br>
+    ```
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    ```
+3. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(can drag & drop a folder on Terminal after `cd` to get directory path)</sub><br> 
-3. Setup
+4. Setup & Launch
 
     ```sh
     make setup
-    ```
-4. Launch Xcode Workspace…
-    ```
     make open
     ```
-    [Continue to Build Source…](#build-source) 
+5. [Continue to Build Source…](#build-source) 
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
 
