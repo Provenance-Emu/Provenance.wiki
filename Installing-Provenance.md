@@ -1,5 +1,4 @@
 <!--- Reference Links --------->
-m
 [wiki]: https://github.com/Provenance-Emu/Provenance/wiki
 [installing]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance
 [quickguide]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance:-Quick-Guide
@@ -216,7 +215,7 @@ Tower is a powerful commercial git client that can automate a lot of the tasks y
 #
 
 #### ~~Download~~
-🚫 Due to the inclusion of submodules this method no longer works…
+🚫 Due to the inclusion of submodules this method no longer works. **Do not** manually download source as `.zip`…
 <!---
 The simplest way to get the source is to download the .zip directly to your computer from GitHub. However, you will have to update/re-download manually, and reapply bundle and entitlement changes.
 
@@ -238,8 +237,8 @@ Using Terminal¹ install the following requirements. If already set up, skip to 
     \curl -sSL https://get.rvm.io | bash -s stable --ruby
     source ~/.rvm/scripts/rvm
     ```
-2. Install **[Homebrew][homebrew]** *(if you don't have it)* with:<br>
-    ```
+2. Install **[Homebrew][homebrew]** *(if you don't have it)*:<br>
+    ```sh
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     ```
 3. Navigate to the 'Provenance' directory with: `cd [path]`<br>
@@ -270,7 +269,7 @@ make help
 This method has been replaced and simplified with [makefile](#install-requirements) Using Terminal¹ install the following requirements. If already installed, skip to [Install Dependencies](#install-dependencies).
 
 1. <a id="install-homebrew"></a>Install **[Homebrew][homebrew]** *(if you don't have it)* with:<br>
-    ```
+    ```sh
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     ```
 2. <a id="install-carthage"></a>Install **[Carthage][carthage]** via Homebrew with: `brew install carthage`
@@ -282,7 +281,7 @@ This method has been replaced and simplified with [makefile](#install-requiremen
 5. <a id="install-ruby"></a>*(Optional/Recommended)* Install/Upgrade latest Ruby 2.X via rbenv: `rbenv install 2.5.1`
 6. Activate rbenv Ruby: `rbenv global 2.5.1`
 7. (If needed) Add the following to your bash file via `nano ~/.bash_profile` (save with Write Out `^O`):
-    ``` 
+    ``` sh
     export PATH="$HOME/.fastlane/bin:$PATH"
     eval "$(rbenv init -)"
     ```
@@ -417,18 +416,18 @@ When there is a new release or recent commits to a source branch you have a few 
 <sub>(can drag & drop a folder on Terminal after `cd` to get directory path)</sub><br> 
 2. Update latest source *(Options)*:
     - Overwrite Changes: If you haven't yet made *any* changes to source files or don't mind overwriting them and reapplying your Bundle IDs, App Groups from the original installation:
-        ```
+        ```sh
         git pull origin develop
         ```
     - Stash Changes: If want to reapply your changes to source files (especially any PRs you are working on or simply your Bundle IDs App Groups), you will need to stash and re-apply them with:
-        ```
+        ```sh
         git stash
         git reset --hard HEAD
         git pull origin develop
         git stash pop
         ```
 4. Update Homebrew Installations:
-    ```
+    ```sh
     brew update
     brew upgrade
     ```
@@ -532,7 +531,7 @@ If you are having trouble building or side-loading the app, check for your issue
 
 #### `Linking…carthage/…Error: Permission denied @ dir_s_mkdir - /usr/local/Frameworks…`
 - Just a permissions error with the directory, it can be fixed with:<br>
-    ```
+    ```sh
     sudo mkdir /usr/local/Frameworks
     sudo chown $(whoami):admin /usr/local/Frameworks
     brew link carthage
@@ -548,7 +547,7 @@ If you are having trouble building or side-loading the app, check for your issue
 #### `git@github.com: Permission denied (publickey)…`
  - Setup an [SSH Key on your GitHub account](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/), or…
  - Add the following to your bash file via `nano ~/.gitconfig` (save with Write Out `^O`):
-    ```
+    ```sh
     [url "https://github.com"]
     insteadOf = ssh://git@github.com
     ```
