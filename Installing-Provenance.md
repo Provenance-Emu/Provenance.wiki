@@ -1,5 +1,5 @@
 <!--- Reference Links --------->
-
+m
 [wiki]: https://github.com/Provenance-Emu/Provenance/wiki
 [installing]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance
 [quickguide]: https://github.com/Provenance-Emu/Provenance/wiki/Installing-Provenance:-Quick-Guide
@@ -168,7 +168,7 @@ The Terminal app can be found in: */Applications/Utilities*
 
 ![get-source-terminal-gif]
 
-1. _Make sure you have the latest version of the Xcode command line tools installed:_<br> 
+1. Make sure you have the latest version of the Xcode command-line tools installed:<br> 
 `xcode-select --install`
 <!-- 
 2. *(Optional)* Install **fastlane**<br>
