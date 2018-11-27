@@ -13,10 +13,10 @@ If you're not comfortable with `git`, command-line, Xcode and filling in the bla
 ## Requirements
 Install ruby rvm:
 
-    ```sh
-    \curl -sSL https://get.rvm.io | bash -s stable --ruby
-    source ~/.rvm/scripts/rvm
-    ```
+```sh
+\curl -sSL https://get.rvm.io | bash -s stable --ruby
+source ~/.rvm/scripts/rvm
+```
 
 ## New Checkouts
 These steps will clone and setup your machine with the required tools (Carthage, Ruby gems…)
