@@ -153,15 +153,9 @@ The Terminal app can be found in: */Applications/Utilities*
 
 ![get-source-terminal-gif]
 
-1. Make sure you have the latest version of the Xcode command-line tools installed:<br> 
-`xcode-select --install`
-<!-- 
-2. *(Optional)* Install **fastlane**<br>
-`[sudo] gem install fastlane -NV`<br>
-or alternatively using `brew cask install fastlane` if you've already installed [Homebrew][homebrew]<br>
--->
+1. Make sure you have the latest version of the Xcode command-line tools installed:<br>`xcode-select --install`
 2. *(Optional)* Choose an install directory with `cd [path]`<br> 
-  <sup>(can drag & drop a folder on Terminal after `cd` to get directory path)</sup><br> 
+   <sup>(can drag & drop a folder on Terminal after `cd` to get directory path)</sup><br> 
 3. Download source with
     - HTTPS: `git clone https://github.com/Provenance-Emu/Provenance.git`
 5. [Continue to Setup…](#setup)
@@ -224,7 +218,7 @@ Using Terminal¹ install the following requirements. If already set up, skip to 
 
 ### First-time Setup
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
-<sub>(can drag & drop a folder on Terminal after `cd` to get directory path)</sub><br> 
+   <sup>(can drag & drop a folder on Terminal after `cd` to get directory path)</sup><br> 
 
 2. Install Submodules, Setup & Launch
 
@@ -279,7 +273,7 @@ This method has been replaced and simplified with [makefile](#install-requiremen
 Using Terminal¹ install the following dependencies. 
 
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
-<sub>(can drag & drop a folder on Terminal after `cd` to get directory path)</sub><br> 
+   <sup>(can drag & drop a folder on Terminal after `cd` to get directory path)</sup><br> 
 2. Install gems: `bundle install`
 3. Bootstrap (select one):
     - `bundle exec fastlane carthage_bootstrap` - ALL or…
@@ -396,7 +390,7 @@ When there is a new release or recent commits to a source branch you have a few 
 
 #### Update with Terminal¹
 1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
-<sub>(can drag & drop a folder on Terminal after `cd` to get directory path)</sub><br> 
+   <sup>(can drag & drop a folder on Terminal after `cd` to get directory path)</sup><br> 
 2. Update latest source *(Options)*:
     - Overwrite Changes: If you haven't yet made *any* changes to source files or don't mind overwriting them and reapplying your Bundle IDs, App Groups from the original installation:
         ```sh
