@@ -128,23 +128,6 @@ To get the very latest in-development beta, you will need to build from source w
 <br>Get Source
 --------------
 
-#### ⚠️ Setup a GitHub SSH Key _(Recommended)_ 
-
-**Provenance** uses SSH submodules to clone dependencies. By default cloning uses SSH for performance.
-It's recommended to setup GitHub with an SSH key, especially if your Carthage steps are stalling. Follow [GitHub's SSH Guide][github-ssh-guide]. Alternative you can force Git to use HTTPS instead of SSH.
-
-For GitHub.com only
-
-```sh
-git config --global url."https://github.com/".insteadOf git@github.com:
-```
-
-For ALL git repos. _(Not Recommended)_
-
-```sh
-git config --global url."https://".insteadOf git://
-```
-
 #### Source Options
 
 - [🔃](#clone)&nbsp; [**Clone**](#clone) using…
@@ -176,14 +159,11 @@ or alternatively using `brew cask install fastlane` if you've already installed 
 -->
 2. *(Optional)* Choose an install directory with `cd [path]`<br> 
   <sup>(can drag & drop a folder on Terminal after `cd` to get directory path)</sup><br> 
-3. Download source with either...
-    - SSH: `git clone git@github.com:Provenance-Emu/Provenance.git`
+3. Download source with
     - HTTPS: `git clone https://github.com/Provenance-Emu/Provenance.git`
-> SSH is the method we prefer, and sub-modules repos are set to SSH. 
-> GitHub recommends HTTPS if behind a firewall or other cases. Read about the differences [here](https://help.github.com/articles/which-remote-url-should-i-use/). 
-> You can force HTTPS if you're  having issues with SSH clones. [Instructions](#gitgithubcom-permission-denied-publickey)
 4. Navigate to the directory with `cd Provenance`
-5. Install Submodules with `git submodule update --init --recursive`
+5. Install Submodules and build tools with `make setup`
+   - If you already have fastlane and carthage installed you can run `git submodule update --init --recursive && bundle install` instead but it's probably easier to just do `make setup`. It'll skip installing tools it already detects as installed.
 6. [Continue to Setup…](#setup)
 
 <!----
