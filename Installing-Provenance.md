@@ -92,7 +92,7 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 
 <br>Building
 ============
-To get the very latest in-development beta, you will need to build from source with Xcode. There are no shortcuts. Provenance is a large project with required dependencies and submodules that help enable efficient development. Check that you meet the requirements. Follow each and every step. Make no assumptions. **Do not** skip *anything*.
+To get the very latest in-development , you will need to build from source with Xcode. There are no shortcuts. Provenance is a large project with required dependencies and submodules that help enable efficient development. Check that you meet the requirements. Follow each and every step. Make no assumptions. **Do not** skip *anything*.
 
 <sub>⚠️&nbsp; The beta is in active-development.</sub><br>
 <sub>🛑&nbsp; DO NOT use the beta in place of a release and expect to use it without issues, losing your saves, or bugs.</sub><br>
@@ -161,10 +161,7 @@ or alternatively using `brew cask install fastlane` if you've already installed 
   <sup>(can drag & drop a folder on Terminal after `cd` to get directory path)</sup><br> 
 3. Download source with
     - HTTPS: `git clone https://github.com/Provenance-Emu/Provenance.git`
-4. Navigate to the directory with `cd Provenance`
-5. Install Submodules and build tools with `make setup`
-   - If you already have fastlane and carthage installed you can run `git submodule update --init --recursive && bundle install` instead but it's probably easier to just do `make setup`. It'll skip installing tools it already detects as installed.
-6. [Continue to Setup…](#setup)
+5. [Continue to Setup…](#setup)
 
 <!----
 #
@@ -223,7 +220,7 @@ Using Terminal¹ install the following requirements. If already set up, skip to 
     ```
 3. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(can drag & drop a folder on Terminal after `cd` to get directory path)</sub><br> 
-4. Setup & Launch
+4. Install Submodules, Setup & Launch
 
     ```sh
     make setup
