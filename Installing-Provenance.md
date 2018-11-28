@@ -208,7 +208,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 
 Using Terminal¹ install the following requirements. If already set up, skip to [Build Source](#build-source).
 
-### First-time Setup
+### Install Requirements
 1. Install RVM:
     ```sh
     \curl -sSL https://get.rvm.io | bash -s stable --ruby
@@ -218,9 +218,12 @@ Using Terminal¹ install the following requirements. If already set up, skip to 
     ```sh
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     ```
-3. Navigate to the 'Provenance' directory with: `cd [path]`<br>
+
+### First-time Setup
+1. Navigate to the 'Provenance' directory with: `cd [path]`<br>
 <sub>(can drag & drop a folder on Terminal after `cd` to get directory path)</sub><br> 
-4. Install Submodules, Setup & Launch
+
+2. Install Submodules, Setup & Launch
 
     ```sh
     make setup
