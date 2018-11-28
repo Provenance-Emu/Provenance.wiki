@@ -323,7 +323,7 @@ Using Terminal¹ install the following dependencies.
 5. If you are…
     - Paid Apple Developer: [Continue to Enable Advanced Features…](#advanced-features-full)
     - Free Apple Developer: Hit the `▶︎` (Run) button.
-6. Provenance will compile and run on your device. Unless testing, Hit `◼︎` (Stop). _Done._
+6. Provenance will compile and run on your device. Unless testing, hit `◼︎` (Stop). _Done._
 
 <sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
 <br>
@@ -366,11 +366,11 @@ Using Terminal¹ install the following dependencies.
 3. Define the value for `PVAppGroupId` in `PVAppConstants.swift` with your App Group ID.<br>
     ![xcode-appconstants]
 4. Hit the `▶︎` (Run) button to build to your device.
-5. Provenance will compile and run on your device. Unless testing, Hit `◼︎` (Stop). Done
+5. Provenance will compile and run on your device. Unless testing, hit `◼︎` (Stop). Done
 
 <br>Updating
 ------------
-When there is a new release or recent commits to a source branch you have a few options for updating. You can *side-load* a prebuild over your existing side-loaded installation or you can *pull* the local source and build over your existing built-from-source installation. ***New:*** Update & Build via `make`.
+When there is a new release or recent commits to a source branch you have a few options for updating. You can *side-load* a prebuild over your existing side-loaded installation or you can *pull* the local source and build over your existing built-from-source installation. ***New:*** Update & Build via `make` (untested).
 
 #### Update Options
 - [⤵️](#re-sideload)&nbsp; [**Sideload**](#side-loading) (releases *only*)
@@ -403,16 +403,15 @@ When there is a new release or recent commits to a source branch you have a few 
         git pull origin develop
         git stash pop
         ```
-4. Update Homebrew Installations:
+4. Update submodules and frameworks
     ```sh
-    brew update
-    brew upgrade
+    make update
+    make open
     ```
-5. Update submodules: `git submodule update --init --recursive`
 6. Return to Xcode and…
     - Return to [Build: Step 3](#build-3) to reapply your settings, else…
     - If stashed changes above, just hit the `▶︎` (Run) button.
-7. Provenance will compile and run on your device. Unless testing, Hit `◼︎` (Stop). _Done._
+7. Provenance will compile and run on your device. Unless testing, hit `◼︎` (Stop). _Done._
 
 <sub>¹ The Terminal app can be found in: */Applications/Utilities*</sub><br>
 
@@ -437,8 +436,14 @@ Coming…
 3. If develop branch shows a number next to it, click `Pull`
 4. Click `Stash Changes`
 5. After changes are pulled, click `Apply Stash`, select stash and click `Apply Stash` 
+6. In Terminal:
+    ```sh
+    cd [path to Provenance]
+    make update
+    make open
+    ```
 6. Return to Xcode: Hit the `▶︎` (Run) button.
-7. Provenance will compile and run on your device. Hit `◼︎` (Stop). _Done._
+7. Provenance will compile and run on your device. Unless testing, hit `◼︎` (Stop). _Done._
 
 <sub>To learn more about stashing refer to Tower's [Using the Stash](https://www.git-tower.com/help/mac/working-copy/stash) documentation.</sub><br>
 
