@@ -516,7 +516,7 @@ If you are having trouble building or side-loading the app, check for your issue
 #### `Linking… Failed`
  - Fails when switching from one target to another. Try…
     1. Delete `Build` folders in `Provenance/Carthage/` and `/Provenance/PVSupport/Carthage/`
-    2. In Xcode: Run `Clean` and `Clean Build Folder` and rebuild.
+    2. In Xcode: Run `Clean` a/o `Clean Build Folder` and rebuild.
 
 #### `bundler: failed to load command fastlane…` error
  - Carthage might have a dirty cache, clean with `rm -rf ~/Library/Caches/org.carthage.CarthageKit`
