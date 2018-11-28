@@ -27,13 +27,11 @@ Homebrew:
 These steps will clone and setup your machine with the required tools (Carthage, Ruby gems…)
 
 ```sh
-git clone git@github.com:Provenance-Emu/Provenance.git
+git clone https://github.com/Provenance-Emu/Provenance.git
 cd Provenance
 make setup
 make open
 ```
-
-> NOTE: Replace the clone step with `git clone https://github.com/Provenance-Emu/Provenance.git` if you haven't setup GitHub SSH Keys. [Instructions](github-ssh)</sup>
 
 ## Getting Updates
 ```sh
