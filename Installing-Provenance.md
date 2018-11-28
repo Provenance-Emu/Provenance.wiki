@@ -180,7 +180,7 @@ Tower is a powerful commercial git client that can automate a lot of the tasks y
 
 1. Purchase/Download [Tower][tower]
 2. Launch Tower and Add Your Service Account: `GitHub`
-3. *(Optional)* In Menubar: Select `Tower` → `Prefences` (or use `⌘,` shortcut):
+3. *(Optional)* In Menubar: Select `Tower` → `Preferences` (or use `⌘,` shortcut):
     - Set a 'default directory for clone repositories' such as `~Documents/GitHub`
 3. In Menubar: Select `File` → `Clone Git Repository` (or use `⌃⌘C` shortcut):
     - Remote URL: `https://github.com/Provenance-Emu/Provenance.git`<br>
