@@ -32,6 +32,7 @@
 [rbenv]: https://github.com/rbenv/rbenv
 
 [homebrew]: https://brew.sh/
+[rvm]: https://rvm.io/
 [tower]: https://www.git-tower.com/mac/
 
 <!------------------------------>
@@ -209,7 +210,7 @@ The simplest way to get the source is to download the .zip directly to your comp
 Using Terminal¹ install the following requirements. If already set up, skip to [Build Source](#build-source).
 
 ### Install Requirements
-1. Install RVM:
+1. Install [RVM][rvm]:
     ```sh
     \curl -sSL https://get.rvm.io | bash -s stable --ruby
     source ~/.rvm/scripts/rvm
