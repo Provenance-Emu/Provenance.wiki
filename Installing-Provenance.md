@@ -117,6 +117,8 @@ To get the very latest in-development , you will need to build from source with 
 - [Xcode][apple-xcode] 10+
 - iOS 10+ a/o tvOS 10+ SDKs
 - <u>Free</u> [Apple Developer Account][free-apple-developer-account] (at a minimum)
+- [RVM][rvm]
+- [Homebrew][homebrew]
 - Connections:
   - iPhone / iPad: &nbsp; `Lightning` → `USB-A / USB-C` cable¹
   - Apple TV 4: &nbsp;&nbsp;&nbsp;&nbsp; `USB-C` → `USB-A / USB-C` cable¹
