@@ -1,6 +1,14 @@
 ## Troubleshooting
-Provenance is a small team of volunteers. If you're having issues with the app, the best help you'll get is your own debugging.
+<p align="center">
+🚸<b>Provenance is a small team of volunteers.</b><br/>
+If you're having issues with the app, the best help you'll get is your own debugging.<br/>
+<i>Don't be a special ❄!</i>
+</p>
+<p align="center">
+<img src="https://media.giphy.com/media/l2YWsiKY3FRXFKs0g/giphy.gif" width="480" height="258"/>
+</p>
 
+<br/>
 Provenance has an assortment of ways to help self debug.
 
 First check the [F.A.Q.](https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions) to see if your problem has already been explained.
