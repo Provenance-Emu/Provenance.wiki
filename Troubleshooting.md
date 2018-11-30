@@ -24,7 +24,18 @@ Provenance uses [CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumber
 
 NSLogger runs on both OS X and iOS devices and can be used to see log data from Provence in real time provided both the viewer and device running Provenance are reachable on the same network via Bonjour.
 
-You can download the latest releases of NSLogger.app [here](https://github.com/fpillet/NSLogger/releases)
+1. Download the latest releases of NSLogger.app [here](https://github.com/fpillet/NSLogger/releases)
+2. Open the downloaded app on desktop
+3. Make sure iPhone / Apple TV are on the same network as your desktop
+4. Open Provenance app on your device
+5. The NSLogger window will automatically appear.
+
+_Tips_
+- You can filter with the search bar on the upper right
+- You can filter by specific severity code classes on the bottom right button `All levels | All tags`
+  - Level 0 is Error, <= 1 Error & Warning, <= 2 Errors, Warnings and Info... up to 3 Debug, 4 Verbose.
+  - Command + 0 through 4 to quickly change the severity filter
+- You can view the exactly File + Line number the log lines are genered from by making the the _f_ button on the bottom toolbar is highlight as selected.
 
 ![NSLogger screenshot](https://cdn-images-1.medium.com/max/800/1*bscivru9GJ_NwuDFeYg2YA.png)
 
