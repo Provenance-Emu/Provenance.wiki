@@ -9,9 +9,9 @@ If you're having issues with the app, the best help you'll get is your own debug
 </p>
 
 <br/>
-Provenance has an assortment of ways to help self debug.
+🙏Provenance has an assortment of ways to help self debug.
 
-First check the [F.A.Q.](https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions) to see if your problem has already been explained.
+📌First check the 📘[F.A.Q.](https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions) to see if your problem has already been explained.
 
 ## Viewing Log Data
 
