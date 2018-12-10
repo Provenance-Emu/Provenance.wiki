@@ -157,7 +157,7 @@ The Terminal app can be found in: */Applications/Utilities*
 2. *(Optional)* Choose an install directory with `cd [path]`<br> 
    <sup>(can drag & drop a folder on Terminal after `cd` to get directory path)</sup><br> 
 3. Download source with
-    - HTTPS: `git clone https://github.com/Provenance-Emu/Provenance.git`
+    - HTTPS: `git clone --recurse-submodules -j4 https://github.com/Provenance-Emu/Provenance.git`
 5. [Continue to Setup…](#setup)
 
 <!----
