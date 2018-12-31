@@ -184,7 +184,7 @@ Tower is a powerful commercial git client that can automate a lot of the tasks y
     - Set a 'default directory for clone repositories' such as `~Documents/GitHub`
 3. In Menubar: Select `File` → `Clone Git Repository` (or use `⌃⌘C` shortcut):
     - Remote URL: `https://github.com/Provenance-Emu/Provenance.git`<br>
-    - `☑︎` Initialize Submodules
+    - ☑️Initialize Submodules
 6. [Continue to Setup…](#setup)
 #
 
