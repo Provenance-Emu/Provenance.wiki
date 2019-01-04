@@ -37,7 +37,7 @@ In Provenance, certain emulator cores require *specific* BIOS files in order to 
 
 ### Systems
 
-✅ = &nbsp;Required &nbsp;&nbsp;&nbsp; 🔶 = &nbsp;Optional
+BIOS:&nbsp;&nbsp;&nbsp; ✅ = &nbsp;Required &nbsp;&nbsp;&nbsp; 🔶 = &nbsp;Optional
  
 | Manufacturer | System                                              | BIOS |
 |--------------|-----------------------------------------------------|------|
