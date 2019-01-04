@@ -92,9 +92,10 @@ BIOS:&nbsp;&nbsp;&nbsp; ✅ = &nbsp;Required &nbsp;&nbsp;&nbsp; 🔶 = &nbsp;Opt
 | `disksys.rom` | ca30b50f880eb660a320674ed365ef7a |
 
 ### Nintendo Game Boy Advance
-| Filename      | MD5 Hash | |
-| ------------- | -------- | ---- |
-| `gba.bios` | a860e8c0b6d573d191e4ec7db1b1e4f6 | Optional |
+| Filename      | MD5 Hash |
+| ------------- | -------- |
+| `gba.bios` | a860e8c0b6d573d191e4ec7db1b1e4f6 |
+<sup>&nbsp; Game Boy Advance BIOS is optional.</sup>
 
 ### NEC PC Engine Super CD-ROM² System / TurboGrafx-CD
 | Filename       | MD5 Hash |
