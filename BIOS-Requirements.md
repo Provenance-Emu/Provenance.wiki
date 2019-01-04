@@ -95,6 +95,7 @@ BIOS:&nbsp;&nbsp;&nbsp; ✅ = &nbsp;Required &nbsp;&nbsp;&nbsp; 🔶 = &nbsp;Opt
 | Filename      | MD5 Hash |
 | ------------- | -------- |
 | `gba.bios` | a860e8c0b6d573d191e4ec7db1b1e4f6 |
+
 <sup>&nbsp; Game Boy Advance BIOS is optional.</sup>
 
 ### NEC PC Engine Super CD-ROM² System / TurboGrafx-CD
