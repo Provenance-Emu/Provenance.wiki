@@ -124,7 +124,7 @@ BIOS:&nbsp;&nbsp;&nbsp; ✅ = &nbsp;Required &nbsp;&nbsp;&nbsp; 🔶 = &nbsp;Opt
 | `mpr-17933.bin` | Sega Saturn BIOS v1.01a | Europe | 3240872c70984b6cbfda1586cab68dbe |
 | `sega_101.bin` |Sega Saturn BIOS v1.01 | Japan  | 85ec9ca47d8f6807718151cbcca8b964 |
 
-<sup>&nbsp; All 3 BIOS are required. Filenames online may vary. If the MD5's match Provenance will correctly rename for you on import.</sup>
+<sup>&nbsp; All 3 BIOS are required. Filenames online may vary. If the MD5s match, Provenance will correctly rename for you on import.</sup>
 
 ### Sony PlayStation
 | Filename | BIOS Name / Version | Region | MD5 Hash |
