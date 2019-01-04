@@ -26,8 +26,7 @@
 <!------------------------------>
 
 In Provenance, certain emulator cores require *specific* BIOS files in order to play.
-- ✅&nbsp; **[Systems](#systems)** requiring BIOS
-- 🔶&nbsp; **[Systems](#systems)** with optional BIOS
+- ✅&nbsp; **[Systems](#systems)** requiring/utilizing BIOS
 - ℹ️&nbsp; **[Specifications](#specifications)** per System
 - 🛃&nbsp; **[Importing](#importing)** BIOS files
 
@@ -37,6 +36,8 @@ In Provenance, certain emulator cores require *specific* BIOS files in order to 
 <sup>⚠️&nbsp; Filenames are arbitrary as long as the MD5's match. Provenance will rename files on import if they match by MD5.</sup><br>
 
 ### Systems
+
+✅ = &nbsp;Required &nbsp;&nbsp;&nbsp; 🔶 = &nbsp;Optional
  
 | Manufacturer | System                                              | BIOS |
 |--------------|-----------------------------------------------------|------|
