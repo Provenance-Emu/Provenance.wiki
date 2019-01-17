@@ -1,4 +1,6 @@
-Presently only works for Rice video plugin, not GLiden64 (default). You can force 'Rice' by setting `#define FORCE_RICE_VIDEO` to `1` in `MupenGameCore.m` if building from source
+~~Presently only works for Rice video plugin, not GLiden64 (default). You can force 'Rice' by setting `#define FORCE_RICE_VIDEO` to `1` in `MupenGameCore.m` if building from source~~
+
+Now works with both Rice and GLiden64 plugins.
 
 #
 
