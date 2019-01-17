@@ -13,6 +13,7 @@ At the moment exporting or restoring files such can only be done manually…
 1. In Provenance, turn on Web Server via `Imports/Exports`
 2. Use the Web UI or WebDav (recommend the WebDav method), or iOS Apple Files app (in On My Device>Provenance) and pull all the files you need from `Battery/` and `Save States/`
     - Make sure your ROM file names don't change by the time you put them back, they ***must match verbatim***, and pay attention to the folder structures. DO NOT rename anything!
+    - [WebDav usage help](https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs#webdav-clients)
 4. After replacing Provenance… Manually place your files back the way you found them (you may have to recreate folder structures or let them be recreated).
     - You should probably open your game at least once and save a state so it creates its base folders.
 5. After placing your files into the new folder structure, you [may] need to Build the app over itself once more in order for them to be migrated into new structure properly at buildtime
