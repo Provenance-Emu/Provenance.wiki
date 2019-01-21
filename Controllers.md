@@ -53,7 +53,7 @@ Currently, ▶︎ (Back) / Select  and ◀︎ (Forward) / Start will work a with
 [MFi] [Controls](#controls)
 
 ## iCade Controllers
-Before MFi, there were various controllers using non-standardized virtual keyboard hacks to get gamepad input. Because of this they are not as fluid or as granular as you can get from MFi or a Steam controller as they are using key mappings and not variable numerical data (as would be needed for thumbstick coordinates and trigger sensitivity, etc… however they tend to have more buttons avaialable. The other drawback is you can't use two iCades simultaneously, as Apple only allows one 'keyboard' connected at a time.
+Before MFi, there were various controllers using non-standardized virtual keyboard hacks to get gamepad input. Because of this they are not as fluid or as granular as you can get from MFi or a Steam controller as they are using key mappings and not variable numerical data (as would be needed for thumbstick coordinates and trigger sensitivity, etc… however they tend to have more buttons available. Another other drawback is that you cannot use two iCades simultaneously, as Apple only allows one 'keyboard' connected at a time…
 <br><sub>⚠️&nbsp; iCade and MFi cannot currently be combined without bugs…</sub>
 
 iCade Controllers Supported:
