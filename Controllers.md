@@ -34,7 +34,7 @@
 Controller Formats
 ----------------
 
-## MFi Controllers
+### MFi Controllers
 Certified MFi Controllers are the standard complying to Apple's Gamepad profile(s). They are the easiest and most compatible controllers to use not just for Provenance, but iOS and tvOS in general. However, due to Apple's shortsightedness, they lack a few buttons to be equivalent to any modern gaming standard (PS4, Xbox, etc…), leaving out Select, Start, L3, R3 for instance: 
 
 
@@ -46,7 +46,7 @@ Certified MFi Controllers are the standard complying to Apple's Gamepad profile(
 
 - [MFi Controls](#controls)
 
-## Steam Controller (pseudo MFi)
+### Steam Controller (pseudo MFi)
 Valve's Steam Controller uses its own protocol different from MFi, and not a virtual keyboard hack like iCade types, but we can conform it to the MFi Extended Gamepad protocol and still obtain input from the extra buttons as a sort of MFi hybrid, however limited to use only within the app (cannot navigate the system such as MFi can do with tvOS).
 <br><sub>⚠️&nbsp; Currently, Steam Controller will not reconnect automatically, requiring app relaunch.</sub>
 
@@ -69,7 +69,7 @@ Currently, ▶︎ (Back) / Select  and ◀︎ (Forward) / Start will work with P
 - Requires [Steam Controller BLE firmware][steam-BLE-firmware] via Steam Beta program.
 - [MFi] [Controls](#controls)
 
-## iCade Controllers
+### iCade Controllers
 Before MFi, there were various controllers using non-standardized virtual keyboard hacks to get gamepad input. Because of this they are not as fluid or as granular as you can get from MFi or a Steam controller as they are using key mappings and not variable numerical data (as would be needed for thumbstick coordinates and trigger sensitivity, etc… however they tend to have more buttons available. Another other drawback is that you cannot use two iCades simultaneously, as Apple only allows one 'keyboard' connected at a time…
 <br><sub>⚠️&nbsp; iCade and MFi cannot currently be combined without bugs…</sub>
 
@@ -78,10 +78,10 @@ Before MFi, there were various controllers using non-standardized virtual keyboa
 Controller Types
 ----------------
 
-## Form-fitting
+### Form-fitting
 Form fitting controllers attach to your devices, in either a PSP sort of way (GameVice) or with a clamp that mounts the device above the controller. Some are powered by the device, others self-powered via battery and connect over bluetooth. Great for iPhone. Decent for iPads. Generally useless for Apple TV, unless you have a bluetooth device with remove-able or collapse-able clamp.
 
-## Standalone
+### Standalone
 Standalone controllers are familiar to that of Playstation or Xbox. Recommended for iPads, and the absolute for Apple TV.
 
 Controllers
