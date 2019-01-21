@@ -46,8 +46,8 @@ Valve's Steam Controller uses its own protocol different from MFi, and not a vir
 <br><sub>⚠️&nbsp; Currently, Steam Controller will not reconnect automatically, requiring app relaunch.</sub>
 
 Trackpad Modes:
-• Button Mode (default): like d-pad, c-buttons
-• Trackpad Mode: like touch analog
+- Button Mode (default): like d-pad, c-buttons
+- Trackpad Mode: like touch analog
 
 ```
 L-Pad Toggle = ◉ L-Pad Click + ▶︎ (Back)
