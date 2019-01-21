@@ -91,7 +91,7 @@ Controllers
 |--------------------------------------------------------------|---|---|---|-------|-----------|-------|
 | [GameVice: iPhone][gamevice-iphone]                          | ● |   |   | MFi   | Extended  | ●●●●○ |
 | [GameVice: iPad Pro 12.9"][gamevice-ipadpro]                 |   | ● |   | MFi   | Extended  | ●●●○○ |
-| [GameVice: iPad Mini][gamevice-ipadmini]                     |   | ● |   | MFi   | Extended  | ●●●○○ |
+| [GameVice: iPad Mini][gamevice-ipadmini]                     |   | ● |   | MFi   | Extended  | ●●●◐○ |
 | [SteelSeries Nimbus][nimbus]                                 | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
 | [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]         | ● | ○ | ○ | MFi   | Extended  | ●●●●◐ |
 | [Steam Controller][steam]                                    | ○ | ● | ● | pMFi  | Extended+ | ●●●●◐ |
