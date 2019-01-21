@@ -73,7 +73,7 @@ Recommended Controllers
 | GameVice: iPad             |   | ● |   | MFi | Extended | ????? |
 | SteelSeries Nimbus         | ○ | ● | ● | MFi | Extended | ●●●●◐ |
 | SteelSeries Nimbus + Clamp | ● | ○ |   | MFi | Extended | ●●●●◐ |
-| Steam Controller           | ○ | ● | ● | MFi | Extended | ????? |
+| Steam Controller           | ○ | ● | ● | MFi | Extended+ | ????? |
 
 
 ### MFi Controllers
