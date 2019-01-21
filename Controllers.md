@@ -6,6 +6,7 @@
 [gamevice-iphone]: https://www.amazon.com/Gamevice-Controller-Gamepad-iPhone-Certified-Compatible/dp/B077LZJ679/
 [gamevice-ipadpro]: https://www.amazon.com/Gamevice-Controller-Gamepad-12-9-inch-Certified-Accessories/dp/B01MFCXJZD/
 [gamevice-ipadmini]: https://www.amazon.com/Controller-Gamepad-Gamevice-Certified-Accessories-Patented/dp/B01MR4VLJW/
+[steam]: https://www.amazon.com/Steam-Controller-SteamOS/dp/B016KBVBCS/
 
 <!------------------------------>
 
@@ -15,6 +16,7 @@ ROUGH DRAFT : WIP
 
 - **🎮 [ ✔︎ Supported Controllers](#supported-controllers)**
   - MFi Controllers
+  - Steam Controller
   - iCade Controllers
 - **🎮 [ ★ Recommended Controllers](#recommended-controllers)**
   - iOS (iPhone, iPad)
@@ -25,20 +27,52 @@ ROUGH DRAFT : WIP
 
 Supported Controllers
 ---------------------
-(coming…)
+
+## MFi Controllers
+Certified MFi Controllers are the standard complying to Apple's Gamepad profile(s). They are the easiest and most compatible controllers to use not just for Provenance, but iOS and tvOS in general. However, to to Apple's shortsitedness, they lack a few buttons to be equivalent to any modern gaming standard (PS4, Xbox, etc…), leaving out Select, Start, L3, R3 for instance: 
+
+
+1. pre-PSX Systems (systems without Trigger buttons): Using L2, R2 (Select, Start)
+2. PSX, N64, and on… 
+    1. MFi+ Combos
+    2. Pause Menu
+4. (iOS only) Select/Start Always On-Screen *Beta, not all systems supported*
+
+[MFi Controls](#controls)
+
+## Steam Controller
+Valve's Steam Controller uses its own protocol different from MFi, and not a virtual keyboard hack like iCade types, but we can conform it to the MFi Exented Gamepad protocol and still reach the extra buttons; an MFi hybrid however limited to use only within the app (cannot navigate the system such as MFi can do with tvOS).
+
+```
+L-Pad Toggle = ◉ L-Pad Click + ▶︎ (Back)
+R-Pad Toggle = ◉ R-Pad Click + ◀︎ (Forward)
+```
+
+[MFi] [Controls](#controls)
+
+## iCade Controllers
+Before MFi, there were various controllers using non-standardized virtual keyboard hacks to get gamepad input. Because of this they are not as fluid or as granular as you can get from MFi or a Steam controller as they are using key mappings and not variable numerical data (as would be needed for thumbstick coordinates and trigger senstivity, etc… however they tend to have more buttons avaialable. The other drawback is you can't use two iCades simultaneously, as Apple only allows one 'keyboard' connected at a time.
+<br><sub>⚠️&nbsp; iCade and MFi cannot currently be combined without bugs…</sub>
+
+iCade Controllers Supported:
+- 8bitdo N30 / 8bitdo F30
+- 8bitdo SN30Pro / 8bitdo SF30 Pro
+- 8bitdo Zero
+- Horipad
+- *List incomplete…*
 
 
 Recommended Controllers
 -----------------------
 
-<!---
-| Controller                 | iPhone | iPad | Apple TV | MFi/iCade | Profile | Rating |
+| Controller                 | iPhone | iPad | Apple TV | Type | Profile | Rating |
 |----------------------------|---|---|---|---|---|----|
 | GameVice: iPhone           | ● |   |   | MFi | Extended | ●●●◐○ |
-| GameVice: iPad             | ● |   |   | MFi | Extended | ????? |
-| SteelSeries Nimbus         |  | ● | ● | MFi | Extended | ●●●●◐ |
-| SteelSeries Nimbus + Clamp | ● |   |   | MFi | Extended | ●●●●◐ |
---->
+| GameVice: iPad             |   | ● |   | MFi | Extended | ????? |
+| SteelSeries Nimbus         | ○ | ● | ● | MFi | Extended | ●●●●◐ |
+| SteelSeries Nimbus + Clamp | ● | ○ |   | MFi | Extended | ●●●●◐ |
+| Steam Controller           | ○ | ● | ● | MFi | Extended | ????? |
+
 
 ### MFi Controllers
 
@@ -53,6 +87,9 @@ Recommended Controllers
 
 #### tvOS
 - [SteelSeries Nimbus][nimbus]
+
+### Steam Controller
+ - [Steam Controller][steam]
 
 ### iCade Controllers
 (coming…)
