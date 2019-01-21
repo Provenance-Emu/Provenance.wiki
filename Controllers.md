@@ -79,14 +79,15 @@ Controllers
 
 | Controller                                      | iPhone | iPad | Apple TV | Type | Profile | Rating |
 |--------------------------------------------------------------|---|---|---|-------|-----------|-------|
-| [GameVice: iPhone][gamevice-iphone]                          | ● |   |   | MFi   | Extended  | ●●●◐○ |
-| [GameVice: iPad Pro 12.9"][gamevice-ipadpro]                 |   | ● |   | MFi   | Extended  | ●●●◐○ |
-| [GameVice: iPad Mini][gamevice-ipadmini]                     | ○ | ● | ● | MFi   | Extended  | ●●●◐○ |
-| [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]         | ● | ○ |   | MFi   | Extended  | ●●●●◐ |
+| [GameVice: iPhone][gamevice-iphone]                          | ● |   |   | MFi   | Extended  | ●●●●○ |
+| [GameVice: iPad Pro 12.9"][gamevice-ipadpro]                 |   | ● |   | MFi   | Extended  | ●●●○○ |
+| [GameVice: iPad Mini][gamevice-ipadmini]                     |   | ● |   | MFi   | Extended  | ●●●○○ |
+| [SteelSeries Nimbus][nimbus]                                 | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
+| [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]         | ● | ○ | ○ | MFi   | Extended  | ●●●●◐ |
 | [Steam Controller][steam]                                    | ○ | ● | ● | pMFi  | Extended+ | ●●●●◐ |
 | [Horipad Ultimate][hori]                                     | ○ | ● | ● | MFi   | Extended  | ●●●○○ |
 | [8bitdo N30][8bitdo-N30] / [F30][8bitdo-F30]*                | ○ | ● | ● | iCade | Standard  | ●●◐○○ |
-| [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]* | ○ | ● | ● | iCade | Extended+ | ●●●○○ |
+| [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]* | ○ | ● | ● | iCade | Extended+ | ●●●◐○ |
 | [8bitdo Zero][8bitdo-zero]                                   | ○ | ● | ● | iCade | Standard  | ●●○○○ |
 
 <sub>• Many of the retro 8bitdo devices are discontinued, but can still be obtained. </sub><br>
