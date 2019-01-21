@@ -50,7 +50,7 @@ L-Pad Toggle = ◉ L-Pad Click + ▶︎ (Back)
 R-Pad Toggle = ◉ R-Pad Click + ◀︎ (Forward)
 ```
 
-Currently, ▶︎ (Back) / Select  and ◀︎ (Forward) / Start will work a with PSX, and N64 via MFi+ (full support coming later…)
+Currently, ▶︎ (Back) / Select  and ◀︎ (Forward) / Start will work with PSX, and N64 via MFi+ (full support coming later…)
 
 Requires [Steam Controller BLE firmware][steam-BLE-firmware] via Steam Beta program.
 
