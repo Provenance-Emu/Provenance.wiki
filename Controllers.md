@@ -30,7 +30,7 @@ Supported Controllers
 ---------------------
 
 ## MFi Controllers
-Certified MFi Controllers are the standard complying to Apple's Gamepad profile(s). They are the easiest and most compatible controllers to use not just for Provenance, but iOS and tvOS in general. However, to to Apple's shortsitedness, they lack a few buttons to be equivalent to any modern gaming standard (PS4, Xbox, etc…), leaving out Select, Start, L3, R3 for instance: 
+Certified MFi Controllers are the standard complying to Apple's Gamepad profile(s). They are the easiest and most compatible controllers to use not just for Provenance, but iOS and tvOS in general. However, due to Apple's shortsightedness, they lack a few buttons to be equivalent to any modern gaming standard (PS4, Xbox, etc…), leaving out Select, Start, L3, R3 for instance: 
 
 
 1. pre-PSX Systems (systems without Trigger buttons): Using L2, R2 (Select, Start)
@@ -42,8 +42,12 @@ Certified MFi Controllers are the standard complying to Apple's Gamepad profile(
 [MFi Controls](#controls)
 
 ## Steam Controller
-Valve's Steam Controller uses its own protocol different from MFi, and not a virtual keyboard hack like iCade types, but we can conform it to the MFi Exented Gamepad protocol and still reach the extra buttons; an MFi hybrid however limited to use only within the app (cannot navigate the system such as MFi can do with tvOS).
-<br><sub>⚠️&nbsp; Currently, If disconnected or idles out, Steam Controller will not reconnect automatically. You will need relaunch provenance once it is turned on / paired to iOS.</sub>
+Valve's Steam Controller uses its own protocol different from MFi, and not a virtual keyboard hack like iCade types, but we can conform it to the MFi Extended Gamepad protocol and still obtain input from the extra buttons as a sort of MFi hybrid, however limited to use only within the app (cannot navigate the system such as MFi can do with tvOS).
+<br><sub>⚠️&nbsp; Currently, Steam Controller will not reconnect automatically, requiring app relaunch.</sub>
+
+Trackpad Modes:
+• Button Mode (default): like d-pad, c-buttons
+• Trackpad Mode: like touch analog
 
 ```
 L-Pad Toggle = ◉ L-Pad Click + ▶︎ (Back)
