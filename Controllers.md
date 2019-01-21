@@ -21,17 +21,17 @@
 ROUGH DRAFT : WIP
 ```
 
-- **🎮 [ ✔︎ Supported Controllers](#supported-controllers)**
+- **🎮 [ ✔︎ Controller Types](#controller-types)**
   - MFi Controllers
   - Steam Controller
   - iCade Controllers
-- **🎮 [ ★ Recommended Controllers](#recommended-controllers)**
+- **🎮 [ ★ Controllers](#Controllers)** · Supported, Classified & Rated
 - **[Controls](#controls)**
   - [MFi Controls](#controls)
   - iCade Controls  ·  *(coming later…)*
 
-Supported Controllers
----------------------
+Controller Types
+----------------
 
 ## MFi Controllers
 Certified MFi Controllers are the standard complying to Apple's Gamepad profile(s). They are the easiest and most compatible controllers to use not just for Provenance, but iOS and tvOS in general. However, due to Apple's shortsightedness, they lack a few buttons to be equivalent to any modern gaming standard (PS4, Xbox, etc…), leaving out Select, Start, L3, R3 for instance: 
@@ -72,15 +72,16 @@ Currently, ▶︎ (Back) / Select  and ◀︎ (Forward) / Start will work with P
 Before MFi, there were various controllers using non-standardized virtual keyboard hacks to get gamepad input. Because of this they are not as fluid or as granular as you can get from MFi or a Steam controller as they are using key mappings and not variable numerical data (as would be needed for thumbstick coordinates and trigger sensitivity, etc… however they tend to have more buttons available. Another other drawback is that you cannot use two iCades simultaneously, as Apple only allows one 'keyboard' connected at a time…
 <br><sub>⚠️&nbsp; iCade and MFi cannot currently be combined without bugs…</sub>
 
+- *iCade control maps coming later…*
 
-Controllers (Rated)
------------------------
+Controllers
+-----------
 
 | Controller                                      | iPhone | iPad | Apple TV | Type | Profile | Rating |
 |--------------------------------------------------------------|---|---|---|-------|-----------|-------|
 | [GameVice: iPhone][gamevice-iphone]                          | ● |   |   | MFi   | Extended  | ●●●◐○ |
 | [GameVice: iPad Pro 12.9"][gamevice-ipadpro]                 |   | ● |   | MFi   | Extended  | ●●●◐○ |
-| [GameVice: iPad Mini][gamevice-ipadmini]                     | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
+| [GameVice: iPad Mini][gamevice-ipadmini]                     | ○ | ● | ● | MFi   | Extended  | ●●●◐○ |
 | [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]         | ● | ○ |   | MFi   | Extended  | ●●●●◐ |
 | [Steam Controller][steam]                                    | ○ | ● | ● | pMFi  | Extended+ | ●●●●◐ |
 | [Horipad Ultimate][hori]                                     | ○ | ● | ● | MFi   | Extended  | ●●●○○ |
@@ -95,4 +96,6 @@ Controllers (Rated)
 
 Controls
 --------
-A full list of mapped controls for Standard and Extended MFi gamepad profiles per system can be found in [MFi Controls][controls]. *iCade control maps coming later…*
+A full list of mapped controls for Standard and Extended MFi gamepad profiles per system can be found in [MFi Controls][controls]. 
+
+*iCade control maps coming later…*
