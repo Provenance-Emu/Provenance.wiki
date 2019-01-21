@@ -44,7 +44,7 @@ Certified MFi Controllers are the standard complying to Apple's Gamepad profile(
     2. Pause Menu
 4. (iOS only) Select/Start Always On-Screen *Beta, not all systems supported*
 
-[MFi Controls](#controls)
+- [MFi Controls](#controls)
 
 ## Steam Controller (pseudo MFi)
 Valve's Steam Controller uses its own protocol different from MFi, and not a virtual keyboard hack like iCade types, but we can conform it to the MFi Extended Gamepad protocol and still obtain input from the extra buttons as a sort of MFi hybrid, however limited to use only within the app (cannot navigate the system such as MFi can do with tvOS).
