@@ -59,12 +59,12 @@ Valve's Steam Controller uses its own protocol different from MFi, and not a vir
 - D-Pad Mode
 
 ```
-L-Pad Toggle = ◉ L-Pad Click + ▶︎ (Back)
-R-Pad Toggle = ◉ R-Pad Click + ◀︎ (Forward)
+L-Pad Toggle = ◉ L-Pad Click + ◀︎ (Back)
+R-Pad Toggle = ◉ R-Pad Click + ▶︎  (Forward)
 Stick Toggle = ◉ Stick Click + ◀︎ (Back)
 ```
 
-Currently, ▶︎ (Back) / Select  and ◀︎ (Forward) / Start will work with PSX, and N64 via MFi+ (full support coming later…)
+Currently, ◀︎ (Back) / Select  and  ▶︎ (Forward) / Start will work with PSX, and N64 via MFi+ (full support coming later…)
 
 - Requires [Steam Controller BLE firmware][steam-BLE-firmware] via Steam Beta program.
 - [MFi] [Controls](#controls)
