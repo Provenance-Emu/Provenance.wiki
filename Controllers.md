@@ -8,6 +8,12 @@
 [gamevice-ipadmini]: https://www.amazon.com/Controller-Gamepad-Gamevice-Certified-Accessories-Patented/dp/B01MR4VLJW/
 [steam]: https://www.amazon.com/Steam-Controller-SteamOS/dp/B016KBVBCS/
 [steam-BLE-firmware]: https://support.steampowered.com/kb_article.php?ref=7728-QESJ-4420
+[hori]: https://www.amazon.com/HORI-HORIPAD-ULTIMATE-Wireless-Controller/dp/B06Y2512L8/
+[8bitdo-n30]: https://www.amazon.com/Wireless-Controller-bluetooth-Android-windows/dp/B01N4M9LQY/
+[8bitdo-f30]: https://www.amazon.com/FC30-Game-Controller-PC-Mac-Linux/dp/B00FEEGZVU/
+[8bitdo-sn30pro]: https://www.amazon.com/d/Joysticks/8Bitdo-Wireless-Bluetooth-Controller-Joystick/B077ZYB4XW/
+[8bitdo-sf30pro]: https://www.amazon.com/Wireless-Bluetooth-Controller-Classic-Joystick-Gamepad/dp/B07813L934/
+[8bitdo-legacy-firmware]: http://support.8bitdo.com/
 
 <!------------------------------>
 
@@ -20,8 +26,6 @@ ROUGH DRAFT : WIP
   - Steam Controller
   - iCade Controllers
 - **🎮 [ ★ Recommended Controllers](#recommended-controllers)**
-  - iOS (iPhone, iPad)
-  - tvOS (Apple TV 4+)
 - **[Controls](#controls)**
   - [MFi Controls](#controls)
   - iCade Controls  ·  *(coming later…)*
@@ -41,7 +45,7 @@ Certified MFi Controllers are the standard complying to Apple's Gamepad profile(
 
 [MFi Controls](#controls)
 
-## Steam Controller
+## Steam Controller (pseudo MFi)
 Valve's Steam Controller uses its own protocol different from MFi, and not a virtual keyboard hack like iCade types, but we can conform it to the MFi Extended Gamepad protocol and still obtain input from the extra buttons as a sort of MFi hybrid, however limited to use only within the app (cannot navigate the system such as MFi can do with tvOS).
 <br><sub>⚠️&nbsp; Currently, Steam Controller will not reconnect automatically, requiring app relaunch.</sub>
 
@@ -68,45 +72,24 @@ Currently, ▶︎ (Back) / Select  and ◀︎ (Forward) / Start will work with P
 Before MFi, there were various controllers using non-standardized virtual keyboard hacks to get gamepad input. Because of this they are not as fluid or as granular as you can get from MFi or a Steam controller as they are using key mappings and not variable numerical data (as would be needed for thumbstick coordinates and trigger sensitivity, etc… however they tend to have more buttons available. Another other drawback is that you cannot use two iCades simultaneously, as Apple only allows one 'keyboard' connected at a time…
 <br><sub>⚠️&nbsp; iCade and MFi cannot currently be combined without bugs…</sub>
 
-iCade Controllers Supported:
-- 8bitdo N30 / 8bitdo F30
-- 8bitdo SN30Pro / 8bitdo SF30 Pro
-- 8bitdo Zero
-- *List incomplete…*
 
-
-Recommended Controllers
+Controllers (Rated)
 -----------------------
 
-| Controller                 | iPhone | iPad | Apple TV | Type | Profile | Rating |
-|----------------------------|---|---|---|---|---|----|
-| GameVice: iPhone           | ● |   |   | MFi | Extended | ●●●◐○ |
-| GameVice: iPad             |   | ● |   | MFi | Extended | ????? |
-| SteelSeries Nimbus         | ○ | ● | ● | MFi | Extended | ●●●●◐ |
-| SteelSeries Nimbus + Clamp | ● | ○ |   | MFi | Extended | ●●●●◐ |
-| Steam Controller           | ○ | ● | ● | MFi | Extended+ | ●●●●◐ |
-| Horipad                    | ○ | ● | ● | MFi | Extended | ●●◐○○ |
+| Controller                                      | iPhone | iPad | Apple TV | Type | Profile | Rating |
+|--------------------------------------------------------------|---|---|---|-------|-----------|-------|
+| [GameVice: iPhone][gamevice-iphone]                          | ● |   |   | MFi   | Extended  | ●●●◐○ |
+| [GameVice: iPad Pro 12.9"][gamevice-ipadpro]                 |   | ● |   | MFi   | Extended  | ●●●◐○ |
+| [GameVice: iPad Mini][gamevice-ipadmini]                     | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
+| [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]         | ● | ○ |   | MFi   | Extended  | ●●●●◐ |
+| [Steam Controller][steam]                                    | ○ | ● | ● | pMFi  | Extended+ | ●●●●◐ |
+| [Horipad Ultimate][hori]                                     | ○ | ● | ● | MFi   | Extended  | ●●●○○ |
+| [8bitdo N30][8bitdo-N30] / [F30][8bitdo-F30]*                | ○ | ● | ● | iCade | Standard  | ●●◐○○ |
+| [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]* | ○ | ● | ● | iCade | Extended+ | ●●●○○ |
+| [8bitdo Zero][8bitdo-zero]                                   | ○ | ● | ● | iCade | Standard  | ●●○○○ |
 
-
-### MFi Controllers
-
-#### iOS
-- Form-fitting : 
-  - [GameVice: iPhone][gamevice-iphone]
-  - [GameVice: iPad Pro 12.9"][gamevice-ipadpro]
-  - [GameVice: iPad Mini][gamevice-ipadmini]
-  - [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]
-- Standalone: 
-  - [SteelSeries Nimbus][nimbus]
-
-#### tvOS
-- [SteelSeries Nimbus][nimbus]
-
-### Steam Controller
- - [Steam Controller][steam]
-
-### iCade Controllers
-(coming…)
+<sub>• Many of the retro 8bitdo devices are discontinued, but can still be obtained. </sub><br>
+<sup>* 8bitdo devices require [legacy firmware][8bitdo-legacy-firmware] to work with iOS. </sup><br>
 
 —later adding specific pros cons, retro nostalgia recommendations (8bitdo, etc)…
 
