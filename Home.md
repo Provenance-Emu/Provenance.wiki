@@ -11,6 +11,7 @@
 [troubleshooting]: https://github.com/Provenance-Emu/Provenance/wiki/Troubleshooting
 [faq]: https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions
 [controls]: https://bit.ly/2LDZNzI
+[controllers]: https://github.com/Provenance-Emu/Provenance/wiki/Controllers
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
 
@@ -44,7 +45,7 @@ Before posting new issues, we ask you to please read up on [Issues Usage][issues
 ## <br> Help
 ### [Troubleshooting][troubleshooting]
 ### [Frequently Asked Questions][faq]
-### [Controls][controls] <sub><sup><sub>(comments enabled)</sub></sup></sub><br>
+### [Controllers & Controls][controllers]
 
 ## <br> About Development
 **[Issues Usage][issues-usage]**  &nbsp;|&nbsp;  **[Release Roadmap][releases-roadmap]**
