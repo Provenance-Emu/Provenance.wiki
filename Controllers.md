@@ -14,12 +14,9 @@
 [8bitdo-sn30pro]: https://www.amazon.com/d/Joysticks/8Bitdo-Wireless-Bluetooth-Controller-Joystick/B077ZYB4XW/
 [8bitdo-sf30pro]: https://www.amazon.com/Wireless-Bluetooth-Controller-Classic-Joystick-Gamepad/dp/B07813L934/
 [8bitdo-legacy-firmware]: http://support.8bitdo.com/
+[8bitdo-zero]: https://www.amazon.com/8BITDO-Wireless-Controller-Android-Windows/dp/B0156IC8M8/
 
 <!------------------------------>
-
-```
-ROUGH DRAFT : WIP
-```
 
 - **🎮 [ ✔︎ Controller Types](#controller-types)**
   - MFi Controllers
