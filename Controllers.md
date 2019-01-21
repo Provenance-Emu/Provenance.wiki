@@ -99,7 +99,7 @@ Controllers
 | [8bitdo N30][8bitdo-N30] / [F30][8bitdo-F30]*                | ○ | ● | ● | iCade | Standard+ | ●●◐○○ |
 | [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]* | ○ | ● | ● | iCade | Extended+ | ●●●◐○ |
 | [8bitdo Zero][8bitdo-zero]                                   | ○ | ● | ● | iCade | Standard+ | ●●○○○ |
-| [Logitech Powershell][logitech-powershell] <sup><sub>(5/5s/SE only)</sub></sub> |○|||iCade|Standard|●◐○○○|
+| [Logitech Powershell][logitech-powershell]<sup><sub>(5/5s/SE only)</sub></sub> |○|||iCade|Standard|●◐○○○|
 
 <sub>• Many of the retro 8bitdo devices are discontinued, but can still be obtained. </sub><br>
 <sup>* 8bitdo devices require [legacy firmware][8bitdo-legacy-firmware] to work with iOS. </sup><br>
