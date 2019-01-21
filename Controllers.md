@@ -35,7 +35,9 @@ Controller Types
 ----------------
 
 ### MFi Controllers
-Certified MFi Controllers are the standard complying to Apple's Gamepad profile(s). They are the easiest and most compatible controllers to use not just for Provenance, but iOS and tvOS in general. However, due to Apple's shortsightedness, they lack a few buttons to be equivalent to any modern gaming standard (PS4, Xbox, etc…), leaving out Select, Start, L3, R3 for instance, made accessible in Provenance via: 
+Certified MFi Controllers are the standard complying to Apple's Gamepad profile(s). They are the easiest and most compatible controllers to use not just for Provenance, but iOS and tvOS in general. 
+
+However, due to Apple's shortsightedness, they lack a few buttons to be equivalent to any modern gaming standard (PS4, Xbox, etc…), leaving out Select, Start, L3, R3 for instance, made accessible in Provenance in various ways: 
 
 1. For pre-PSX Systems: systems without Trigger buttons): Using L2, R2 (Select, Start)
 2. For PSX, N64, and on… 
@@ -69,8 +71,8 @@ Currently, ◀︎ (Back) / Select  and  ▶︎ (Forward) / Start will work with 
 - [MFi] [Controls](#controls)
 
 ### iCade Controllers
-Before MFi, there were various controllers using non-standardized virtual keyboard hacks to get gamepad input. Because of this they are not as fluid or as granular as you can get from MFi or a Steam controller as they are using key mappings and not variable numerical data (as would be needed for thumbstick coordinates and trigger sensitivity, etc… however they tend to have more buttons available. Another drawback is that you cannot use two iCades simultaneously, as Apple only allows one 'keyboard' connected at a time…
-<br><sub>⚠️&nbsp; iCade and MFi cannot currently be combined without bugs…</sub>
+Before MFi, there were various controllers using non-standardized virtual keyboard hacks to get gamepad input. Because of this they are not as fluid or as granular as you can get from MFi or a Steam controller as they are using key mappings and not variable numerical data (as would be needed for thumbstick coordinates and trigger sensitivity, etc…), however they tend to have more buttons available. Another drawback is that you cannot use two iCades simultaneously, as Apple only allows one 'keyboard' connected at a time…
+<br><sub>⚠️&nbsp; iCade and MFi cannot be combined without bugs, atm…</sub>
 
 - *iCade control maps coming later…*
 
