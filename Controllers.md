@@ -15,19 +15,23 @@
 [8bitdo-sf30pro]: https://www.amazon.com/Wireless-Bluetooth-Controller-Classic-Joystick-Gamepad/dp/B07813L934/
 [8bitdo-legacy-firmware]: http://support.8bitdo.com/
 [8bitdo-zero]: https://www.amazon.com/8BITDO-Wireless-Controller-Android-Windows/dp/B0156IC8M8/
+[logitech-powershell]: https://www.amazon.com/Logitech-PowerShell-Controller-Battery-Generation/dp/B00FHREO8K/
 
 <!------------------------------>
 
-- **🎮 [ ✔︎ Controller Types](#controller-types)**
+- **🎮 [ ✔︎ Controller Formats](#controller-formats)**
   - MFi Controllers
   - Steam Controller
   - iCade Controllers
+- **🎮 [Controller Types](#controller-types)**
+  - Form-fitting
+  - Standalone
 - **🎮 [ ★ Controllers](#Controllers)** · Supported, Classified & Rated
 - **[Controls](#controls)**
   - [MFi Controls](#controls)
   - iCade Controls  ·  *(coming later…)*
 
-Controller Types
+Controller Formats
 ----------------
 
 ## MFi Controllers
@@ -71,10 +75,19 @@ Before MFi, there were various controllers using non-standardized virtual keyboa
 
 - *iCade control maps coming later…*
 
+Controller Types
+----------------
+
+## Form-fitting
+Form fitting controllers attach to your devices, in either a PSP sort of way (GameVice) or with a clamp that mounts the device above the controller. Some are powered by the device, others self-powered via battery and connect over bluetooth. Great for iPhone. Decent for iPads. Generally useless for Apple TV, unless you have a bluetooth device with remove-able or collapse-able clamp.
+
+## Standalone
+Standalone controllers are familiar to that of Playstation or Xbox. Recommended for iPads, and the absolute for Apple TV.
+
 Controllers
 -----------
 
-| Controller                                      | iPhone | iPad | Apple TV | Type | Profile | Rating |
+| Controller                                           | iPhone | iPad | aTV | Type | Profile | Rating |
 |--------------------------------------------------------------|---|---|---|-------|-----------|-------|
 | [GameVice: iPhone][gamevice-iphone]                          | ● |   |   | MFi   | Extended  | ●●●●○ |
 | [GameVice: iPad Pro 12.9"][gamevice-ipadpro]                 |   | ● |   | MFi   | Extended  | ●●●○○ |
@@ -83,9 +96,10 @@ Controllers
 | [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]         | ● | ○ | ○ | MFi   | Extended  | ●●●●◐ |
 | [Steam Controller][steam]                                    | ○ | ● | ● | pMFi  | Extended+ | ●●●●◐ |
 | [Horipad Ultimate][hori]                                     | ○ | ● | ● | MFi   | Extended  | ●●●○○ |
-| [8bitdo N30][8bitdo-N30] / [F30][8bitdo-F30]*                | ○ | ● | ● | iCade | Standard  | ●●◐○○ |
+| [8bitdo N30][8bitdo-N30] / [F30][8bitdo-F30]*                | ○ | ● | ● | iCade | Standard+ | ●●◐○○ |
 | [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]* | ○ | ● | ● | iCade | Extended+ | ●●●◐○ |
-| [8bitdo Zero][8bitdo-zero]                                   | ○ | ● | ● | iCade | Standard  | ●●○○○ |
+| [8bitdo Zero][8bitdo-zero]                                   | ○ | ● | ● | iCade | Standard+ | ●●○○○ |
+| [Logitech Powershell][logitech-powershell] <sup><sub>(5/5s/SE only)</sub></sub> |○|||iCade|Standard|●◐○○○|
 
 <sub>• Many of the retro 8bitdo devices are discontinued, but can still be obtained. </sub><br>
 <sup>* 8bitdo devices require [legacy firmware][8bitdo-legacy-firmware] to work with iOS. </sup><br>
