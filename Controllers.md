@@ -72,7 +72,6 @@ iCade Controllers Supported:
 - 8bitdo N30 / 8bitdo F30
 - 8bitdo SN30Pro / 8bitdo SF30 Pro
 - 8bitdo Zero
-- Horipad
 - *List incomplete…*
 
 
@@ -85,7 +84,8 @@ Recommended Controllers
 | GameVice: iPad             |   | ● |   | MFi | Extended | ????? |
 | SteelSeries Nimbus         | ○ | ● | ● | MFi | Extended | ●●●●◐ |
 | SteelSeries Nimbus + Clamp | ● | ○ |   | MFi | Extended | ●●●●◐ |
-| Steam Controller           | ○ | ● | ● | MFi | Extended+ | ????? |
+| Steam Controller           | ○ | ● | ● | MFi | Extended+ | ●●●●◐ |
+| Horipad                    | ○ | ● | ● | MFi | Extended | ●●◐○○ |
 
 
 ### MFi Controllers
