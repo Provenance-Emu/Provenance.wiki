@@ -19,14 +19,14 @@
 
 <!------------------------------>
 
-- **🎮 [ ✔︎ Controller Formats](#controller-formats)**
+- **🎮 [Controller Formats](#controller-formats)**
   - MFi Controllers
   - Steam Controller
   - iCade Controllers
 - **🎮 [Controller Types](#controller-types)**
   - Form-fitting
   - Standalone
-- **🎮 [ ★ Controllers](#Controllers)** · Supported, Classified & Rated
+- **🎮 [Controllers](#Controllers)** · Supported, Classified & Rated
 - **[Controls](#controls)**
   - [MFi Controls](#controls)
   - iCade Controls  ·  *(coming later…)*
@@ -35,11 +35,10 @@ Controller Formats
 ----------------
 
 ### MFi Controllers
-Certified MFi Controllers are the standard complying to Apple's Gamepad profile(s). They are the easiest and most compatible controllers to use not just for Provenance, but iOS and tvOS in general. However, due to Apple's shortsightedness, they lack a few buttons to be equivalent to any modern gaming standard (PS4, Xbox, etc…), leaving out Select, Start, L3, R3 for instance: 
+Certified MFi Controllers are the standard complying to Apple's Gamepad profile(s). They are the easiest and most compatible controllers to use not just for Provenance, but iOS and tvOS in general. However, due to Apple's shortsightedness, they lack a few buttons to be equivalent to any modern gaming standard (PS4, Xbox, etc…), leaving out Select, Start, L3, R3 for instance, made accessible in Provenance via: 
 
-
-1. pre-PSX Systems (systems without Trigger buttons): Using L2, R2 (Select, Start)
-2. PSX, N64, and on… 
+1. For pre-PSX Systems: systems without Trigger buttons): Using L2, R2 (Select, Start)
+2. For PSX, N64, and on… 
     1. MFi+ Combos
     2. Pause Menu
 4. (iOS only) Select/Start Always On-Screen *Beta, not all systems supported*
@@ -60,7 +59,7 @@ Valve's Steam Controller uses its own protocol different from MFi, and not a vir
 
 ```
 L-Pad Toggle = ◉ L-Pad Click + ◀︎ (Back)
-R-Pad Toggle = ◉ R-Pad Click + ▶︎  (Forward)
+R-Pad Toggle = ◉ R-Pad Click + ▶︎ (Forward)
 Stick Toggle = ◉ Stick Click + ◀︎ (Back)
 ```
 
