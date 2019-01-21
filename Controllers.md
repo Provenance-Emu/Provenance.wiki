@@ -42,6 +42,7 @@ Certified MFi Controllers are the standard complying to Apple's Gamepad profile(
 
 ## Steam Controller
 Valve's Steam Controller uses its own protocol different from MFi, and not a virtual keyboard hack like iCade types, but we can conform it to the MFi Exented Gamepad protocol and still reach the extra buttons; an MFi hybrid however limited to use only within the app (cannot navigate the system such as MFi can do with tvOS).
+<br><sub>⚠️&nbsp; Currently, If disconnected or idles out, Steam Controller will not reconnect automatically. You will need relaunch provenance once it is turned on / paired to iOS.</sub>
 
 ```
 L-Pad Toggle = ◉ L-Pad Click + ▶︎ (Back)
