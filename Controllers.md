@@ -61,7 +61,7 @@ Valve's Steam Controller uses its own protocol different from MFi, and not a vir
 ```
 L-Pad Toggle = ◉ L-Pad Click + ▶︎ (Back)
 R-Pad Toggle = ◉ R-Pad Click + ◀︎ (Forward)
-Stick Toggle = ◉ Stick Click + ◀︎ (Forward)
+Stick Toggle = ◉ Stick Click + ◀︎ (Back)
 ```
 
 Currently, ▶︎ (Back) / Select  and ◀︎ (Forward) / Start will work with PSX, and N64 via MFi+ (full support coming later…)
