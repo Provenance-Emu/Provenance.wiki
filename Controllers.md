@@ -94,8 +94,7 @@ Controllers
 -----------
 
 
-| Key: ● = **Supported/Ideal** &nbsp;&nbsp;&vert;&nbsp;&nbsp; ○ = Supported/Not Ideal &nbsp;&nbsp;&vert;&nbsp;&nbsp; _ *Unsupported* |
-|---|
+**Key**: &nbsp;&nbsp;● = Supported / Recommended Usage &nbsp;&nbsp;&vert;&nbsp;&nbsp; ○ = Supported, Not Recommended Usage
 
 | Controller                                            | iPhone | iPad | aTV | Type | Profile | Rating |
 |---------------------------------------------------------------|---|---|---|-------|-----------|-------|
