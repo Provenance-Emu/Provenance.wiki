@@ -102,7 +102,7 @@ Controllers
 | [GameVice: iPad Pro 12.9"][gamevice-ipadpro]                  |   | ● |   | MFi   | Extended  | ●●●○○ |
 | [GameVice: iPad Mini][gamevice-ipadmini]                      |   | ● |   | MFi   | Extended  | ●●●◐○ |
 | [SteelSeries Nimbus][nimbus]                                  | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
-| [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]          | ● | ○ | ○ | MFi   | Extended  | ●●●●◐ |
+| [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]          | ● | ● | ● | MFi   | Extended  | ●●●●◐ |
 | [Rotor Riot][rotor-riot]                                      | ● | ● | ● | MFi   | Extended  | ●●●●◐ |
 | [Steam Controller][steam]                                     | ○ | ● | ● | pMFi  | Extended+ | ●●●●◐ |
 | [SteelSeries Stratus XL: iOS][stratus-xl-ios]                 | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
