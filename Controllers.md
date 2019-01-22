@@ -16,6 +16,11 @@
 [8bitdo-legacy-firmware]: http://support.8bitdo.com/
 [8bitdo-zero]: https://www.amazon.com/8BITDO-Wireless-Controller-Android-Windows/dp/B0156IC8M8/
 [logitech-powershell]: https://www.amazon.com/Logitech-PowerShell-Controller-Battery-Generation/dp/B00FHREO8K/
+[stratus-xl]: https://www.amazon.com/SteelSeries-Stratus-Bluetooth-Wireless-Controller/dp/B015WKY3IM/
+[stratus-xl-ios]: https://www.amazon.com/SteelSeries-Bluetooth-Wireless-Controller-69026/dp/B00QTSR5GO/
+[mocute-054]: https://www.amazon.com/MOCUTE-054-Controller-Telescopic-Huawei-oppo-vivo/dp/B07D35D2QN/
+[mocute-050]: https://www.amazon.com/MOCUTE-Wireless-Joystick-Gamepad-Controller/dp/B072WQNJTT/
+[rotor-riot]: https://www.amazon.com/Rotor-Riot-Certified-Controller-Compatible/dp/B07J1J7D6Z/
 
 <!------------------------------>
 
@@ -88,19 +93,28 @@ Standalone controllers are familiar to that of Playstation or Xbox. Recommended 
 Controllers
 -----------
 
-| Controller                                           | iPhone | iPad | aTV | Type | Profile | Rating |
-|--------------------------------------------------------------|---|---|---|-------|-----------|-------|
-| [GameVice: iPhone][gamevice-iphone]                          | ● |   |   | MFi   | Extended  | ●●●●○ |
-| [GameVice: iPad Pro 12.9"][gamevice-ipadpro]                 |   | ● |   | MFi   | Extended  | ●●●○○ |
-| [GameVice: iPad Mini][gamevice-ipadmini]                     |   | ● |   | MFi   | Extended  | ●●●◐○ |
-| [SteelSeries Nimbus][nimbus]                                 | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
-| [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]         | ● | ○ | ○ | MFi   | Extended  | ●●●●◐ |
-| [Steam Controller][steam]                                    | ○ | ● | ● | pMFi  | Extended+ | ●●●●◐ |
-| [Horipad Ultimate][hori]                                     | ○ | ● | ● | MFi   | Extended  | ●●●◐○ |
-| [8bitdo N30][8bitdo-N30] / [F30][8bitdo-F30]*                | ○ | ● | ● | iCade | Standard+ | ●●◐○○ |
-| [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]* | ○ | ● | ● | iCade | Extended+ | ●●●◐○ |
-| [8bitdo Zero][8bitdo-zero]                                   | ○ | ● | ● | iCade | Standard+ | ●●○○○ |
+
+| Key: ● = **Supported/Ideal** &nbsp;&nbsp;&vert;&nbsp;&nbsp; ○ = Supported/Not Ideal &nbsp;&nbsp;&vert;&nbsp;&nbsp; _ *Unsupported* |
+|---|
+
+| Controller                                            | iPhone | iPad | aTV | Type | Profile | Rating |
+|---------------------------------------------------------------|---|---|---|-------|-----------|-------|
+| [GameVice: iPhone][gamevice-iphone]                           | ● |   |   | MFi   | Extended  | ●●●●○ |
+| [GameVice: iPad Pro 12.9"][gamevice-ipadpro]                  |   | ● |   | MFi   | Extended  | ●●●○○ |
+| [GameVice: iPad Mini][gamevice-ipadmini]                      |   | ● |   | MFi   | Extended  | ●●●◐○ |
+| [SteelSeries Nimbus][nimbus]                                  | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
+| [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]          | ● | ○ | ○ | MFi   | Extended  | ●●●●◐ |
+| [Rotor Riot][rotor-riot]                                      | ● | ○ | ○ | MFi   | Extended  | ●●●●◐ |
+| [Steam Controller][steam]                                     | ○ | ● | ● | pMFi  | Extended+ | ●●●●◐ |
+| [SteelSeries Stratus XL: iOS][stratus-xl-ios]                 | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
+| [SteelSeries Stratus XL][stratus-xl]                          | ○ | ● | ● | iCade | Extended+ | ●●●◐○ |
+| [Horipad Ultimate][hori]                                      | ○ | ● | ● | MFi   | Extended  | ●●●◐○ |
+| [8bitdo N30][8bitdo-N30] / [F30][8bitdo-F30]*                 | ○ | ● | ● | iCade | Standard+ | ●●◐○○ |
+| [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]*  | ○ | ● | ● | iCade | Extended+ | ●●●◐○ |
+| [Mocute 054][mocute-054], [050][mocute-050]                    | ○ | ● | ● | iCade | Extended+ | ●●○○○ |
+| [8bitdo Zero][8bitdo-zero]                                    | ○ | ● | ● | iCade | Standard+ | ●●○○○ |
 | [Logitech Powershell][logitech-powershell]<sup><sub>(5/5s/SE only)</sub></sub> |○|||MFi|Standard|●◐○○○|
+
 
 <sub>• Many of the retro 8bitdo devices are discontinued, but can still be obtained. </sub><br>
 <sup>* 8bitdo devices require [legacy firmware][8bitdo-legacy-firmware] to work with iOS. </sup><br>
