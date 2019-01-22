@@ -118,7 +118,7 @@ Controllers
 <sub>• Many of the retro 8bitdo devices are discontinued, but can still be obtained. </sub><br>
 <sup>* 8bitdo devices require [legacy firmware][8bitdo-legacy-firmware] to work with iOS. </sup><br>
 
-—later adding specific controller reviews, pros/cons, retro-nostalgia recommendations (8bitdo, etc)…
+⭐️Later adding specific controller reviews, pros/cons, retro-nostalgia recommendations…
 
 Controls
 --------
