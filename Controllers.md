@@ -25,15 +25,15 @@
 
 <!------------------------------>
 
-- **🎮 [Controller Types](#controller-types)**
+- **🖲 [Controller Types](#controller-types)**
   - MFi Controllers
   - Steam Controller
   - iCade Controllers
-- **🎮 [Controller Forms](#controller-forms)**
+- **🕹 [Controller Forms](#controller-forms)**
   - Form-fitting
   - Standalone
 - **🎮 [Controllers](#Controllers)** · Supported, Classified & Rated
-- **[Controls](#controls)**
+- **🎛  [Controls](#controls)**
   - [MFi Controls](#controls)
   - iCade Controls  ·  *(coming later…)*
 
