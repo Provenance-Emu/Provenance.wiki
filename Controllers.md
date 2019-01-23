@@ -21,10 +21,10 @@
 [8bitdo-f-n30pro-clamp2]:https://www.amazon.com/Gam3Gear-Xtander-Wireless-NES30-Pro-Controller/
 [8bitdo-sn30]: https://www.amazon.com/8bitdo-Wireless-Bluetooth-Controller-Joystick/dp/B014QP2H1E/
 [8bitdo-sf30]: https://www.amazon.com/8Bitdo-SF30-Controller-Windows-macOS-Android/dp/B0748S3GXG/
-[8bitdo-sn-sf30-clamp]: https://www.amazon.com/8Bitdo-Xstander-Holder-SFC30-SNES30/dp/B017SFNW0E/
+[8bitdo-sf-sn30-clamp]: https://www.amazon.com/8Bitdo-Xstander-Holder-SFC30-SNES30/dp/B017SFNW0E/
 [8bitdo-sn30pro]: https://www.amazon.com/d/Joysticks/8Bitdo-Wireless-Bluetooth-Controller-Joystick/B077ZYB4XW/
 [8bitdo-sf30pro]: https://www.amazon.com/Wireless-Bluetooth-Controller-Classic-Joystick-Gamepad/dp/B07813L934/
-[8bitdo-sn-sf30pro-clamp]: https://www.amazon.com/XFUNY-Bracket-8Bitdo-Handgrip-Telescopic/dp/B078TWMQFM/
+[8bitdo-sf-sn30pro-clamp]: https://www.amazon.com/XFUNY-Bracket-8Bitdo-Handgrip-Telescopic/dp/B078TWMQFM/
 [8bitdo-legacy-firmware]: http://support.8bitdo.com/
 [8bitdo-zero]: https://www.amazon.com/8BITDO-Wireless-Controller-Android-Windows/dp/B0156IC8M8/
 [logitech-powershell]: https://www.amazon.com/Logitech-PowerShell-Controller-Battery-Generation/dp/B00FHREO8K/
@@ -119,9 +119,9 @@ Controllers
 | [SteelSeries Stratus][stratus]                                | ○ | ● | ● | MFi   | Extended  | ●●●○○ |
 | [Horipad Ultimate][hori]                                      | ○ | ● | ● | MFi   | Extended  | ●●●◐○ |
 | [8bitdo N30][8bitdo-N30] / [F30][8bitdo-F30]*                 | ○ | ● | ● | iCade | Standard+ | ●●◐○○ |
-| [8bitdo N30][8bitdo-N30Pro] / [F30Pro][8bitdo-F30]*  + [clamp A][8bitdo-N-F30pro-clamp],[clamp B][8bitdo-N-F30pro-clamp2] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
-| [8bitdo SN30][8bitdo-SN30] / [SF30][8bitdo-SF30]* + [clamp][8bitdo-SN-SF30-clamp] | ● | ● | ● | iCade | Standard+ | ●●◐○○ |
-| [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]* + [clamp][8bitdo-SN-SF30pro-clamp] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
+| [8bitdo N30][8bitdo-N30Pro] / [F30Pro][8bitdo-F30]* + [clamp A][8bitdo-F-N30pro-clamp] , [B][8bitdo-F-N30pro-clamp2] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
+| [8bitdo SN30][8bitdo-SN30] / [SF30][8bitdo-SF30]* + [clamp][8bitdo-SF-SN30-clamp] | ● | ● | ● | iCade | Standard+ | ●●◐○○ |
+| [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]* + [clamp][8bitdo-SF-SN30pro-clamp] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
 | [8bitdo Zero][8bitdo-zero]                                    | ○ | ● | ● | iCade | Standard+ | ●●○○○ |
 | [Mocute 054][mocute-054], [050][mocute-050]                   | ○ | ● | ● | iCade | Extended+ | ●●○○○ |
 | [Logitech Powershell][logitech-powershell] <sup><sub>5/5s/SE-only</sub></sub> |○|||MFi|Standard|●◐○○○|
