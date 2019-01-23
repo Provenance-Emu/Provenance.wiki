@@ -18,6 +18,7 @@
 [8bitdo-n30pro]: https://www.amazon.com/Wireless-Bluetooth-Controller-Classic-Joystick/dp/B018K3Q4KS/
 [8bitdo-f30pro]: https://www.amazon.com/8bitdo-pro-Wireless-Bluetooth-Controller/dp/B018K3Q4JY/
 [8bitdo-f-n30pro-clamp]: https://www.amazon.com/Xtander-Wireless-8Bitdo-Controller-Gamepad/dp/B01N9PWDZ3/
+[8bitdo-f-n30pro-clamp2]:https://www.amazon.com/Gam3Gear-Xtander-Wireless-NES30-Pro-Controller/
 [8bitdo-sn30]: https://www.amazon.com/8bitdo-Wireless-Bluetooth-Controller-Joystick/dp/B014QP2H1E/
 [8bitdo-sf30]: https://www.amazon.com/8Bitdo-SF30-Controller-Windows-macOS-Android/dp/B0748S3GXG/
 [8bitdo-sn-sf30-clamp]: https://www.amazon.com/8Bitdo-Xstander-Holder-SFC30-SNES30/dp/B017SFNW0E/
@@ -118,8 +119,8 @@ Controllers
 | [SteelSeries Stratus][stratus]                                | ○ | ● | ● | MFi   | Extended  | ●●●○○ |
 | [Horipad Ultimate][hori]                                      | ○ | ● | ● | MFi   | Extended  | ●●●◐○ |
 | [8bitdo N30][8bitdo-N30] / [F30][8bitdo-F30]*                 | ○ | ● | ● | iCade | Standard+ | ●●◐○○ |
-| [8bitdo N30][8bitdo-N30Pro] / [F30Pro][8bitdo-F30]*  + [clamp][8bitdo-SN-SF30pro-clamp] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
-| [8bitdo SN30][8bitdo-SN30] / [SF30][8bitdo-SF30]* + [clamp][8bitdo-sn-sf30-clamp] | ● | ● | ● | iCade | Standard+ | ●●◐○○ |
+| [8bitdo N30][8bitdo-N30Pro] / [F30Pro][8bitdo-F30]*  + [clamp A][8bitdo-N-F30pro-clamp],[clamp B][8bitdo-N-F30pro-clamp2] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
+| [8bitdo SN30][8bitdo-SN30] / [SF30][8bitdo-SF30]* + [clamp][8bitdo-SN-SF30-clamp] | ● | ● | ● | iCade | Standard+ | ●●◐○○ |
 | [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]* + [clamp][8bitdo-SN-SF30pro-clamp] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
 | [8bitdo Zero][8bitdo-zero]                                    | ○ | ● | ● | iCade | Standard+ | ●●○○○ |
 | [Mocute 054][mocute-054], [050][mocute-050]                   | ○ | ● | ● | iCade | Extended+ | ●●○○○ |
