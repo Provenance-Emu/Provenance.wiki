@@ -3,6 +3,9 @@
 [controls]: https://bit.ly/2LDZNzI
 [nimbus]: https://www.amazon.com/SteelSeries-Nimbus-Wireless-Gaming-Controller/dp/B01AZC3III/
 [nimbus-clamp]: https://www.amazon.com/TPFOON-Smartphone-Cellphone-Steelseries-Controller/dp/B07DLY5PB4/
+[stratus-xl]: https://www.amazon.com/SteelSeries-Stratus-Bluetooth-Wireless-Controller/dp/B015WKY3IM/
+[stratus-xl-ios]: https://www.amazon.com/SteelSeries-Bluetooth-Wireless-Controller-69026/dp/B00QTSR5GO/
+[stratus]: https://www.amazon.com/SteelSeries-Stratus-Wireless-Gaming-Controller/dp/B00HSB2EZI/
 [gamevice-iphone]: https://www.amazon.com/Gamevice-Controller-Gamepad-iPhone-Certified-Compatible/dp/B077LZJ679/
 [gamevice-ipadpro]: https://www.amazon.com/Gamevice-Controller-Gamepad-12-9-inch-Certified-Accessories/dp/B01MFCXJZD/
 [gamevice-ipadmini]: https://www.amazon.com/Controller-Gamepad-Gamevice-Certified-Accessories-Patented/dp/B01MR4VLJW/
@@ -11,14 +14,19 @@
 [hori]: https://www.amazon.com/HORI-HORIPAD-ULTIMATE-Wireless-Controller/dp/B06Y2512L8/
 [8bitdo-n30]: https://www.amazon.com/Wireless-Controller-bluetooth-Android-windows/dp/B01N4M9LQY/
 [8bitdo-f30]: https://www.amazon.com/FC30-Game-Controller-PC-Mac-Linux/dp/B00FEEGZVU/
+[8bitdo-f-n30-clamp]: http://???
+[8bitdo-n30pro]: https://www.amazon.com/Wireless-Bluetooth-Controller-Classic-Joystick/dp/B018K3Q4KS/
+[8bitdo-f30pro]: https://www.amazon.com/8bitdo-pro-Wireless-Bluetooth-Controller/dp/B018K3Q4JY/
+[8bitdo-f-n30pro-clamp]: https://www.amazon.com/Xtander-Wireless-8Bitdo-Controller-Gamepad/dp/B01N9PWDZ3/
+[8bitdo-sn30]: https://www.amazon.com/8bitdo-Wireless-Bluetooth-Controller-Joystick/dp/B014QP2H1E/
+[8bitdo-sf30]: https://www.amazon.com/8Bitdo-SF30-Controller-Windows-macOS-Android/dp/B0748S3GXG/
+[8bitdo-sn-sf30-clamp]: https://www.amazon.com/8Bitdo-Xstander-Holder-SFC30-SNES30/dp/B017SFNW0E/
 [8bitdo-sn30pro]: https://www.amazon.com/d/Joysticks/8Bitdo-Wireless-Bluetooth-Controller-Joystick/B077ZYB4XW/
 [8bitdo-sf30pro]: https://www.amazon.com/Wireless-Bluetooth-Controller-Classic-Joystick-Gamepad/dp/B07813L934/
+[8bitdo-sn-sf30pro-clamp]: https://www.amazon.com/XFUNY-Bracket-8Bitdo-Handgrip-Telescopic/dp/B078TWMQFM/
 [8bitdo-legacy-firmware]: http://support.8bitdo.com/
 [8bitdo-zero]: https://www.amazon.com/8BITDO-Wireless-Controller-Android-Windows/dp/B0156IC8M8/
 [logitech-powershell]: https://www.amazon.com/Logitech-PowerShell-Controller-Battery-Generation/dp/B00FHREO8K/
-[stratus-xl]: https://www.amazon.com/SteelSeries-Stratus-Bluetooth-Wireless-Controller/dp/B015WKY3IM/
-[stratus-xl-ios]: https://www.amazon.com/SteelSeries-Bluetooth-Wireless-Controller-69026/dp/B00QTSR5GO/
-[stratus]: https://www.amazon.com/SteelSeries-Stratus-Wireless-Gaming-Controller/dp/B00HSB2EZI/
 [mocute-054]: https://www.amazon.com/MOCUTE-054-Controller-Telescopic-Huawei-oppo-vivo/dp/B07D35D2QN/
 [mocute-050]: https://www.amazon.com/MOCUTE-Wireless-Joystick-Gamepad-Controller/dp/B072WQNJTT/
 [rotor-riot]: https://www.amazon.com/Rotor-Riot-Certified-Controller-Compatible/dp/B07J1J7D6Z/
@@ -104,16 +112,17 @@ Controllers
 | [GameVice: iPad Mini][gamevice-ipadmini]                      |   | ● |   | MFi   | Extended  | ●●●◐○ |
 | [Rotor Riot][rotor-riot]                                      | ● | ● | ● | MFi   | Extended  | ●●●●◐ |
 | [Steam Controller][steam]                                     | ○ | ● | ● | pMFi  | Extended+ | ●●●●◐ |
-| [SteelSeries Nimbus][nimbus]                                  | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
 | [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]          | ● | ● | ● | MFi   | Extended  | ●●●●◐ |
 | [SteelSeries Stratus XL: iOS][stratus-xl-ios]                 | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
 | [SteelSeries Stratus XL][stratus-xl]                          | ○ | ● | ● | iCade | Extended+ | ●●●◐○ |
 | [SteelSeries Stratus][stratus]                                | ○ | ● | ● | MFi   | Extended  | ●●●○○ |
 | [Horipad Ultimate][hori]                                      | ○ | ● | ● | MFi   | Extended  | ●●●◐○ |
 | [8bitdo N30][8bitdo-N30] / [F30][8bitdo-F30]*                 | ○ | ● | ● | iCade | Standard+ | ●●◐○○ |
-| [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]*  | ○ | ● | ● | iCade | Extended+ | ●●●◐○ |
-| [Mocute 054][mocute-054], [050][mocute-050]                   | ○ | ● | ● | iCade | Extended+ | ●●○○○ |
+| [8bitdo N30][8bitdo-N30Pro] / [F30Pro][8bitdo-F30]*  + [clamp][8bitdo-SN-SF30pro-clamp] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
+| [8bitdo SN30][8bitdo-SN30] / [SF30][8bitdo-SF30]* + [clamp][8bitdo-sn-sf30-clamp] | ● | ● | ● | iCade | Standard+ | ●●◐○○ |
+| [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]* + [clamp][8bitdo-SN-SF30pro-clamp] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
 | [8bitdo Zero][8bitdo-zero]                                    | ○ | ● | ● | iCade | Standard+ | ●●○○○ |
+| [Mocute 054][mocute-054], [050][mocute-050]                   | ○ | ● | ● | iCade | Extended+ | ●●○○○ |
 | [Logitech Powershell][logitech-powershell]<sup><sub>(5/5s/SE only)</sub></sub> |○|||MFi|Standard|●◐○○○|
 
 
