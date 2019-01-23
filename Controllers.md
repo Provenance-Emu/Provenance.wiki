@@ -123,7 +123,7 @@ Controllers
 | [8bitdo SN30][8bitdo-SN30] / [SF30][8bitdo-SF30]* + [clamp][8bitdo-SF-SN30-clamp] | ● | ● | ● | iCade | Standard+ | ●●◐○○ |
 | [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]* + [clamp][8bitdo-SF-SN30pro-clamp] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
 | [8bitdo Zero][8bitdo-zero]                                    | ○ | ● | ● | iCade | Standard+ | ●●○○○ |
-| [Mocute 054][mocute-054], [050][mocute-050]                   | ○ | ● | ● | iCade | Extended+ | ●●○○○ |
+| [Mocute 054][mocute-054], [050][mocute-050]                   | ● | ● | ● | iCade | Extended+ | ●●○○○ |
 | [Logitech Powershell][logitech-powershell] <sup><sub>5/5s/SE-only</sub></sub> |○|||MFi|Standard|●◐○○○|
 
 
