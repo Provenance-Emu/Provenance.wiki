@@ -31,6 +31,9 @@
 [mocute-054]: https://www.amazon.com/MOCUTE-054-Controller-Telescopic-Huawei-oppo-vivo/dp/B07D35D2QN/
 [mocute-050]: https://www.amazon.com/MOCUTE-Wireless-Joystick-Gamepad-Controller/dp/B072WQNJTT/
 [rotor-riot]: https://www.amazon.com/Rotor-Riot-Certified-Controller-Compatible/dp/B07J1J7D6Z/
+[moga-ace]: https://www.amazon.com/PowerA-MOGA-Ace-Power-Electronic-Games/dp/B00H01EXM8/
+[moga-rebel]: https://www.amazon.com/MOGA-Rebel-Premium-iOS-Gaming-Controller/dp/B00PG0C85Y
+[pxn-6603]
 
 <!------------------------------>
 
@@ -100,6 +103,12 @@ Form fitting controllers attach to your devices, in either a PSP sort of way (Ga
 ### Standalone
 Standalone controllers are familiar to that of Playstation or Xbox. Recommended for iPads, and the absolute for Apple TV.
 
+Profiles
+--------
+
+
+
+
 Controllers
 -----------
 
@@ -111,26 +120,28 @@ Controllers
 | [GameVice: iPhone][gamevice-iphone]                           | ● |   |   | MFi   | Extended  | ●●●●○ |
 | [GameVice: iPad Pro 12.9"][gamevice-ipadpro]                  |   | ● |   | MFi   | Extended  | ●●●○○ |
 | [GameVice: iPad Mini][gamevice-ipadmini]                      |   | ● |   | MFi   | Extended  | ●●●◐○ |
-| [Rotor Riot][rotor-riot]                                      | ● | ● | ● | MFi   | Extended  | ●●●●◐ |
+| [Rotor Riot][rotor-riot]                                      | ● | ● | ● | MFi   | Extended2 | ●●●●◐ |
 | [Steam Controller][steam]                                     | ○ | ● | ● | pMFi  | Extended+ | ●●●●◐ |
 | [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]          | ● | ● | ● | MFi   | Extended  | ●●●●◐ |
 | [SteelSeries Stratus XL: iOS][stratus-xl-ios]                 | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
 | [SteelSeries Stratus XL][stratus-xl]                          | ○ | ● | ● | iCade | Extended+ | ●●●◐○ |
 | [SteelSeries Stratus][stratus]                                | ○ | ● | ● | MFi   | Extended  | ●●●○○ |
 | [Horipad Ultimate][hori]                                      | ○ | ● | ● | MFi   | Extended  | ●●●◐○ |
-| [8bitdo N30][8bitdo-N30] / [F30][8bitdo-F30]*                 | ○ | ● | ● | iCade | Standard+ | ●●◐○○ |
-| [8bitdo SN30][8bitdo-SN30] / [SF30][8bitdo-SF30]* + [clamp][8bitdo-SF-SN30-clamp] | ● | ● | ● | iCade | Standard+ | ●●◐○○ |
-| [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]* + [clamp][8bitdo-SF-SN30pro-clamp] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
+| [8bitdo N30][8bitdo-N30] / [F30][8bitdo-F30]^*                 | ○ | ● | ● | iCade | Standard+ | ●●◐○○ |
+| [8bitdo SN30][8bitdo-SN30] / [SF30][8bitdo-SF30]^* + [clamp][8bitdo-SF-SN30-clamp] | ● | ● | ● | iCade | Standard+ | ●●◐○○ |
+| [8bitdo N30][8bitdo-N30Pro] / [F30Pro][8bitdo-F30]^* + [clamp A][8bitdo-F-N30pro-clamp] , [B][8bitdo-F-N30pro-clamp2] |   |   |   | iCade | Extended+ | ●●●◐○ | 
 | [8bitdo Zero][8bitdo-zero]                                    | ○ | ● | ● | iCade | Standard+ | ●●○○○ |
 | [Mocute 054][mocute-054], [050][mocute-050]                   | ● | ● | ● | iCade | Extended+ | ●●○○○ |
 | [Logitech Powershell][logitech-powershell] <sup><sub>5/5s/SE-only</sub></sub> |○|||MFi|Standard|●◐○○○|
+| [MOGA Ace][moga-ace] <sup><sub>5/5c/5s/SE-only</sub></sub>    | ● |   |   | MFi   | Standard  | ●◐○○○ |
+| [MOGA Rebel][moga-rebel]^                                     | ● | ● | ● | iCade | Extended  | ●●●◐○ |
 
 <!--- Unsupported…
-| [8bitdo N30][8bitdo-N30Pro] / [F30Pro][8bitdo-F30]* + [clamp A][8bitdo-F-N30pro-clamp] , [B][8bitdo-F-N30pro-clamp2] |   |   |   | iCade | Extended+ | ●●●◐○ | 
+| [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]^* + [clamp][8bitdo-SF-SN30pro-clamp] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
 --->
 
-<sub>• Many of the retro 8bitdo devices are discontinued, but can still be obtained. </sub><br>
-<sup>* 8bitdo devices require [legacy firmware][8bitdo-legacy-firmware] to work with iOS. </sup><br>
+<sub>^ Discontinued, some can still be obtained. </sub><br>
+<sup>* Requires [legacy firmware][8bitdo-legacy-firmware] to work with iOS/tvOS.</sup><br>
 
 ⭐️Later adding specific controller reviews, pros/cons, retro-nostalgia recommendations…
 
