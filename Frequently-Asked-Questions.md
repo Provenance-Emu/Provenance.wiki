@@ -21,7 +21,7 @@
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
 [projects]: https://github.com/Provenance-Emu/Provenance/projects
 
-[controllers]: https://github.com/Provenance-Emu/Provenance/wiki/Controllers
+[controllers]: https://github.com/Provenance-Emu/Provenance/wiki/Controllers-&-Controls
 [controls]: https://bit.ly/2LDZNzI
 
 [issues]: https://github.com/Provenance-Emu/Provenance/issues
