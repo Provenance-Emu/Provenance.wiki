@@ -23,6 +23,6 @@
 **[Frequently Asked Questions](https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions)**<br>
 **[Troubleshooting](https://github.com/Provenance-Emu/Provenance/wiki/Troubleshooting)**<br>
 **[Supported Systems](https://github.com/Provenance-Emu/Provenance/wiki/Supported-Systems)**<br>
-**[Controllers & Controls](https://github.com/Provenance-Emu/Provenance/wiki/Controllers)**<br>
+**[Controllers & Controls](https://github.com/Provenance-Emu/Provenance/wiki/Controllers-&-Controls)**<br>
 **[Issues Usage](https://github.com/jasarien/Provenance/wiki/Issues-Usage)**<br>
 **[Release Roadmap](https://github.com/jasarien/Provenance/milestones?direction=asc&sort=title&state=open)**<br>
