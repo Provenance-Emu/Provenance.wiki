@@ -109,7 +109,7 @@ _Before_ posting new issues or asking the team or community, please check these 
 Refer to the [install][installing] wiki.
 
 ## <br><a id="jailbreak"></a>Is jailbreak required?
-No.
+No. (We don't have a Cydia repo, either)
 
 ## <br><a id="install-fail"></a>Why does Provenance not install?
 Make sure you follow _each_ and _every_ step when [Installing][installing]. **Do not** skip anything or make any assumptions. If stuck, refer to [Troubleshooting][installing-troubleshooting]. If still stuck…ask for [help][discord-help] on our Discord.
