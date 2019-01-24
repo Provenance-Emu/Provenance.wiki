@@ -11,7 +11,7 @@
 [troubleshooting]: https://github.com/Provenance-Emu/Provenance/wiki/Troubleshooting
 [faq]: https://github.com/Provenance-Emu/Provenance/wiki/Frequently-Asked-Questions
 [controls]: https://bit.ly/2LDZNzI
-[controllers]: https://github.com/Provenance-Emu/Provenance/wiki/Controllers
+[controllers]: https://github.com/Provenance-Emu/Provenance/wiki/Controllers-&-Controls
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
 
