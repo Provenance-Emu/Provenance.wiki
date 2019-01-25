@@ -123,13 +123,13 @@ Make sure you follow _each_ and _every_ step when [Installing][installing]. **Do
 A full list of currently supported systems can be found on the [Supported Systems][supported-systems] wiki.
 
 ## <a id="controller"></a>Can I use a controller?
-Yes. Controllers using Apple's standard MFi format are 100% supported. Provenance also supports some non-standard iCade-type controllers (8bitdo, etc).
+Yes. Controllers using Apple's standardized MFi format are 100% supported. Provenance also supports some non-standard iCade-type controllers (8bitdo, etc) and Valve's Steam Controller. See [Controllers & Controls][controllers].
 
 ## <a id="controls"></a>What are the controls?
 A full list of mapped controls for MFi gamepad profiles per system can be found in [Controls][controls]. (iCade controller map coming later, if still supported by Apple).
 
 ## <a id="controllers"></a>What controller(s) do you recommend?
-An ongoing list of supported and recommended controllers and reviews can be found in [Controllers][controllers].
+An ongoing list of supported and recommended controllers and reviews can be found in [Controllers & Controls][controllers].
 
 ## <a id="roms"></a>Where can I get ROMs, or BIOS?
 Due to copyright law, we cannot share ROMs or where to obtain them. You are legally allowed to make personal backup copies of your own purchased games for personal use as ROMs. Anything outside of this, you are on your own. 
