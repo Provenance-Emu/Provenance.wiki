@@ -117,7 +117,7 @@ Controllers
 
 | Controller                                            | iPhone | iPad | aTV | Type | Profile | Rating |
 |---------------------------------------------------------------|---|---|---|-------|-----------|-------|
-| [GameVice: iPhone][gamevice-iphone]                           | ● |   |   | MFi   | Extended  | ●●●●○ |
+| [GameVice: iPhone][gamevice-iphone] <sup><sub>XR not supported</sub></sub> |●| | | MFi | Extended |●●●●○|
 | [GameVice: iPad Pro 12.9"][gamevice-ipadpro]                  |   | ● |   | MFi   | Extended  | ●●●○○ |
 | [GameVice: iPad Mini][gamevice-ipadmini]                      |   | ● |   | MFi   | Extended  | ●●●◐○ |
 | [Rotor Riot][rotor-riot]                                      | ● | ● | ● | MFi   | Extended2 | ●●●●◐ |
