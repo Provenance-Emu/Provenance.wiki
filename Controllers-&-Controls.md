@@ -131,14 +131,22 @@ Controllers
 | [8bitdo SN30][8bitdo-SN30] / [SF30][8bitdo-SF30]^* + [clamp][8bitdo-SF-SN30-clamp] | ● | ● | ● | iCade | Standard+ | ●●◐○○ |
 | [8bitdo N30][8bitdo-N30Pro] / [F30Pro][8bitdo-F30]^* + [clamp A][8bitdo-F-N30pro-clamp] , [B][8bitdo-F-N30pro-clamp2] |   |   |   | iCade | Extended+ | ●●●◐○ | 
 | [8bitdo Zero][8bitdo-zero]                                    | ○ | ● | ● | iCade | Standard+ | ●●○○○ |
-| [Mocute 054][mocute-054], [050][mocute-050]                   | ● | ● | ● | iCade | Extended+ | ●●○○○ |
 | [Logitech Powershell][logitech-powershell] <sup><sub>5/5s/SE-only</sub></sub> |○|||MFi|Standard|●◐○○○|
 | [MOGA Ace][moga-ace] <sup><sub>5/5c/5s/SE-only</sub></sub>    | ● |   |   | MFi   | Standard  | ●◐○○○ |
 | [MOGA Rebel][moga-rebel]^                                     | ● | ● | ● | iCade | Extended  | ●●●◐○ |
 
-<!--- Unsupported…
+
+
+
+<!--- Other Controllers… ----------------------------
+
+UNSUPPORTED
+| [Mocute 054][mocute-054], [050][mocute-050]                   | ● | ● | ● | iCade | Extended+ | ●●○○○ |
+
+UNSUPPORTABLE…
 | [8bitdo SN30Pro][8bitdo-SN30Pro] / [F30Pro][8bitdo-SF30Pro]^* + [clamp][8bitdo-SF-SN30pro-clamp] | ● | ● | ● | iCade | Extended+ | ●●●◐○ |
---->
+
+----------------------------------------------------->
 
 <sub>^ Discontinued, some can still be obtained. </sub><br>
 <sup>* Requires [legacy firmware][8bitdo-legacy-firmware] to work with iOS/tvOS.</sup><br>
