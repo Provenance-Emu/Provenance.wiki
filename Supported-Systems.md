@@ -47,5 +47,9 @@
 |              | Neo Geo Pocket Color                                | 3/16 · 1999|
 | Sony         | PlayStation                                         | 12/3 · 1994|
 
+<!--- Beta
+| Sega         | Dreamcast                                           | 11/27 · 1998|
+--->
+
 For system requirements, refer to [BIOS Requirements][bios-requirements].<br>
 For supported file formats, refer to [Formatting ROMs][formatting-roms].
