@@ -59,7 +59,7 @@
 |              | [PC Engine Super CD-ROM² System / TurboGrafx-CD][wiki-pcecd]     | 12/4 · 1988|
 |              | [PC Engine SuperGrafx][wiki-pcesg]                               | 12/8 · 1989|
 |              | [PC-FX][wiki-pcfx]                                               | 12/23 · 1994|
-| Nintendo     | [Nintendo Entertainment System / Famicom][wiki-fc]               | 7/15 · 1983|
+| Nintendo     | [Nintendo Entertainment System / Famicom / Comboy][wiki-fc]      | 7/15 · 1983|
 |              | [Famicom Disk System][wiki-fds]                                  | 2/21 · 1986|
 |              | [Game Boy][wiki-gb]                                              | 4/21 · 1989|
 |              | [Super Nintendo Entertainment System / Super Famicom][wiki-sfc]  | 11/21 · 1990|
