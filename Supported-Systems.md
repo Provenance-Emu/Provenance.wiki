@@ -23,7 +23,7 @@
 |              | Jaguar <sup><sub>**v1.5+ *only***</sub></sup>       | 11/23 · 1993|
 | Bandai       | WonderSwan                                          | 3/4 · 1999|
 |              | WonderSwan Color                                    | 12/9 · 2000|
-| NEC          | PC Engine / TurboGrafx-16                           | 10/30 · 1987|
+| NEC          | PC Engine / TurboGrafx-16 Entertainment SuperSystem | 10/30 · 1987|
 |              | PC Engine Super CD-ROM² System / TurboGrafx-CD      | 12/4 · 1988|
 |              | PC Engine SuperGrafx                                | 12/8 · 1989|
 |              | PC-FX                                               | 12/23 · 1994|
