@@ -48,9 +48,9 @@
 
 | Manufacturer | System                                                           | Released  |
 |--------------|------------------------------------------------------------------|-----------|
-| Atari        | [2600][wiki-a26]                                                 | 9/11 · 1977|
-|              | [5200][wiki-a52]                                                 | 11/ · 1982|
-|              | [7800][wiki-a78]                                                 | 5/ · 1986|
+| Atari        | [2600 / Video Computer System][wiki-a26]                   | 9/11 · 1977|
+|              | [5200 / SuperSystem][wiki-a52]                                                 | 11/ · 1982|
+|              | [7800 / ProSystem][wiki-a78]                                                 | 5/ · 1986|
 |              | [Lynx][wiki-lynx]                                                | 9/1 · 1989|
 |              | [Jaguar][wiki-jag] <sup><sub>**v1.5+ *only***</sub></sup>        | 11/23 · 1993|
 | Bandai       | [WonderSwan][wiki-ws]                                            | 3/4 · 1999|
@@ -72,7 +72,7 @@
 |              | [Master System][wiki-sms]                                        | 10/20 · 1985|
 |              | [Genesis / Mega Drive][wiki-md]                                  | 10/29 · 1988|
 |              | [Game Gear][wiki-gg]                                             | 10/6 · 1990|
-|              | [Sega CD / Mega-CD][wiki-mcd]                                     | 12/12 · 1991|
+|              | [CD / Mega-CD][wiki-mcd]                                     | 12/12 · 1991|
 |              | [32X][wiki-32X]                                                  | 11/21 · 1994 |
 |              | [Saturn][wiki-ss] <sup><sub>**v1.5+ *only***</sub></sup> ([Compatibility List][saturn-compatibility-list])      | 11/22 · 1994 |
 | SNK          | [Neo Geo Pocket][wiki-ngp]                                      | 10/28 · 1998|
