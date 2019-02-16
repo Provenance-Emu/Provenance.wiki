@@ -225,15 +225,14 @@ Archiving
 ### <a id="archiving-mac"></a>Mac
 
 #### <a id="archiving-mac-requirements"></a>Requirements:
-- [The Unarchiver][unarchiver]
 - [Keka][archiver]
 
 #
 
 #### <a id="archiving-mac-setup"></a>Setup
-1. Set your default app unarchiving (`.zip`, `.7z`, `.rar`, etc…) to The Unarchiver:
+1. Set your default app unarchiving (`.zip`, `.7z`, `.rar`, etc…) to Keka:
    1. Select a single archive per filetype and File→Get Info (`⌘I`)
-   2. Change `Open with:` to The Unarchiver and hit `Change All…`.
+   2. Change `Open with:` to Keka and hit `Change All…`.
 2. Open Keka and select `.7z` and the following settings: 
    - [x] Solid archive  
    - [x] Exclude Mac resource forks
