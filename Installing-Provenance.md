@@ -85,7 +85,7 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
         ![appleid-2factor-generate]
     2. Enter your App-Specific Password in Cydia Impactor, verbatim.
 9. On device: Go to `Settings` → `General` → `Profiles & Device Management`, tap on your certificate and then `Trust`
-9. _Done._ (If using a free developer account, repeat from Step 5 after it expires in 7 days)
+9. _Done._ (If using a free developer account, repeat from Step 4 after it expires in 7 days)
 
 <sub>♿️&nbsp; _<u>Free</u>_ [Apple Developer][free-apple-developer-account] account _**required**_ at a minimum.</sub><br>
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not supported***.</sub><br> 
