@@ -168,7 +168,7 @@ Could be any number of the following reasons:
 2. You might be attempting to load a ROM for an unsupported system. Check [Supported Systems][supported-systems].
 3. Your ROMs might not be using a supported extension or file format (such as `.bin` for Atari or Sega systems). Refer to [Formatting ROMs][formatting-roms].
 4. If multi-file ROM (ie. `.cue + .bin`), check if the filenames match the .cue file contents. Refer to Formatting ROMs: [Multi-File ROMs][formatting-multi-file-roms].
-5. Multi-disc Games require an `.m3u` file in order to swap discs. Refer to Formatting ROMs: [Multi-Disc Games][formatting-multi-disc-games].
+5. Multi-disc Games require an `.m3u` file in order to swap discs, specific filename formatting. Refer to Formatting ROMs: [Multi-Disc Games][formatting-multi-disc-games].
 6. Your BIOS files might be wrong, even if named correctly. Check md5 hashes of your BIOS files as compared to what is listed in [BIOS Requirements][bios-requirements] to be certain.
 5. Unfortunately, not all emulator cores feature 100% compatibility with all ROMs. If the system has more than one core option [which is shown at launch (ie. NES: `FCEUX` vs `mednafen`), unless you've specified a preferred core for that particular ROM or system], try the alternate core for that game specifically. Some emulation core teams have compiled and maintain compatibility lists (such as Yabause (Sega Saturn)), which can be found linked in our [Supported Systems][supported-systems] wiki.
 
