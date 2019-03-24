@@ -147,7 +147,7 @@ FILE "[game].bin" BINARY
 
 ### Multi-disc Games
 
-All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` ROMset ([multi-file](#multi-file-roms)) archive. Disc numbering filenames need to be in this ***exact*** format: `…(Disc #).ext`<br>
+All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` ROMset ([multi-file](#multi-file-roms)) archive. Disc numbering in filenames needs to be formatted *exactly* as: `…(Disc #).ext`<br>
 <sub>🖋&nbsp;  If renaming and using `.bin + .cue` ROMset make sure to read the requirements for [.cue files](#multi-file-roms-footnote1) in [Multi-file ROMs](#multi-file-roms).</sub><br>
 <sub>🔍&nbsp;  For a quick way to preview `.m3u` files on macOS, install the [qlstephen QuickLook plugin][qlstephen].</sub><br>
 
