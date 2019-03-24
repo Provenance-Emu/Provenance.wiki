@@ -126,7 +126,7 @@ Examples of [game].7z contents:
     [game].img
     [game].sub
 ```
-<sub>⚠️&nbsp;  3x ROMsets: `.ccd + .img + .sub` are not importing correctly. Move `.sub` file into its system directory, manually.</sub><br>
+<sub>⚠️&nbsp;  If 3x ROMsets `.ccd + .img + .sub` are not importing correctly. Move `.sub` file into its system directory, manually.</sub><br>
 <sup>⚠️&nbsp; Loose files *only*. DO NOT contain folder(s) within an archive (this is a [known issue](#known-issues-alt) and will result in crash)!</sup><br>
 
 #### .cue Files:
@@ -147,7 +147,8 @@ FILE "[game].bin" BINARY
 
 ### Multi-disc Games
 
-All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` ROMset ([multi-file](#multi-file-roms)) archive. Multi-disc games require disc numbering in the filename to be in this is exact format `…(Disc #).ext`. If using `.bin+.cue` and you need to rename them, read the notes on [.cue files](#multi-file-roms-footnote1) in [Multi-file ROMs](#multi-file-roms). <br>
+All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` ROMset ([multi-file](#multi-file-roms)) archive. Disc numbering filenames need to be in this ***exact*** format: `…(Disc #).ext`<br>
+<sub>🖋&nbsp;  If renaming and using `.bin + .cue` ROMset make sure to read the requirements for [.cue files](#multi-file-roms-footnote1) in [Multi-file ROMs](#multi-file-roms).</sub><br>
 <sub>🔍&nbsp;  For a quick way to preview `.m3u` files on macOS, install the [qlstephen QuickLook plugin][qlstephen].</sub><br>
 
 **Contents of Final Fantasy VII (USA).7z**:
