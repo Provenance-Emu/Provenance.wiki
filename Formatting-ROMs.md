@@ -147,7 +147,7 @@ FILE "[game].bin" BINARY
 
 ### Multi-disc Games
 
-All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` ROMset ([multi-file](#multi-file-roms)) archive.<br>
+All multi-disc games ***must*** include a `.m3u` file _in_ their `.zip` or `.7z` ROMset ([multi-file](#multi-file-roms)) archive. Multi-disc games require disc numbering in the filename to be in this is exact format `…(Disc #).ext`. If using `.bin+.cue` and you need to rename them, read the notes on [.cue files](#multi-file-roms-footnote1) in [Multi-file ROMs](#multi-file-roms). <br>
 <sub>🔍&nbsp;  For a quick way to preview `.m3u` files on macOS, install the [qlstephen QuickLook plugin][qlstephen].</sub><br>
 
 **Contents of Final Fantasy VII (USA).7z**:
