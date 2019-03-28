@@ -108,8 +108,8 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 3. Select `.ipa` file and resign it to yourself, selecting an your Provenance Bundle ID you've used in the past if you have one.
 4. Connect your device. If you haven't yet, register your device to your Apple ID in Xcode. Easiest way to do this is to make dummy app in Xcode and have it automatically create the provisioning when you enter a Bundle ID. ([Example][ios-app-signer-instructions])
 5. Install:
-  - [Xcode][apple-xcode]: Window → Devices and Simulators: Select your device. Drop the new `.ipa` file onto Installed Apps.
-  - [Configurator][apple-configurator]: Double-click your device → Apps: Drop the new `.ipa` file here.
+    - [Xcode][apple-xcode]: Window → Devices and Simulators: Select your device. Drop the new `.ipa` file onto Installed Apps.
+    - [Configurator][apple-configurator]: Double-click your device → Apps: Drop the new `.ipa` file here.
 6. _Done._ (If using a free developer account, repeat from Step 4 after it expires in 7 days)
 
 
