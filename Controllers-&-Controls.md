@@ -131,7 +131,7 @@ Controllers
 | [8bitdo SN30][8bitdo-SN30] / [SF30][8bitdo-SF30]^* + [clamp][8bitdo-SF-SN30-clamp] | ● | ● | ● | iCade | Standard+ | ●●◐○○ |
 | [8bitdo N30][8bitdo-N30Pro] / [F30Pro][8bitdo-F30]^* + [clamp A][8bitdo-F-N30pro-clamp] , [B][8bitdo-F-N30pro-clamp2] |   |   |   | iCade | Extended+ | ●●●◐○ | 
 | [8bitdo Zero][8bitdo-zero]                                    | ○ | ● | ● | iCade | Standard+ | ●●○○○ |
-| [Logitech Powershell][logitech-powershell] <sup><sub>5/5s/SE-only</sub></sub> |○|||MFi|Standard|●◐○○○|
+| [Logitech Powershell][logitech-powershell] <sup><sub>5/5s/SE-only</sub></sub> |○|||MFi|Standard|●●◐○○|
 | [MOGA Ace][moga-ace] <sup><sub>5/5c/5s/SE-only</sub></sub>    | ● |   |   | MFi   | Standard  | ●◐○○○ |
 | [MOGA Rebel][moga-rebel]^                                     | ● | ● | ● | iCade | Extended  | ●●●◐○ |
 
