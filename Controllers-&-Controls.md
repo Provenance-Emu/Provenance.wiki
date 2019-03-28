@@ -68,7 +68,7 @@ MFi controllers exist in a few different formats made distinct as profiles in Ap
 
 <sup>* Technically there is only one Extended profile, but we make the previous generation distinct within Provenance.</sup><br>
 
-However, due to Apple's shortsightedness, they lack a few buttons to be equivalent to any modern gaming standard (PS4, Xbox, etc…), leaving out Select, Start in all profiles and L3, R3 in the original Extended Gamepad profile (was finally added in later version, but many original Extended Profile devices were made before it) for instance, made accessible in Provenance in various ways: 
+Due to Apple's shortsightedness, all MFi controllers lack certain buttons to be equivalent to any modern gaming standard (PS4, Xbox, etc…) made accessible in Provenance in various ways: 
 
 1. For pre-PSX Systems: systems without Trigger buttons): Using L2, R2 (Select, Start)
 2. For PSX, N64, and on… 
