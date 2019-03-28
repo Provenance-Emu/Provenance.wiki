@@ -19,6 +19,9 @@
 [free-apple-developer-account]: https://9to5mac.com/2016/03/27/how-to-create-free-apple-developer-account-sideload-apps/
 [apple-id]: https://appleid.apple.com/
 [cydia-impactor]: http://www.cydiaimpactor.com/
+[ios-app-signer]: https://dantheman827.github.io/ios-app-signer/
+[ios-app-signer-instructions]: https://dantheman827.github.io/ios-app-signer/#tab-bar
+[apple-configurator]: https://support.apple.com/apple-configurator
 [apple-xcode]: https://itunes.apple.com/us/app/xcode/id497799835
 [apple-ports]: https://support.apple.com/en-us/HT201736
 [atv4k-xcode]: http://www.redmondpie.com/how-to-wirelessly-connect-apple-tv-4k-to-xcode-on-mac/
@@ -72,7 +75,17 @@ There are two approved methods to install Provenance: The easiest—or novice—
 
 Side-Loading
 ================
-Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s) using a tool such as [Cydia Impactor][cydia-impactor].
+Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s).
+
+#### Side-loading Options:
+- [🔨](#cydia-impactor)&nbsp; **[Cydia Impactor](#cydia-impactor)** · macOS/Windows
+- [🖋](#ios-app-signer)&nbsp; **[iOS App Signer](#xcode-and-ios-app-signer)** · macOS + Xcode a/o Configurator
+
+<sub>♿️&nbsp; _<u>Free</u>_ [Apple Developer][free-apple-developer-account] account _**required**_ at a minimum.</sub><br>
+<sub>🚫&nbsp; Side-loading from 3rd party sources ***is not supported***.</sub><br> 
+<sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
+
+### Cydia Impactor
 
 1. Download a [Release][releases] of Provenance.
 3. Download and launch [Cydia Impactor][cydia-impactor].
@@ -87,9 +100,17 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 9. On device: Go to `Settings` → `General` → `Profiles & Device Management`, tap on your certificate and then `Trust`
 9. _Done._ (If using a free developer account, repeat from Step 4 after it expires in 7 days)
 
-<sub>♿️&nbsp; _<u>Free</u>_ [Apple Developer][free-apple-developer-account] account _**required**_ at a minimum.</sub><br>
-<sub>🚫&nbsp; Side-loading from 3rd party sources ***is not supported***.</sub><br> 
-<sub>💢&nbsp; If you get stuck, check out [Troubleshooting](#troubleshooting-alt).</sub><br>
+### iOS App Signer
+
+1. Download a [Release][releases] or [Prerelease][builds] of Provenance.
+2. Download and launch [iOS App Signer][ios-app-signer].
+3. Select app and resign it to yourself, selecting an existing provenance Bundle ID you've used in the past if you have one.
+4. Connect your device. If you haven't yet, register your device to your Apple ID in Xcode. Easiest way to do this is to make dummy app in Xcode and have it automatically create the provisioning when you enter a Bundle ID. ([Example][ios-app-signer-instructions])
+5. Install:
+  - [Xcode][apple-xcode]: Window → Devices and Simulators: Select your device. Drop the new `.ipa` file onto Installed Apps.
+  - [Configurator][apple-configurator]: Double-click your device → Apps: Drop the new `.ipa` file here.
+6. _Done._ (If using a free developer account, repeat from Step 4 after it expires in 7 days)
+
 
 <br>Building
 ============
