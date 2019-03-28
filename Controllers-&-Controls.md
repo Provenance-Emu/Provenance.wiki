@@ -66,7 +66,7 @@ MFi controllers exist in a few different formats made distinct as profiles in Ap
 | Extended                  | ●  | ● | ● | ● | ● | ● | ●  | ●  | ●   |      |   |   |
 | Extended2<sup>*</sup>     | ●  | ● | ● | ● | ● | ● | ●  | ●  | ●   | ●    |   |   |
 
-<sup>* Technically, there is only one Extended profile in the SDK, but we make the previous generation distinct within Provenance.</sup><br>
+<sup>*Technically, there is only one Extended profile in the SDK, but we make the previous generation distinct within Provenance.</sup><br>
 
 Due to Apple's shortsightedness, all MFi controllers lack certain buttons to be equivalent to any modern gaming standard (PS4, Xbox, etc…) made accessible in Provenance in various ways: 
 
