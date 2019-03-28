@@ -80,7 +80,7 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 
 #### Side-loading Options:
 - [🔨](#cydia-impactor)&nbsp; **[Cydia Impactor](#cydia-impactor)** · macOS/Windows
-- [🖋](#ios-app-signer)&nbsp; **[iOS App Signer](#xcode-and-ios-app-signer)** · macOS + Xcode a/o Configurator
+- [🖋](#ios-app-signer)&nbsp; **[iOS App Signer](#ios-app-signer)** · macOS + Xcode a/o Configurator
 
 <sub>♿️&nbsp; _<u>Free</u>_ [Apple Developer][free-apple-developer-account] account _**required**_ at a minimum.</sub><br>
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not supported***.</sub><br> 
