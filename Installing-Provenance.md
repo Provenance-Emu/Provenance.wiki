@@ -117,8 +117,8 @@ To get the very latest in-development , you will need to build from source with 
 - [Xcode][apple-xcode] 10+
 - iOS 10+ a/o tvOS 10+ SDKs
 - <u>Free</u> [Apple Developer Account][free-apple-developer-account] (at a minimum)
-- [RVM][rvm]
 - [Homebrew][homebrew]
+- [RVM][rvm]
 - Connections:
   - iPhone / iPad: &nbsp; `Lightning` → `USB-A / USB-C` cable¹
   - Apple TV 4: &nbsp;&nbsp;&nbsp;&nbsp; `USB-C` → `USB-A / USB-C` cable¹
@@ -206,14 +206,14 @@ The simplest way to get the source is to download the .zip directly to your comp
 Using Terminal¹ install the following requirements. If already set up, skip to [Build Source](#build-source).
 
 ### Install Requirements
-1. Install [RVM][rvm]:
+1. Install **[Homebrew][homebrew]** *(if you don't have it)*:<br>
+    ```sh
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    ```
+2. Install [RVM][rvm]:
     ```sh
     \curl -sSL https://get.rvm.io | bash -s stable --ruby
     source ~/.rvm/scripts/rvm
-    ```
-2. Install **[Homebrew][homebrew]** *(if you don't have it)*:<br>
-    ```sh
-    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     ```
 
 ### First-time Setup
