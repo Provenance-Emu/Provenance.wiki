@@ -56,7 +56,7 @@ Controller Types
 ### MFi Controllers
 Certified MFi Controllers are the standard complying to Apple's Gamepad profile(s). They are the easiest and most compatible controllers to use not just for Provenance, but iOS and tvOS in general. 
 
-#### Gamepad Profiles
+#### MFi Profiles
 MFi controllers exist in a few different formats made distinct as profiles in Apple's SDK.
 
 | Profile                   | ❚❚ | ✜ | A | B | X | Y | -- | == | ⓁⓇ | ③③ | ◀︎ | ▶︎ |
@@ -74,13 +74,17 @@ Due to Apple's shortsightedness, all MFi controllers lack certain buttons to be 
 2. For PSX, N64, and on… 
     1. MFi+ Combos
     2. Pause Menu
-4. (iOS only) Select/Start Always On-Screen *Beta, not all systems supported*
+4. (iOS only) Missing Buttons Always On-Screen *Beta, not all systems supported*
 
 - [MFi Controls](#controls)
 
 ### Steam Controller (pseudo MFi)
 Valve's Steam Controller uses its own protocol different from MFi, and not a virtual keyboard hack like iCade types, but we can conform it to the MFi Extended Gamepad protocol and still obtain input from the extra buttons as a sort of MFi hybrid, however limited to use only within the app (cannot navigate the system such as MFi can do with tvOS).
 <br><sub>⚠️&nbsp; Currently, Steam Controller will not reconnect automatically, requiring app relaunch.</sub>
+
+| Profile                   | ❚❚ | ✜ | A | B | X | Y | -- | == | ⓁⓇ | ③③ | ◀︎ | ▶︎ |
+|---------------------------|----|---|---|---|---|---|----|----|-----|------|---|---|
+| Extended2+                | ●  | ● | ● | ● | ● | ● | ●  | ●  | ●   | ●    | ● | ● |
 
 #### Trackpad Modes:
 - Button Mode (default): like d-pad, c-buttons
@@ -118,14 +122,21 @@ Standalone controllers are familiar to that of Playstation or Xbox. Recommended 
 
 Profiles
 --------
+**Key**: &nbsp;&nbsp;● = Supported
 
-
+| Profile                   | ❚❚ | ✜ | A | B | X | Y | -- | == | ⓁⓇ | ③③ | ◀︎ | ▶︎ |
+|---------------------------|----|---|---|---|---|---|----|----|-----|------|---|---|
+| Micro                     | ●  | ● | ● | ● |   |   |    |    |     |      |   |   |
+| Standard                  | ●  | ● | ● | ● | ● | ● | ●  |    |     |      |   |   |
+| Standard+                 | ●  | ● | ● | ● | ● | ● | ●  |    |     |      | ● | ● |
+| Extended                  | ●  | ● | ● | ● | ● | ● | ●  | ●  | ●   |      |   |   |
+| Extended+                 | ●  | ● | ● | ● | ● | ● | ●  | ●  | ●   |      | ● | ● |
+| Extended2                 | ●  | ● | ● | ● | ● | ● | ●  | ●  | ●   | ●    |   |   |
+| Extended2+                | ●  | ● | ● | ● | ● | ● | ●  | ●  | ●   | ●    | ● | ● |
 
 
 Controllers
 -----------
-
-
 **Key**: &nbsp;&nbsp;● = Supported / Ideal &nbsp;&nbsp;&vert;&nbsp;&nbsp; ○ = Supported
 
 | Controller                                            | iPhone | iPad | aTV | Type | Profile | Rating |
@@ -134,7 +145,7 @@ Controllers
 | [GameVice: iPad Pro 12.9"][gamevice-ipadpro]                  |   | ● |   | MFi   | Extended  | ●●●○○ |
 | [GameVice: iPad Mini][gamevice-ipadmini]                      |   | ● |   | MFi   | Extended  | ●●●◐○ |
 | [Rotor Riot][rotor-riot]                                      | ● | ● | ● | MFi   | Extended2 | ●●●●◐ |
-| [Steam Controller][steam]                                     | ○ | ● | ● | pMFi  | Extended+ | ●●●●◐ |
+| [Steam Controller][steam]                                     | ○ | ● | ● | pMFi  | Extended2+| ●●●●◐ |
 | [SteelSeries Nimbus][nimbus] + [clamp][nimbus-clamp]          | ● | ● | ● | MFi   | Extended  | ●●●●◐ |
 | [SteelSeries Stratus XL: iOS][stratus-xl-ios]                 | ○ | ● | ● | MFi   | Extended  | ●●●●◐ |
 | [SteelSeries Stratus XL][stratus-xl]                          | ○ | ● | ● | iCade | Extended+ | ●●●◐○ |
