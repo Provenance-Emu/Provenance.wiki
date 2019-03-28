@@ -8,6 +8,7 @@
 [customizing-roms]: https://github.com/Provenance-Emu/Provenance/wiki/Customizing-ROMs
 [virtualizing-macos]: https://github.com/Provenance-Emu/Provenance/wiki/Virtualizing-macOS
 [releases]: https://github.com/Provenance-Emu/Provenance/releases
+[builds]: https://builds.provenance-emu.com/
 
 [issues-usage]: https://github.com/Provenance-Emu/Provenance/wiki/Issues-Usage
 [releases-roadmap]: https://github.com/Provenance-Emu/Provenance/milestones?direction=asc&sort=title&state=open
@@ -104,7 +105,7 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 
 1. Download a [Release][releases] or [Prerelease][builds] of Provenance.
 2. Download and launch [iOS App Signer][ios-app-signer].
-3. Select app and resign it to yourself, selecting an existing provenance Bundle ID you've used in the past if you have one.
+3. Select `.ipa` file and resign it to yourself, selecting an your Provenance Bundle ID you've used in the past if you have one.
 4. Connect your device. If you haven't yet, register your device to your Apple ID in Xcode. Easiest way to do this is to make dummy app in Xcode and have it automatically create the provisioning when you enter a Bundle ID. ([Example][ios-app-signer-instructions])
 5. Install:
   - [Xcode][apple-xcode]: Window → Devices and Simulators: Select your device. Drop the new `.ipa` file onto Installed Apps.
