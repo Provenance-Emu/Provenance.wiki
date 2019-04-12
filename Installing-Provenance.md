@@ -104,7 +104,7 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
          - macOS (only): [iOS App Signer][ios-app-signer] <br>—return to [step 5](#impactor-step-5).
     - 🚸 If Impactor still fails, try [Option 2](#ios-app-signer) (macOS only).
 9. On device: Go to `Settings` → `General` → `Profiles & Device Management`, tap on your certificate and then `Trust`
-10. _Done._ (If using a free developer account, repeat from [step 4](#impactor-step-4) after it expires in 7 days)
+10. _Done._ (If using a free developer account, repeat from [step 4](#impactor-step-4) after it ***expires in 7 days***)
 
 ### iOS App Signer
 
@@ -115,7 +115,7 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 5. Install:
     - [Xcode][apple-xcode]: Window → Devices and Simulators: Select your device. Drop the new `.ipa` file onto Installed Apps.
     - [Configurator][apple-configurator]: Double-click your device → Apps: Drop the new `.ipa` file here.
-6. _Done._ (If using a free developer account, repeat from [step 4](#ios-app-signer-step-4) after it expires in 7 days)
+6. _Done._ (If using a free developer account, repeat from [step 4](#ios-app-signer-step-4) after it ***expires in 7 days***)
 
 
 <br>Building
