@@ -22,6 +22,7 @@
 [cydia-impactor]: http://www.cydiaimpactor.com/
 [ios-app-signer]: https://dantheman827.github.io/ios-app-signer/
 [ios-app-signer-instructions]: https://dantheman827.github.io/ios-app-signer/#tab-bar
+[appsigner-io]: https://appsigner.io/
 [apple-configurator]: https://support.apple.com/apple-configurator
 [apple-xcode]: https://itunes.apple.com/us/app/xcode/id497799835
 [apple-ports]: https://support.apple.com/en-us/HT201736
@@ -89,17 +90,21 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 ### Cydia Impactor
 
 1. Download a [Release][releases] of Provenance.
-3. Download and launch [Cydia Impactor][cydia-impactor].
-4. Connect your device (you may need to launch iTunes and choose `Trust…` when it pops up).
-5. Select your device in Impactor.
-6. Drag & drop `.ipa` file onto Impactor.
-7. Enter your Apple ID.
-8. If *not* using 2-Factor Authentication, enter your account password, otherwise…
+2. Download and launch [Cydia Impactor][cydia-impactor].
+3. Connect your device (you may need to launch iTunes and choose `Trust…` when it pops up).<a id="impactor-step-5"></a>
+4. Select your device in Impactor.
+5. Drag & drop `.ipa` file onto Impactor.
+6. Enter your Apple ID.
+7. If *not* using 2-Factor Authentication, enter your account password, otherwise…
     1. *(If you haven't yet),* login to your [Apple ID][apple-id] online and `Generate` an App-Specific Password, under Security section (and write it down somewhere for later use).
         ![appleid-2factor-generate]
     2. Enter your App-Specific Password in Cydia Impactor, verbatim.
+    - ⚠️ If it fails to verify code signature, try resigning the .ipa with…
+         - Web: [appsigner.io][appsigner-io] (free devs only)
+         - macOS (only): [iOS App Signer][ios-app-signer] <br>—return to [step 5](#impactor-step-5).
+    - 🚸 If Impactor still fails, try [Option 2](#ios-app-signer) (macOS only).
 9. On device: Go to `Settings` → `General` → `Profiles & Device Management`, tap on your certificate and then `Trust`
-9. _Done._ (If using a free developer account, repeat from Step 4 after it expires in 7 days)
+10. _Done._ (If using a free developer account, repeat from Step 4 after it expires in 7 days)
 
 ### iOS App Signer
 
