@@ -91,8 +91,8 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 
 1. Download a [Release][releases] of Provenance.
 2. Download and launch [Cydia Impactor][cydia-impactor].
-3. Connect your device (you may need to launch iTunes and choose `Trust…` when it pops up).<a id="impactor-step-5"></a>
-4. Select your device in Impactor.
+3. Connect your device (you may need to launch iTunes and choose `Trust…` when it pops up).<a id="impactor-step-4"></a>
+4. Select your device in Impactor.<a id="impactor-step-5"></a>
 5. Drag & drop `.ipa` file onto Impactor.
 6. Enter your Apple ID.
 7. If *not* using 2-Factor Authentication, enter your account password, otherwise…
@@ -104,7 +104,7 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
          - macOS (only): [iOS App Signer][ios-app-signer] <br>—return to [step 5](#impactor-step-5).
     - 🚸 If Impactor still fails, try [Option 2](#ios-app-signer) (macOS only).
 9. On device: Go to `Settings` → `General` → `Profiles & Device Management`, tap on your certificate and then `Trust`
-10. _Done._ (If using a free developer account, repeat from Step 4 after it expires in 7 days)
+10. _Done._ (If using a free developer account, repeat from [step 4](#impactor-step-4) after it expires in 7 days)
 
 ### iOS App Signer
 
