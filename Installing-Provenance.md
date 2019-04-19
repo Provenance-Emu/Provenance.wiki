@@ -102,6 +102,7 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
     - ⚠️ If it fails to verify code signature, try resigning the .ipa with…
          - Web: [appsigner.io][appsigner-io] (free devs only)
          - macOS (only): [iOS App Signer][ios-app-signer] <br>—return to [step 5](#impactor-step-5).
+    - Bundle ID: `com.change-this.provenance` <br><sup>*Replace `change-this` with something unique like your username.*</sup><br>
     - 🚸 If Impactor still fails, try [Option 2](#ios-app-signer) (macOS only).
 9. On device: Go to `Settings` → `General` → `Profiles & Device Management`, tap on your certificate and then `Trust`
 10. _Done._ (If using a free developer account, repeat from [step 4](#impactor-step-4) after it ***expires in 7 days***)
@@ -111,7 +112,8 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 1. Download a [Release][releases] or [Prerelease][builds] of Provenance.
 2. Download and launch [iOS App Signer][ios-app-signer].
 3. Select `.ipa` file and resign it to yourself, selecting an your Provenance Bundle ID you've used in the past if you have one.<a id="ios-app-signer-step-4"></a>
-4. Connect your device. If you haven't yet, register your device to your Apple ID in Xcode. Easiest way to do this is to make dummy app in Xcode and have it automatically create the provisioning when you enter a Bundle ID. ([Example][ios-app-signer-instructions])
+4. Connect your device. If you haven't yet, register your device to your Apple ID in Xcode. Easiest way to do this is to make dummy app in Xcode and have it automatically create the provisioning when you enter your Bundle ID  ([Example][ios-app-signer-instructions]).
+    - Bundle ID: `com.change-this.provenance` <br><sup>*Replace `change-this` with something unique like your username.*</sup><br>
 5. Install:
     - [Xcode][apple-xcode]: Window → Devices and Simulators: Select your device. Drop the new `.ipa` file onto Installed Apps.
     - [Configurator][apple-configurator]: Double-click your device → Apps: Drop the new `.ipa` file here.
