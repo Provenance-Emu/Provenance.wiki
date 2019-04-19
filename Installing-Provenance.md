@@ -58,7 +58,7 @@ To install Provenance or update your existing installation follow one of the off
 
 <a id="installing-alt"></a>Installing
 ----------
-There are two approved methods to install Provenance: The easiest/novice method is to *side-load* an official prebuilt `.ipa` file to your device(s). The more advanced method (developers, contributors, testers…) is to *build from source* directly to your device(s).
+There are two approved methods to install Provenance: The easiest/novice less technical method is to *side-load* an official prebuilt `.ipa` file to your device(s). The more advanced method (generally developers, contributors, testers…) is to *build from source* directly to your device(s).
 
 #### Installation Options:
 - [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · using _official_ pre-built .ipa
