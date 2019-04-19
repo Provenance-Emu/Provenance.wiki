@@ -122,7 +122,7 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 
 <br>Building
 ============
-To get the very latest in-development , you will need to build from source with Xcode. There are no shortcuts. Provenance is a large project with required dependencies and submodules that help enable efficient development. Check that you meet the requirements. Follow each and every step. Make no assumptions. **Do not** skip *anything*.
+To get the very latest in-development build, you will need to build from source with Xcode. There are no shortcuts. Provenance is a large project with required dependencies and submodules that help enable efficient development. Check that you meet the requirements. Follow each and every step. Make no assumptions. **Do not** skip *anything*.
 
 <sub>⚠️&nbsp; The beta is in active-development.</sub><br>
 <sub>🛑&nbsp; DO NOT use the beta in place of a release and expect to use it without issues, losing your saves, or bugs.</sub><br>
