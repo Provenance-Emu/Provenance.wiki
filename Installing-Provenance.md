@@ -111,7 +111,7 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 
 1. Download a [Release][releases] or [Prerelease][builds] of Provenance.
 2. Download and launch [iOS App Signer][ios-app-signer].
-3. Select `.ipa` file and resign it to yourself, selecting the Provenance Bundle ID you've used in the past if you have one already have one.<a id="ios-app-signer-step-4"></a>
+3. Select `.ipa` file and resign it to yourself, selecting the Provenance Bundle ID you've used in the past if you have one already have one. If you don't have one, try proceeding to step 4 and return to this. <a id="ios-app-signer-step-4"></a>
 4. Connect your device. If you haven't yet, register your device to your Apple ID in Xcode. Easiest way to do this is to make dummy app in Xcode and have it automatically create the provisioning when you enter your Bundle ID  ([Example][ios-app-signer-instructions]).
     - Bundle ID: `com.change-this.provenance` <br><sup>*Replace `change-this` with something unique like your username.*</sup><br>
 5. Install:
