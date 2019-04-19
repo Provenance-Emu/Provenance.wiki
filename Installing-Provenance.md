@@ -61,7 +61,7 @@ To install Provenance or update your existing installation follow one of the off
 There are two approved methods to install Provenance: The easiest—or novice—method is to *side-load* an official prebuilt `.ipa` file to your device(s), however this is only available for stable releases. The more advanced method (and only official way to install the current beta) is to *build from source* directly to your device(s).
 
 #### Installation Options:
-- [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · using _official_ pre-built .ipa (releases *only*)
+- [⤵️](#side-loading)&nbsp; **[Side-Loading](#side-loading)** · using _official_ pre-built .ipa
 - [▶️](#building)&nbsp; **[Building](#building)** · from latest source
 
 <sub>🚫&nbsp; Side-loading from 3rd party sources ***is not*** supported.</sub><br> 
@@ -89,7 +89,7 @@ Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** b
 
 ### Cydia Impactor
 
-1. Download a [Release][releases] of Provenance.
+1. Download a [Release][releases] or [Prerelease][builds] of Provenance.
 2. Download and launch [Cydia Impactor][cydia-impactor].
 3. Connect your device (you may need to launch iTunes and choose `Trust…` when it pops up).<a id="impactor-step-4"></a>
 4. Select your device in Impactor.<a id="impactor-step-5"></a>
