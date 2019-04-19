@@ -405,7 +405,7 @@ Using Terminal¹ install the following dependencies.
 When there is a new release or recent commits to a source branch you have a few options for updating. You can *side-load* a prebuild over your existing side-loaded installation or you can *pull* the local source and build over your existing built-from-source installation. ***New:*** Update & Build via `make` (untested).
 
 #### Update Options
-- [⤵️](#re-sideload)&nbsp; [**Sideload**](#side-loading) (releases *only*)
+- [⤵️](#re-sideload)&nbsp; [**Sideload**](#side-loading)
 - [🔃](#pull)&nbsp; [**Pull**](#pull) latest changes using…
   - [![terminal-21x17]](#terminal)&nbsp; [Terminal](#update-with-terminal)
   - [![tower-21x17]](#tower)&nbsp; [Tower](#update-with-tower)
