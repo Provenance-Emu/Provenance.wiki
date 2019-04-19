@@ -77,7 +77,7 @@ There are two approved methods to install Provenance: The easiest or less techni
 
 Side-Loading
 ================
-Prebuilt `.ipa` releases are available via [Releases][releases] and ***must*** be re-signed using your own developer profile(s).
+Prebuilt `.ipa` releases can side-loaded onto your devices and ***must*** be re-signed using your own developer profile(s).
 
 #### Side-loading Options:
 - [🔨](#cydia-impactor)&nbsp; **[Cydia Impactor](#cydia-impactor)** · macOS/Windows
