@@ -53,7 +53,7 @@ _Before_ posting new issues or asking the team or community, please check these 
 - **Official Provenance GitHub**: 👍 *[skip ahead](#skipped)* <br> 
 - **Elsewhere**: 👎 *read below…*
 
-🚫 3rd-party builds are NOT supported nor approved. They are… not current, probably buggy and generally unsafe *(unapproved modifications, malware, adware and may require backdoor profiles):*
+🚫 3rd-party builds are NOT supported nor approved. They are… not current, probably buggy and generally unsafe *(unapproved modifications, malware, adware and may require backdoor profiles), and when Apple revokes their misused profiles, you will probably lose your games and saves:*
 1. Delete the 3rd-party app and any profiles they may have installed.
 2. Boycott them *(stop using, sharing, or supporting their sites).*
 3. Re-install from the *official* source *only*: [Installing Provenance][installing]
