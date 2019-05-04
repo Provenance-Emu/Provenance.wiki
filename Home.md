@@ -1,3 +1,3 @@
 ## Moved.
 
-The [Wiki][wiki] can now be found at [https://wiki.provenance-emu.com][wiki].
+The wiki can now be found at [wiki.provenance-emu.com](https://wiki.provenance-emu.com).
